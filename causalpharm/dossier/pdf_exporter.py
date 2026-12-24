@@ -30,15 +30,15 @@ from reportlab.platypus import (
 
 from causalpharm.schemas import CounterfactualDossier
 
-NAVY = colors.HexColor("#0f172a")
+NAVY = colors.HexColor("#1E3A5F")
 SLATE = colors.HexColor("#334155")
-MUTED = colors.HexColor("#64748b")
-SKY = colors.HexColor("#0284c7")
-LIGHT_BG = colors.HexColor("#f1f5f9")
-BORDER = colors.HexColor("#cbd5e1")
-GREEN = colors.HexColor("#059669")
-AMBER = colors.HexColor("#d97706")
-RED = colors.HexColor("#dc2626")
+MUTED = colors.HexColor("#526071")
+SKY = colors.HexColor("#B45309")
+LIGHT_BG = colors.HexColor("#FAF9F6")
+BORDER = colors.HexColor("#D6D3CD")
+GREEN = colors.HexColor("#15803D")
+AMBER = colors.HexColor("#B45309")
+RED = colors.HexColor("#B91C1C")
 
 
 def _mol_png_flowable(smiles: str, width_in: float = 2.1, height_in: float = 1.35) -> RLImage | Paragraph:
@@ -417,8 +417,9 @@ def render_pdf_dossier(dossier: CounterfactualDossier, output_path: str | Path) 
     story.append(Spacer(1, 6))
     story.append(
         Paragraph(
+            "<b>Developed by AetherMed</b> &nbsp;|&nbsp; LinkedIn: https://www.linkedin.com/company/aethermedai/<br/>"
             "<i>Disclaimer: Generated for preclinical computational research and safety de-risking prior to wet-lab synthesis. All computational predictions require experimental wet-lab validation.</i>",
-            ParagraphStyle("CPDisc", parent=s_small, fontSize=7, textColor=MUTED),
+            ParagraphStyle("CPDisc", parent=s_small, fontSize=7.2, textColor=MUTED),
         )
     )
 
