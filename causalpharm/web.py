@@ -21,6 +21,7 @@ from starlette.responses import FileResponse, HTMLResponse, JSONResponse, Respon
 from starlette.routing import Route
 
 from causalpharm.agent.orchestrator import CausalPharmAgent
+from causalpharm.blog_and_slides import blog_page, slides_page
 from causalpharm.cli import DEMO_LEAD_SMILES, DEMO_TARGET_FASTA
 from causalpharm.dossier.generator import _smiles_to_svg, save_dossier_bundle
 from causalpharm.mcp_server.client import (
@@ -357,8 +358,8 @@ async def homepage(request: Request) -> HTMLResponse:
     </div>
     <div class="pills">
       <span class="pill pill-ok" id="mcp-header-pill">Checking MCP Engine...</span>
-      <span class="pill">RDKit Chemistry Engine</span>
-      <span class="pill">Interactive Dossier</span>
+      <a class="pill" href="/blog" style="text-decoration:none;">Research Blog</a>
+      <a class="pill" href="/slides" style="text-decoration:none;">Workshop Slides</a>
     </div>
   </header>
 
@@ -1028,6 +1029,8 @@ app = Starlette(
     debug=False,
     routes=[
         Route("/", homepage, methods=["GET"]),
+        Route("/blog", blog_page, methods=["GET"]),
+        Route("/slides", slides_page, methods=["GET"]),
         Route("/favicon.ico", favicon, methods=["GET"]),
         Route("/health", health, methods=["GET"]),
         Route("/api/evaluate", api_evaluate, methods=["POST"]),
