@@ -158,150 +158,192 @@ async def homepage(request: Request) -> HTMLResponse:
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="light">
 <link rel="icon" type="image/svg+xml" href="/favicon.ico">
-<title>CausalPharm-Sandbox — Drug Safety &amp; Repurposing Platform</title>
+<title>CausalPharm-Sandbox by AetherMed — Executive Drug Safety Platform</title>
 <style>
   :root {{
-    color-scheme: dark;
-    --bg: #070d1a;
-    --panel: #0f172a;
-    --panel-2: #111c33;
-    --border: #1e293b;
-    --text: #e2e8f0;
-    --muted: #94a3b8;
-    --accent: #38bdf8;
-    --pass: #10b981;
-    --warn: #f59e0b;
-    --fail: #ef4444;
+    color-scheme: light;
+    --bg: #FAF9F6;
+    --panel: #FFFFFF;
+    --panel-2: #F4F2EC;
+    --border: #E2DFD7;
+    --text: #0F2744;
+    --navy: #1E3A5F;
+    --navy-dark: #142842;
+    --gold: #B45309;
+    --gold-soft: #FEF3C7;
+    --muted: #526071;
+    --accent: #1E3A5F;
+    --pass: #15803D;
+    --warn: #B45309;
+    --fail: #B91C1C;
   }}
   * {{ box-sizing: border-box; }}
   body {{
     margin: 0;
     font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
-    background: radial-gradient(circle at top right, #12213f 0%, var(--bg) 48%);
+    background: linear-gradient(180deg, #FAF9F6 0%, #F3F0E8 100%);
     color: var(--text);
-    line-height: 1.5;
+    line-height: 1.55;
   }}
-  .wrap {{ max-width: 1360px; margin: 0 auto; padding: 22px 20px 60px; }}
+  .wrap {{ max-width: 1360px; margin: 0 auto; padding: 22px 20px 44px; }}
   .topbar {{
     display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;
-    background: linear-gradient(135deg, rgba(15,23,42,0.96), rgba(30,41,59,0.78));
-    border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; margin-bottom: 18px;
+    background: linear-gradient(135deg, #1E3A5F 0%, #142842 100%);
+    border: 1px solid #142842; border-radius: 16px; padding: 22px 26px; margin-bottom: 20px;
+    box-shadow: 0 10px 28px rgba(30, 58, 95, 0.14);
   }}
-  .brand-kicker {{ font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: var(--accent); text-transform: uppercase; }}
-  h1 {{ margin: 4px 0 4px; font-size: 24px; color: #f8fafc; }}
-  .subtitle {{ color: var(--muted); font-size: 13.5px; }}
+  .brand-kicker {{ font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #FDE68A; text-transform: uppercase; }}
+  h1 {{ margin: 4px 0 4px; font-size: 24px; color: #FFFFFF; }}
+  .subtitle {{ color: #CBD5E1; font-size: 13.5px; }}
   .pills {{ display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }}
   .pill {{
     font-size: 12px; padding: 5px 12px; border-radius: 999px; font-weight: 600;
-    background: rgba(56,189,248,0.12); border: 1px solid rgba(56,189,248,0.3); color: #bae6fd;
+    background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.24); color: #F8FAFC;
   }}
-  .pill-ok {{ background: rgba(16,185,129,0.15); border-color: rgba(16,185,129,0.4); color: #34d399; }}
-  .pill-warn {{ background: rgba(245,158,11,0.15); border-color: rgba(245,158,11,0.4); color: #fbbf24; }}
+  .pill-ok {{ background: rgba(16,185,129,0.22); border-color: rgba(110,231,183,0.5); color: #D1FAE5; }}
+  .pill-warn {{ background: rgba(245,158,11,0.22); border-color: rgba(253,230,138,0.5); color: #FEF3C7; }}
   .layout {{ display: grid; grid-template-columns: 370px 1fr; gap: 20px; align-items: start; }}
   .card {{
-    background: rgba(15,23,42,0.92); border: 1px solid var(--border);
-    border-radius: 14px; padding: 18px 20px; margin-bottom: 18px;
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 14px; padding: 20px 22px; margin-bottom: 18px;
+    box-shadow: 0 4px 16px rgba(15, 39, 68, 0.05);
   }}
-  h2 {{ margin: 0 0 12px; font-size: 15.5px; color: #f1f5f9; border-bottom: 1px solid var(--border); padding-bottom: 8px; }}
-  h3 {{ margin: 18px 0 8px; font-size: 12.5px; color: #93c5fd; text-transform: uppercase; letter-spacing: 0.06em; }}
+  h2 {{ margin: 0 0 12px; font-size: 15.5px; color: var(--navy); border-bottom: 1px solid var(--border); padding-bottom: 8px; }}
+  h3 {{ margin: 18px 0 8px; font-size: 12.5px; color: var(--gold); text-transform: uppercase; letter-spacing: 0.06em; }}
   label {{ display: block; font-size: 12px; font-weight: 600; color: var(--muted); margin: 11px 0 5px; }}
   input, textarea {{
-    width: 100%; background: #091020; color: var(--text); border: 1px solid #334155;
+    width: 100%; background: #FAF9F6; color: var(--text); border: 1px solid #CBD5E1;
     border-radius: 8px; padding: 8px 10px; font-size: 12.5px; font-family: inherit;
   }}
   .mono-input {{ font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; }}
   textarea {{ min-height: 76px; resize: vertical; }}
-  input:focus, textarea:focus {{ outline: 2px solid var(--accent); border-color: var(--accent); }}
+  input:focus, textarea:focus {{ outline: 2px solid var(--navy); border-color: var(--navy); background: #FFFFFF; }}
   .row-2 {{ display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }}
   .preset-grid {{ display: grid; grid-template-columns: 1fr; gap: 7px; margin-bottom: 10px; }}
   .preset-btn {{
     display: flex; justify-content: space-between; align-items: center; gap: 8px;
-    text-align: left; padding: 9px 11px; border-radius: 9px; cursor: pointer;
-    background: #13203a; border: 1px solid #263656; color: #e2e8f0; font-size: 12.5px; font-weight: 600;
+    text-align: left; padding: 9px 12px; border-radius: 9px; cursor: pointer;
+    background: #FAF9F6; border: 1px solid var(--border); color: var(--navy); font-size: 12.5px; font-weight: 600;
+    transition: all 0.15s ease;
   }}
-  .preset-btn:hover, .preset-btn.active {{ border-color: var(--accent); background: #172a4f; }}
-  .preset-tag {{ font-size: 10.5px; color: #7dd3fc; font-weight: 500; }}
+  .preset-btn:hover, .preset-btn.active {{ border-color: var(--navy); background: #EEF2F7; box-shadow: inset 3px 0 0 var(--gold); }}
+  .preset-tag {{ font-size: 10.5px; color: var(--gold); font-weight: 700; }}
   .sec-btn {{
     padding: 7px 11px; border-radius: 8px; cursor: pointer;
-    background: #13203a; border: 1px solid #263656; color: #e2e8f0; font-size: 12px; font-weight: 600;
+    background: #FAF9F6; border: 1px solid #CBD5E1; color: var(--navy); font-size: 12px; font-weight: 600;
   }}
-  .sec-btn:hover {{ border-color: var(--accent); background: #17284a; }}
+  .sec-btn:hover {{ border-color: var(--navy); background: #EEF2F7; }}
   .run-btn {{
     width: 100%; margin-top: 14px; padding: 12px 16px; border: 0; border-radius: 10px;
-    background: linear-gradient(135deg, #0284c7, #4f46e5); color: white;
+    background: linear-gradient(135deg, #1E3A5F, #142842); color: #FFFFFF;
     font-size: 13.5px; font-weight: 700; cursor: pointer;
+    box-shadow: 0 4px 12px rgba(30, 58, 95, 0.22);
   }}
+  .run-btn:hover {{ filter: brightness(1.08); }}
   .run-btn:disabled {{ opacity: 0.6; cursor: wait; }}
   .badge {{
     display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
   }}
-  .b-pass {{ background: rgba(16,185,129,0.16); color: #34d399; border: 1px solid rgba(16,185,129,0.4); }}
-  .b-warn {{ background: rgba(245,158,11,0.16); color: #fbbf24; border: 1px solid rgba(245,158,11,0.4); }}
-  .b-fail {{ background: rgba(239,68,68,0.16); color: #f87171; border: 1px solid rgba(239,68,68,0.4); }}
+  .b-pass {{ background: #DCFCE7; color: #166534; border: 1px solid #86EFAC; }}
+  .b-warn {{ background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; }}
+  .b-fail {{ background: #FEE2E2; color: #991B1B; border: 1px solid #FCA5A5; }}
   .kpi-grid {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 14px 0; }}
   .kpi {{
-    background: #0a1224; border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px;
+    background: #FAF9F6; border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px;
+    border-top: 3px solid var(--navy);
   }}
-  .kpi-label {{ font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }}
-  .kpi-val {{ font-size: 20px; font-weight: 800; color: #f8fafc; margin-top: 3px; }}
-  .kpi-sub {{ font-size: 11.5px; color: #7dd3fc; margin-top: 2px; }}
+  .kpi-label {{ font-size: 10.5px; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }}
+  .kpi-val {{ font-size: 20px; font-weight: 800; color: var(--navy); margin-top: 3px; }}
+  .kpi-sub {{ font-size: 11.5px; color: var(--gold); font-weight: 600; margin-top: 2px; }}
   .mcp-tool-row {{
     display: flex; justify-content: space-between; align-items: center; gap: 8px;
-    padding: 8px 10px; border-radius: 8px; background: #0a1224; border: 1px solid #1e293b; margin-bottom: 7px;
+    padding: 8px 10px; border-radius: 8px; background: #FAF9F6; border: 1px solid var(--border); margin-bottom: 7px;
   }}
   .mcp-visual-box {{
-    margin-top: 12px; background: #091224; border: 1px solid #1e3a5f; border-radius: 10px; padding: 12px; display: none;
+    margin-top: 12px; background: #FAF9F6; border: 1px solid #CBD5E1; border-radius: 10px; padding: 12px; display: none;
   }}
   .mcp-stat-grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }}
-  .mcp-stat {{ background: #0f1b33; border: 1px solid #1e293b; border-radius: 7px; padding: 7px 9px; font-size: 12px; }}
-  .dl-row {{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }}
+  .mcp-stat {{ background: #FFFFFF; border: 1px solid var(--border); border-radius: 7px; padding: 7px 9px; font-size: 12px; }}
+  .dl-row {{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }}
   .dl-link {{
-    text-decoration: none; font-size: 12px; font-weight: 600; color: #7dd3fc;
-    background: #0b162d; border: 1px solid #253b63; padding: 6px 11px; border-radius: 8px;
+    text-decoration: none; font-size: 12px; font-weight: 600; color: var(--navy);
+    background: #FAF9F6; border: 1px solid #CBD5E1; padding: 6px 11px; border-radius: 8px;
   }}
-  .dl-link:hover {{ border-color: var(--accent); color: #fff; }}
+  .dl-link:hover {{ border-color: var(--navy); background: #EEF2F7; }}
   .dl-pdf {{
-    text-decoration: none; font-size: 12.5px; font-weight: 700; color: #ffffff;
-    background: linear-gradient(135deg, #059669, #0284c7); border: 0; padding: 7px 14px; border-radius: 8px;
+    text-decoration: none; font-size: 12.5px; font-weight: 700; color: #FFFFFF;
+    background: linear-gradient(135deg, #1E3A5F, #B45309); border: 0; padding: 7px 15px; border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(30, 58, 95, 0.18);
   }}
-  .dl-pdf:hover {{ filter: brightness(1.1); }}
+  .dl-pdf:hover {{ filter: brightness(1.08); }}
   .table-wrap {{ overflow-x: auto; }}
   table {{ width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 8px; }}
   th, td {{ padding: 8px 9px; text-align: left; border-bottom: 1px solid var(--border); }}
-  th {{ color: var(--muted); font-size: 11px; text-transform: uppercase; }}
+  th {{ color: var(--navy); background: #F4F2EC; font-size: 11px; font-weight: 700; text-transform: uppercase; }}
   .iter-grid {{ display: grid; grid-template-columns: 290px 1fr; gap: 18px; align-items: start; }}
-  .mol-card {{ background: #ffffff; border-radius: 10px; padding: 10px; text-align: center; color: #0f172a; }}
+  .mol-card {{ background: #FFFFFF; border: 1px solid var(--border); border-radius: 10px; padding: 10px; text-align: center; color: var(--navy); }}
   .medchem-box {{
-    background: rgba(56,189,248,0.08); border-left: 3px solid var(--accent);
-    padding: 10px 12px; border-radius: 6px; font-size: 12.5px; margin: 10px 0;
+    background: #FFFBEB; border-left: 3px solid var(--gold); border-top: 1px solid #FDE68A; border-right: 1px solid #FDE68A; border-bottom: 1px solid #FDE68A;
+    padding: 10px 12px; border-radius: 6px; font-size: 12.5px; margin: 10px 0; color: #451A03;
   }}
   .tx-card {{
-    background: #0a1224; border: 1px solid var(--border); border-radius: 10px; padding: 13px 15px; margin-bottom: 10px;
+    background: #FAF9F6; border: 1px solid var(--border); border-radius: 10px; padding: 13px 15px; margin-bottom: 10px;
   }}
   .chain-step {{
-    display: flex; gap: 10px; align-items: flex-start; padding: 6px 0; border-bottom: 1px dashed #1e293b; font-size: 12.5px;
+    display: flex; gap: 10px; align-items: flex-start; padding: 6px 0; border-bottom: 1px dashed #D6D3CD; font-size: 12.5px;
   }}
   .chain-step:last-child {{ border-bottom: 0; }}
   .step-num {{
-    min-width: 22px; height: 22px; border-radius: 999px; background: rgba(56,189,248,0.18);
-    color: #7dd3fc; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+    min-width: 22px; height: 22px; border-radius: 999px; background: #1E3A5F;
+    color: #FDE68A; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;
   }}
   .gene-row {{ display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }}
-  .gene-up {{ background: rgba(239,68,68,0.14); border: 1px solid rgba(239,68,68,0.35); color: #fca5a5; padding: 2px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 600; }}
-  .gene-dn {{ background: rgba(56,189,248,0.14); border: 1px solid rgba(56,189,248,0.35); color: #bae6fd; padding: 2px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 600; }}
-  .bar-bg {{ width: 120px; height: 9px; background: #1e293b; border-radius: 99px; overflow: hidden; }}
+  .gene-up {{ background: #FEE2E2; border: 1px solid #FCA5A5; color: #991B1B; padding: 2px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 600; }}
+  .gene-dn {{ background: #E0F2FE; border: 1px solid #7DD3FC; color: #075985; padding: 2px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 600; }}
+  .bar-bg {{ width: 120px; height: 9px; background: #E2E8F0; border-radius: 99px; overflow: hidden; }}
   .bar-fg {{ height: 100%; border-radius: 99px; }}
   .toast {{
-    display: none; background: rgba(16,185,129,0.16); border: 1px solid rgba(16,185,129,0.45);
-    color: #a7f3d0; padding: 10px 14px; border-radius: 10px; margin-bottom: 14px; font-size: 13px; font-weight: 600;
+    display: none; background: #DCFCE7; border: 1px solid #86EFAC;
+    color: #14532D; padding: 10px 14px; border-radius: 10px; margin-bottom: 14px; font-size: 13px; font-weight: 600;
   }}
-  .error-box {{ background: rgba(239,68,68,0.14); border: 1px solid rgba(239,68,68,0.45); color: #fecaca; padding: 12px; border-radius: 8px; margin-bottom: 14px; display: none; }}
+  .error-box {{ background: #FEE2E2; border: 1px solid #FCA5A5; color: #991B1B; padding: 12px; border-radius: 8px; margin-bottom: 14px; display: none; }}
   pre.dev-json {{
-    background: #060b16; border: 1px solid #1e293b; border-radius: 8px; padding: 10px;
-    font-size: 11px; color: #94a3b8; white-space: pre-wrap; max-height: 220px; overflow: auto;
+    background: #F4F2EC; border: 1px solid var(--border); border-radius: 8px; padding: 10px;
+    font-size: 11px; color: #334155; white-space: pre-wrap; max-height: 220px; overflow: auto;
   }}
+  .site-footer {{
+    margin-top: 28px;
+    background: linear-gradient(135deg, #1E3A5F 0%, #142842 100%);
+    color: #E2E8F0;
+    border-radius: 14px;
+    padding: 20px 26px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    box-shadow: 0 8px 24px rgba(30, 58, 95, 0.14);
+  }}
+  .footer-brand {{ font-size: 15px; font-weight: 800; color: #FFFFFF; letter-spacing: 0.02em; }}
+  .footer-sub {{ font-size: 12.5px; color: #CBD5E1; margin-top: 3px; }}
+  .footer-actions {{ display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }}
+  .linkedin-btn {{
+    display: inline-flex; align-items: center; gap: 8px;
+    text-decoration: none; font-size: 12.5px; font-weight: 700;
+    background: #0A66C2; color: #FFFFFF; padding: 8px 14px; border-radius: 9px;
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: transform 0.12s ease, filter 0.12s ease;
+  }}
+  .linkedin-btn:hover {{ filter: brightness(1.1); transform: translateY(-1px); }}
+  .footer-link {{
+    display: inline-flex; align-items: center; gap: 6px;
+    text-decoration: none; font-size: 12px; font-weight: 600;
+    color: #FDE68A; background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(253,230,138,0.3); padding: 8px 13px; border-radius: 9px;
+  }}
+  .footer-link:hover {{ background: rgba(255,255,255,0.16); color: #FFFFFF; }}
   @media (max-width: 980px) {{ .layout, .iter-grid {{ grid-template-columns: 1fr; }} .kpi-grid {{ grid-template-columns: 1fr 1fr; }} }}
 </style>
 </head>
@@ -346,7 +388,7 @@ async def homepage(request: Request) -> HTMLResponse:
           </div>
 
           <details style="margin-top:10px;">
-            <summary style="cursor:pointer; font-size:12px; color:#7dd3fc; font-weight:600;">Target Protein Sequence (FASTA)</summary>
+            <summary style="cursor:pointer; font-size:12px; color:var(--navy); font-weight:700;">Target Protein Sequence (FASTA)</summary>
             <label for="target_fasta" style="margin-top:6px;">Primary Target FASTA</label>
             <textarea id="target_fasta" name="target_fasta" class="mono-input" required></textarea>
           </details>
@@ -376,6 +418,24 @@ async def homepage(request: Request) -> HTMLResponse:
       <div id="results-root"></div>
     </section>
   </main>
+
+  <footer class="site-footer" aria-label="AetherMed Attribution and Contact">
+    <div>
+      <div class="footer-brand">Developed by AetherMed</div>
+      <div class="footer-sub">Autonomous Pharmaceutical Causal Reasoning &amp; Preclinical Safety Intelligence &middot; CausalPharm-Sandbox</div>
+    </div>
+    <div class="footer-actions">
+      <a class="linkedin-btn" href="https://www.linkedin.com/company/aethermedai/" target="_blank" rel="noopener noreferrer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+        </svg>
+        Connect with AetherMed on LinkedIn
+      </a>
+      <a class="footer-link" href="https://github.com/MANISHLINGADEVARU/causalpharm-sandbox" target="_blank" rel="noopener noreferrer">
+        GitHub Repository &nearr;
+      </a>
+    </div>
+  </footer>
 </div>
 
 <script>
@@ -430,8 +490,8 @@ function renderMcpStatus(status) {{
     return `
       <div class="mcp-tool-row">
         <div>
-          <div style="font-size:12.5px; font-weight:700; color:#f1f5f9;">${{esc(meta.title)}}</div>
-          <div style="font-size:11px; color:#94a3b8;">${{esc(meta.sub)}}</div>
+          <div style="font-size:12.5px; font-weight:700; color:#1E3A5F;">${{esc(meta.title)}}</div>
+          <div style="font-size:11px; color:#526071;">${{esc(meta.sub)}}</div>
         </div>
         <button type="button" class="sec-btn" style="padding:5px 10px; font-size:11px;" onclick="callSingleMcpTool('${{esc(t.name)}}')">Run</button>
       </div>`;
@@ -474,14 +534,14 @@ function renderVisualToolCard(toolName, data) {{
 
   return `
     <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
-      <strong style="font-size:13px; color:#f8fafc;">${{esc(meta.title)}}</strong>
+      <strong style="font-size:13px; color:#1E3A5F;">${{esc(meta.title)}}</strong>
       <span class="badge b-pass">OK &middot; ${{data.latency_ms}} ms</span>
     </div>
     <div class="mcp-stat-grid">
-      ${{stats.map(([k, v]) => `<div class="mcp-stat"><div style="font-size:10.5px; color:#94a3b8;">${{esc(k)}}</div><div style="font-weight:700; color:#f1f5f9;">${{esc(v)}}</div></div>`).join('')}}
+      ${{stats.map(([k, v]) => `<div class="mcp-stat"><div style="font-size:10.5px; color:#526071;">${{esc(k)}}</div><div style="font-weight:700; color:#0F2744;">${{esc(v)}}</div></div>`).join('')}}
     </div>
     <details style="margin-top:8px;">
-      <summary style="cursor:pointer; font-size:11px; color:#64748b;">Developer Raw JSON</summary>
+      <summary style="cursor:pointer; font-size:11px; color:#526071;">Developer Raw JSON</summary>
       <pre class="dev-json">${{esc(JSON.stringify(data, null, 2))}}</pre>
     </details>
   `;
@@ -537,9 +597,9 @@ async function testAllMcpTools() {{
     rows.push({{ name, ok: resp.ok, latency_ms: data.latency_ms, transport: data.transport }});
   }}
   box.innerHTML = `
-    <div style="font-size:12.5px; font-weight:700; color:#34d399; margin-bottom:6px;">All 4/4 MCP Tools Verified Live</div>
+    <div style="font-size:12.5px; font-weight:700; color:#15803D; margin-bottom:6px;">All 4/4 MCP Tools Verified Live</div>
     ${{rows.map(r => `
-      <div style="display:flex; justify-content:space-between; align-items:center; font-size:12px; padding:4px 0; border-bottom:1px solid #1e293b;">
+      <div style="display:flex; justify-content:space-between; align-items:center; font-size:12px; padding:4px 0; border-bottom:1px solid #E2DFD7; color:#0F2744;">
         <span>${{esc((TOOL_LABELS[r.name]||{{}}).title || r.name)}}</span>
         <span class="badge ${{r.ok ? 'b-pass' : 'b-fail'}}">${{r.ok ? 'PASS' : 'FAIL'}} &middot; ${{r.latency_ms}} ms</span>
       </div>`).join('')}}
@@ -566,13 +626,13 @@ function buildConvergenceSvg(iterations) {{
   const poly = pts.map(p => `${{p.x}},${{p.y}}`).join(' ');
   return `
     <svg viewBox="0 0 ${{w}} ${{h}}" style="width:100%; max-width:540px; height:auto; display:block; margin-top:8px;">
-      <line x1="${{padX}}" y1="${{h-padY}}" x2="${{w-padX}}" y2="${{h-padY}}" stroke="#334155" stroke-width="1"/>
-      <line x1="${{padX}}" y1="${{padY}}" x2="${{w-padX}}" y2="${{padY}}" stroke="#1e293b" stroke-dasharray="4 4"/>
-      ${{n > 1 ? `<polyline fill="none" stroke="#38bdf8" stroke-width="3" points="${{poly}}"/>` : ''}}
+      <line x1="${{padX}}" y1="${{h-padY}}" x2="${{w-padX}}" y2="${{h-padY}}" stroke="#CBD5E1" stroke-width="1.5"/>
+      <line x1="${{padX}}" y1="${{padY}}" x2="${{w-padX}}" y2="${{padY}}" stroke="#E2DFD7" stroke-dasharray="4 4"/>
+      ${{n > 1 ? `<polyline fill="none" stroke="#1E3A5F" stroke-width="3" points="${{poly}}"/>` : ''}}
       ${{pts.map(p => `
-        <circle cx="${{p.x}}" cy="${{p.y}}" r="6" fill="${{p.rec.decision === 'APPROVED' ? '#10b981' : '#f59e0b'}}" stroke="#0f172a" stroke-width="2"/>
-        <text x="${{p.x}}" y="${{p.y - 10}}" text-anchor="middle" fill="#f8fafc" font-size="11" font-weight="700">${{p.rec.composite_safety_efficacy_score.toFixed(1)}}</text>
-        <text x="${{p.x}}" y="${{h - 5}}" text-anchor="middle" fill="#94a3b8" font-size="10">Iter ${{p.rec.iteration}}</text>
+        <circle cx="${{p.x}}" cy="${{p.y}}" r="6" fill="${{p.rec.decision === 'APPROVED' ? '#15803D' : '#B45309'}}" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="${{p.x}}" y="${{p.y - 10}}" text-anchor="middle" fill="#1E3A5F" font-size="11" font-weight="700">${{p.rec.composite_safety_efficacy_score.toFixed(1)}}</text>
+        <text x="${{p.x}}" y="${{h - 5}}" text-anchor="middle" fill="#526071" font-size="10">Iter ${{p.rec.iteration}}</text>
       `).join('')}}
     </svg>`;
 }}
@@ -588,9 +648,9 @@ function renderResults(payload) {{
     <div class="card">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
         <div>
-          <div style="font-size:11px; color:#38bdf8; font-weight:700; letter-spacing:0.1em;">COUNTERFACTUAL SAFETY &amp; EFFICACY DOSSIER</div>
-          <div style="font-size:21px; font-weight:800; color:#f8fafc;">${{esc(d.primary_target_name)}} &mdash; ${{esc(d.dossier_id)}}</div>
-          <div style="font-size:13px; color:#94a3b8;">${{esc(d.disease_indication)}}</div>
+          <div style="font-size:11px; color:#B45309; font-weight:700; letter-spacing:0.1em;">COUNTERFACTUAL SAFETY &amp; EFFICACY DOSSIER</div>
+          <div style="font-size:21px; font-weight:800; color:#1E3A5F;">${{esc(d.primary_target_name)}} &mdash; ${{esc(d.dossier_id)}}</div>
+          <div style="font-size:13px; color:#526071;">${{esc(d.disease_indication)}}</div>
         </div>
         <span class="badge ${{badgeClass(d.final_status)}}" style="font-size:12px; padding:5px 12px;">${{esc(friendlyStatus(d.final_status))}}</span>
       </div>
@@ -618,10 +678,10 @@ function renderResults(payload) {{
         </div>
       </div>
 
-      <p style="font-size:13.5px; color:#cbd5e1; margin:8px 0 10px;">${{esc(d.executive_summary)}}</p>
+      <p style="font-size:13.5px; color:#334155; margin:8px 0 10px;">${{esc(d.executive_summary)}}</p>
 
-      <div style="background:#0a1224; border:1px solid var(--border); border-radius:10px; padding:10px 14px;">
-        <div style="font-size:11.5px; font-weight:700; color:#93c5fd; text-transform:uppercase;">Closed-Loop Optimization Convergence</div>
+      <div style="background:#FAF9F6; border:1px solid var(--border); border-radius:10px; padding:12px 14px;">
+        <div style="font-size:11.5px; font-weight:700; color:#1E3A5F; text-transform:uppercase; letter-spacing:0.05em;">Closed-Loop Optimization Convergence</div>
         ${{buildConvergenceSvg(d.iterations)}}
       </div>
 
@@ -679,12 +739,12 @@ function renderResults(payload) {{
         <strong>Medicinal Chemistry Optimization Applied:</strong> ${{esc(rec.modification_applied.rule_name)}}
         (&Delta;cLogP ${{rec.modification_applied.delta_clogp >= 0 ? '+' : ''}}${{rec.modification_applied.delta_clogp}},
         &Delta;TPSA ${{rec.modification_applied.delta_tpsa >= 0 ? '+' : ''}}${{rec.modification_applied.delta_tpsa}} Å²)<br>
-        <span style="color:#94a3b8;">${{esc(rec.modification_applied.rationale)}}</span>
+        <span style="color:#78350F;">${{esc(rec.modification_applied.rationale)}}</span>
       </div>` : '';
 
     const bnHtml = rec.bottlenecks.length
-      ? `<div style="margin-top:8px;"><strong style="font-size:12px; color:#fca5a5;">Detected Safety / Synthesis Bottlenecks:</strong><ul style="margin:5px 0 0 18px; color:#fca5a5; font-size:12.5px;">${{rec.bottlenecks.map(b => `<li>${{esc(b)}}</li>`).join('')}}</ul></div>`
-      : `<div style="color:#34d399; font-size:13px; font-weight:700; margin-top:10px;">All structural, selectivity (&ge;10x), causal transcriptomic, and phenotypic gates PASSED.</div>`;
+      ? `<div style="margin-top:8px;"><strong style="font-size:12px; color:#991B1B;">Detected Safety / Synthesis Bottlenecks:</strong><ul style="margin:5px 0 0 18px; color:#991B1B; font-size:12.5px;">${{rec.bottlenecks.map(b => `<li>${{esc(b)}}</li>`).join('')}}</ul></div>`
+      : `<div style="color:#15803D; font-size:13px; font-weight:700; margin-top:10px;">All structural, selectivity (&ge;10x), causal transcriptomic, and phenotypic gates PASSED.</div>`;
 
     const txHtml = rec.transcriptomics.map(tx => {{
       const upPills = (tx.upregulated_genes || []).slice(0, 6).map(g => `<span class="gene-up">&uarr; ${{esc(g.gene_symbol)}} (+${{g.log2fc}})</span>`).join('');
@@ -693,18 +753,18 @@ function renderResults(payload) {{
         <div class="chain-step">
           <div class="step-num">${{st.step_index}}</div>
           <div>
-            <strong>${{esc(st.source_node)}}</strong> &rarr; <span style="color:#7dd3fc;">${{esc(st.target_node)}}</span>
-            <div style="color:#94a3b8; font-size:12px;">${{esc(st.quantitative_evidence)}} &middot; ${{esc(st.mechanism)}}</div>
+            <strong>${{esc(st.source_node)}}</strong> &rarr; <span style="color:#1E3A5F; font-weight:700;">${{esc(st.target_node)}}</span>
+            <div style="color:#526071; font-size:12px;">${{esc(st.quantitative_evidence)}} &middot; ${{esc(st.mechanism)}}</div>
           </div>
         </div>`).join('');
       return `
         <div class="tx-card">
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
-            <div><strong>${{esc(tx.cell_line)}} Human Tissue Model</strong> <span style="color:#94a3b8; font-size:12px;">(${{tx.dose_uM}} &micro;M &middot; ${{tx.timepoint_hours}}h exposure)</span></div>
+            <div><strong style="color:#1E3A5F;">${{esc(tx.cell_line)}} Human Tissue Model</strong> <span style="color:#526071; font-size:12px;">(${{tx.dose_uM}} &micro;M &middot; ${{tx.timepoint_hours}}h exposure)</span></div>
             <span class="badge ${{badgeClass(tx.toxicity_risk_level)}}">${{esc(tx.toxicity_risk_level)}} RISK</span>
           </div>
           ${{stepsHtml}}
-          ${{(upPills || dnPills) ? `<div class="gene-row">${{upPills}}${{dnPills}}</div>` : '<div style="font-size:12px; color:#34d399; margin-top:6px;">Homeostatic transcriptome — no stress genes exceeded |log2FC| &gt; 1.5.</div>'}}
+          ${{(upPills || dnPills) ? `<div class="gene-row">${{upPills}}${{dnPills}}</div>` : '<div style="font-size:12px; color:#15803D; font-weight:600; margin-top:6px;">Homeostatic transcriptome — no stress genes exceeded |log2FC| &gt; 1.5.</div>'}}
         </div>`;
     }}).join('');
 
@@ -733,7 +793,7 @@ function renderResults(payload) {{
             <div style="font-size:11.5px; font-weight:600; color:#334155; margin-top:4px;">${{esc(rec.admet.molecular_formula)}} &middot; MW ${{rec.admet.molecular_weight}} Da</div>
           </div>
           <div>
-            <div style="font-size:12.5px; color:#cbd5e1;">
+            <div style="font-size:12.5px; color:#334155;">
               <strong>ADMET &amp; Synthesis Profile:</strong>
               QED <strong>${{rec.admet.qed}}</strong> &middot;
               SA Score <strong>${{rec.admet.sa_score}}</strong> &middot;
@@ -773,7 +833,7 @@ function renderResults(payload) {{
 
         ${{cp ? `
           <h3>JUMP-CP 5-Channel Cell Painting Screening</h3>
-          <div style="font-size:12.5px; color:#cbd5e1; margin-bottom:6px;">${{esc(cp.visual_critic_summary)}}</div>
+          <div style="font-size:12.5px; color:#334155; margin-bottom:6px;">${{esc(cp.visual_critic_summary)}}</div>
           <div class="table-wrap">
             <table>
               <thead><tr><th>Channel</th><th>Fluorescent Stain</th><th>Subcellular Target</th><th>Z-Score</th><th>Shift</th><th>Status</th></tr></thead>
@@ -787,9 +847,9 @@ function renderResults(payload) {{
   const okMcpCount = d.tool_execution_logs.filter(l => l.status === 'SUCCESS').length;
   html += `
     <div class="card">
-      <details open>
-        <summary style="cursor:pointer; font-weight:700; color:#34d399;">MCP Execution Audit Log &mdash; ${{okMcpCount}}/${{d.tool_execution_logs.length}} MCP Calls Succeeded (0 Errors)</summary>
-        <div style="font-size:12px; color:#94a3b8; margin-top:6px;">
+      <details>
+        <summary style="cursor:pointer; font-weight:700; color:#15803D;">MCP Execution Audit Log &mdash; ${{okMcpCount}}/${{d.tool_execution_logs.length}} MCP Calls Succeeded (0 Errors)</summary>
+        <div style="font-size:12px; color:#526071; margin-top:6px;">
           <strong>MCP Status</strong> tracks tool server execution health (all green = healthy); <strong>Safety Gate</strong> tracks whether the molecule passed or triggered a toxicity redesign flag.
         </div>
         <div class="table-wrap" style="margin-top:8px;">
