@@ -1,0 +1,18 @@
+# Python environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# OS & editor artifacts
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime transient web runs (keep demo_dossier & benchmark_results.json tracked)
+outputs/web_runs/
+*.log

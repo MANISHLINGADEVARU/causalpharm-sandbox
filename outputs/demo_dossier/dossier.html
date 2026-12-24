@@ -1,0 +1,1422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CausalPharm Dossier — CPHARM-98299841</title>
+<style>
+  :root {
+    --bg: #0b1120; --card: #111827; --border: #1f2937;
+    --text: #e5e7eb; --muted: #9ca3af; --accent: #38bdf8;
+    --pass: #10b981; --warn: #f59e0b; --fail: #ef4444;
+  }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Inter', sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 32px; line-height: 1.55; }
+  .container { max-width: 1200px; margin: 0 auto; }
+  .header { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border: 1px solid var(--border); border-radius: 14px; padding: 28px; margin-bottom: 24px; }
+  .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
+  .badge-pass { background: rgba(16,185,129,0.16); color: var(--pass); border: 1px solid rgba(16,185,129,0.4); }
+  .badge-warn { background: rgba(245,158,11,0.16); color: var(--warn); border: 1px solid rgba(245,158,11,0.4); }
+  .badge-fail { background: rgba(239,68,68,0.16); color: var(--fail); border: 1px solid rgba(239,68,68,0.4); }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px; margin-bottom: 20px; }
+  h1, h2, h3 { margin-top: 0; }
+  h1 { color: #f8fafc; font-size: 26px; }
+  h2 { color: var(--accent); font-size: 18px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; text-transform: uppercase; font-size: 11px; }
+  .grid-2 { display: grid; grid-template-columns: 320px 1fr; gap: 20px; align-items: start; }
+  .mol-box { background: #ffffff; border-radius: 10px; padding: 10px; text-align: center; color: #111827; }
+  code { background: #1e293b; color: #7dd3fc; padding: 2px 6px; border-radius: 4px; font-size: 12px; word-break: break-all; }
+  pre { background: #0f172a; border: 1px solid var(--border); border-radius: 8px; padding: 14px; overflow-x: auto; font-size: 12px; color: #cbd5e1; white-space: pre-wrap; }
+  .bar-wrap { background: #1f2937; height: 10px; border-radius: 99px; overflow: hidden; width: 140px; }
+  .bar-fill { height: 100%; border-radius: 99px; }
+  @media (max-width: 820px) { .grid-2 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+      <div>
+        <div style="color:#38bdf8; font-size:12px; font-weight:700; letter-spacing:0.12em;">CAUSALPHARM-SANDBOX // COUNTERFACTUAL SAFETY &amp; EFFICACY DOSSIER</div>
+        <h1 style="margin:6px 0 4px;">CPHARM-98299841 — EGFR_KINASE_DOMAIN</h1>
+        <div style="color:#9ca3af; font-size:14px;">Rare Kinase-Driven Oncology Repurposing (hERG/DILI De-Risking Demo) &middot; 3 Closed-Loop Iteration(s) &middot; 2026-12-24T15:19:59 UTC</div>
+      </div>
+      <span class="badge badge-pass">
+        CONVERGED_SAFE_CANDIDATE
+      </span>
+    </div>
+    <p style="margin-top:16px; color:#d1d5db;">Evaluated initial scaffold `O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1` against primary target `EGFR_KINASE_DOMAIN` for Rare Kinase-Driven Oncology Repurposing (hERG/DILI De-Risking Demo) across 3 closed-loop iteration(s). Initial candidate scored 40.17/100 (primary Kd=16.98 nM, min off-target selectivity=0.07x, SA=2.12, 4 bottleneck(s)). Final status: CONVERGED_SAFE_CANDIDATE. Top candidate `CP-EGFR-v3` achieved 96.0/100 (primary Kd=1.91 nM, min selectivity=3154.76x, SA=2.43, QED=0.685, Cell Painting=LOW).</p>
+  </div>
+
+  <div class="card">
+    <h2>Ranked Candidate Comparison Matrix</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Rank</th><th>Candidate</th><th>Decision</th><th>Score</th>
+          <th>Primary Kd</th><th>Min Selectivity</th><th>QED</th><th>SA</th>
+          <th>cLogP</th><th>TPSA</th><th>Retro Steps</th><th>Cell Painting</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td>#1</td>
+          <td><strong>CP-EGFR-v3</strong></td>
+          <td><span class="badge badge-pass">APPROVED</span></td>
+          <td><strong>96.0</strong></td>
+          <td>1.91 nM</td>
+          <td>3154.76x</td>
+          <td>0.685</td>
+          <td>2.43</td>
+          <td>3.05</td>
+          <td>100.7</td>
+          <td>4</td>
+          <td>LOW</td>
+        </tr>
+        
+        <tr>
+          <td>#2</td>
+          <td><strong>CP-EGFR-v2</strong></td>
+          <td><span class="badge badge-warn">REDESIGN</span></td>
+          <td><strong>76.4</strong></td>
+          <td>5.13 nM</td>
+          <td>45.7x</td>
+          <td>0.788</td>
+          <td>2.14</td>
+          <td>3.95</td>
+          <td>57.61</td>
+          <td>3</td>
+          <td>HIGH</td>
+        </tr>
+        
+        <tr>
+          <td>#3</td>
+          <td><strong>CP-EGFR-v1</strong></td>
+          <td><span class="badge badge-warn">REDESIGN</span></td>
+          <td><strong>40.2</strong></td>
+          <td>16.98 nM</td>
+          <td>0.07x</td>
+          <td>0.759</td>
+          <td>2.12</td>
+          <td>4.43</td>
+          <td>40.54</td>
+          <td>3</td>
+          <td>CRITICAL</td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+
+  
+  <div class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap;">
+      <h2>Iteration 1: CP-EGFR-v1 (Composite Score: 40.17/100)</h2>
+      <span class="badge badge-warn">REDESIGN</span>
+    </div>
+    <div class="grid-2">
+      <div class="mol-box">
+        <?xml version='1.0' encoding='iso-8859-1'?>
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='300px' height='190px' viewBox='0 0 300 190'>
+<!-- END OF HEADER -->
+<rect style='opacity:1.0;fill:#FFFFFF;stroke:none' width='300.0' height='190.0' x='0.0' y='0.0'> </rect>
+<path class='bond-0 atom-0 atom-1' d='M 114.0,73.0 L 110.1,81.5' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 110.1,81.5 L 106.1,90.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 111.0,71.6 L 107.1,80.1' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 107.1,80.1 L 103.1,88.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 105.0,88.4 L 117.7,106.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 117.7,106.5 L 139.7,104.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 139.7,104.6 L 152.4,122.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 152.4,122.7 L 161.9,121.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 161.9,121.9 L 171.3,121.1' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 177.2,124.7 L 182.1,131.8' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 182.1,131.8 L 187.1,138.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 187.1,138.9 L 209.2,137.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 209.2,137.0 L 218.5,117.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 218.5,117.0 L 225.8,122.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 225.8,122.1 L 233.0,127.1' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-8 atom-10' d='M 218.5,117.0 L 234.2,101.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-10 atom-11' d='M 234.2,101.3 L 255.5,107.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-11 atom-11 atom-12' d='M 255.5,107.1 L 271.2,91.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-11 atom-11 atom-12' d='M 254.6,103.4 L 267.5,90.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-12 atom-12 atom-13' d='M 271.2,91.4 L 265.5,70.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-13 atom-13 atom-14' d='M 265.5,70.1 L 271.7,63.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-13 atom-13 atom-14' d='M 271.7,63.8 L 278.0,57.6' style='fill:none;fill-rule:evenodd;stroke:#00CC00;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-14 atom-13 atom-15' d='M 265.5,70.1 L 244.1,64.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-14 atom-13 atom-15' d='M 262.8,72.8 L 245.1,68.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-15 atom-15 atom-16' d='M 244.1,64.3 L 228.5,80.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-16 atom-8 atom-17' d='M 218.5,117.0 L 205.9,98.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-17 atom-17 atom-18' d='M 205.9,98.8 L 183.8,100.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-18 atom-1 atom-19' d='M 105.0,88.4 L 83.0,90.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-19 atom-19 atom-20' d='M 83.0,90.3 L 70.3,72.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-20 atom-20 atom-21' d='M 70.3,72.2 L 48.3,74.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-20 atom-20 atom-21' d='M 68.7,75.6 L 50.5,77.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-21 atom-21 atom-22' d='M 48.3,74.1 L 38.9,94.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-22 atom-22 atom-23' d='M 38.9,94.1 L 29.2,95.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-22 atom-22 atom-23' d='M 29.2,95.0 L 19.5,95.8' style='fill:none;fill-rule:evenodd;stroke:#33CCCC;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-23 atom-22 atom-24' d='M 38.9,94.1 L 51.6,112.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-23 atom-22 atom-24' d='M 42.7,93.8 L 53.2,108.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-24 atom-24 atom-25' d='M 51.6,112.3 L 73.6,110.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-25 atom-18 atom-5' d='M 183.8,100.8 L 180.0,108.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-25 atom-18 atom-5' d='M 180.0,108.8 L 176.3,116.9' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-26 atom-25 atom-19' d='M 73.6,110.3 L 83.0,90.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-26 atom-25 atom-19' d='M 71.4,107.2 L 79.2,90.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-27 atom-16 atom-10' d='M 228.5,80.0 L 234.2,101.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-27 atom-16 atom-10' d='M 232.2,81.0 L 236.9,98.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 105.7,89.3 L 105.0,88.4 L 103.9,88.5' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 117.1,105.6 L 117.7,106.5 L 118.8,106.4' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 138.6,104.7 L 139.7,104.6 L 140.4,105.5' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 151.8,121.8 L 152.4,122.7 L 152.9,122.7' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 186.9,138.6 L 187.1,138.9 L 188.2,138.8' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 208.1,137.1 L 209.2,137.0 L 209.6,136.0' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 254.5,106.8 L 255.5,107.1 L 256.3,106.3' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 270.4,92.2 L 271.2,91.4 L 270.9,90.4' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 245.2,64.6 L 244.1,64.3 L 243.3,65.1' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 229.3,79.2 L 228.5,80.0 L 228.8,81.0' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 206.5,99.7 L 205.9,98.8 L 204.8,98.9' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 184.9,100.7 L 183.8,100.8 L 183.6,101.2' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 70.9,73.1 L 70.3,72.2 L 69.2,72.3' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 49.4,74.0 L 48.3,74.1 L 47.8,75.1' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 50.9,111.4 L 51.6,112.3 L 52.7,112.2' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 72.5,110.4 L 73.6,110.3 L 74.1,109.3' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-0' d='M 111.5 68.4
+Q 111.5 66.9, 112.2 66.0
+Q 113.0 65.2, 114.4 65.2
+Q 115.8 65.2, 116.5 66.0
+Q 117.3 66.9, 117.3 68.4
+Q 117.3 69.9, 116.5 70.7
+Q 115.7 71.6, 114.4 71.6
+Q 113.0 71.6, 112.2 70.7
+Q 111.5 69.9, 111.5 68.4
+M 114.4 70.9
+Q 115.3 70.9, 115.8 70.3
+Q 116.4 69.6, 116.4 68.4
+Q 116.4 67.1, 115.8 66.5
+Q 115.3 65.9, 114.4 65.9
+Q 113.4 65.9, 112.9 66.5
+Q 112.4 67.1, 112.4 68.4
+Q 112.4 69.6, 112.9 70.3
+Q 113.4 70.9, 114.4 70.9
+' fill='#FF0000'/>
+<path class='atom-5' d='M 173.1 117.7
+L 175.1 121.0
+Q 175.3 121.3, 175.7 121.9
+Q 176.0 122.5, 176.0 122.5
+L 176.0 117.7
+L 176.8 117.7
+L 176.8 123.9
+L 176.0 123.9
+L 173.8 120.3
+Q 173.5 119.9, 173.2 119.4
+Q 173.0 118.9, 172.9 118.8
+L 172.9 123.9
+L 172.1 123.9
+L 172.1 117.7
+L 173.1 117.7
+' fill='#0000FF'/>
+<path class='atom-9' d='M 233.8 129.7
+Q 233.8 128.2, 234.5 127.3
+Q 235.3 126.5, 236.6 126.5
+Q 238.0 126.5, 238.8 127.3
+Q 239.5 128.2, 239.5 129.7
+Q 239.5 131.2, 238.8 132.1
+Q 238.0 132.9, 236.6 132.9
+Q 235.3 132.9, 234.5 132.1
+Q 233.8 131.2, 233.8 129.7
+M 236.6 132.2
+Q 237.6 132.2, 238.1 131.6
+Q 238.6 130.9, 238.6 129.7
+Q 238.6 128.5, 238.1 127.8
+Q 237.6 127.2, 236.6 127.2
+Q 235.7 127.2, 235.2 127.8
+Q 234.7 128.4, 234.7 129.7
+Q 234.7 130.9, 235.2 131.6
+Q 235.7 132.2, 236.6 132.2
+' fill='#FF0000'/>
+<path class='atom-9' d='M 240.5 126.6
+L 241.3 126.6
+L 241.3 129.2
+L 244.6 129.2
+L 244.6 126.6
+L 245.4 126.6
+L 245.4 132.8
+L 244.6 132.8
+L 244.6 129.9
+L 241.3 129.9
+L 241.3 132.8
+L 240.5 132.8
+L 240.5 126.6
+' fill='#FF0000'/>
+<path class='atom-14' d='M 278.7 54.6
+Q 278.7 53.1, 279.4 52.3
+Q 280.2 51.4, 281.6 51.4
+Q 282.9 51.4, 283.5 52.4
+L 283.0 52.8
+Q 282.5 52.2, 281.6 52.2
+Q 280.6 52.2, 280.1 52.8
+Q 279.6 53.4, 279.6 54.6
+Q 279.6 55.9, 280.1 56.5
+Q 280.7 57.2, 281.7 57.2
+Q 282.4 57.2, 283.2 56.7
+L 283.4 57.4
+Q 283.1 57.6, 282.6 57.7
+Q 282.1 57.9, 281.5 57.9
+Q 280.2 57.9, 279.4 57.0
+Q 278.7 56.2, 278.7 54.6
+' fill='#00CC00'/>
+<path class='atom-14' d='M 284.2 51.1
+L 285.0 51.1
+L 285.0 57.8
+L 284.2 57.8
+L 284.2 51.1
+' fill='#00CC00'/>
+<path class='atom-23' d='M 15.0 92.9
+L 18.7 92.9
+L 18.7 93.6
+L 15.8 93.6
+L 15.8 95.5
+L 18.4 95.5
+L 18.4 96.3
+L 15.8 96.3
+L 15.8 99.2
+L 15.0 99.2
+L 15.0 92.9
+' fill='#33CCCC'/>
+</svg>
+
+        <div style="font-size:11px; color:#4b5563; margin-top:4px;">C21H23ClFNO2 &middot; MW 375.87</div>
+      </div>
+      <div>
+        <div style="margin-bottom:8px;"><strong>SMILES:</strong> <code>O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1</code></div>
+        
+        <div style="font-size:13px; color:#d1d5db; margin-bottom:10px;">
+          <strong>ADMET:</strong> QED 0.759 &middot; SA 2.12 &middot; cLogP 4.43 &middot;
+          TPSA 40.54 Å² &middot; BBB HIGH (CNS MPO 4.0) &middot;
+          Retrosynthesis 3 steps
+        </div>
+        
+        <div style="font-size:13px; color:#fca5a5;">
+          <strong>Bottlenecks:</strong>
+          <ul style="margin:6px 0 0 18px;">
+            <li>Off-target selectivity failure (hERG): Kd=1.15 nM (0.07x vs primary 16.98 nM; requires >=10x)</li><li>Causal transcriptome toxicity in HepG2 (CRITICAL): Protein processing in endoplasmic reticulum & metabolic clearance stress</li><li>Causal transcriptome toxicity in iPSC-CM (CRITICAL): Adrenergic signaling & cardiac repolarization (IKr / QT prolongation)</li><li>Cell Painting phenotypic stress (CRITICAL): Mito=0.92, ER=0.90, Apoptosis=0.71</li>
+          </ul>
+        </div>
+        
+      </div>
+    </div>
+
+    <h3 style="margin-top:18px; font-size:14px; color:#93c5fd;">3D Binding Affinity &amp; Off-Target Selectivity Matrix</h3>
+    <table>
+      <thead><tr><th>Target</th><th>UniProt</th><th>Kd (nM)</th><th>pIC50</th><th>ipTM</th><th>Selectivity</th><th>Gate</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>EGFR_KINASE_DOMAIN (Primary)</strong></td>
+          <td>—</td><td>16.98</td>
+          <td>7.77</td><td>0.815</td>
+          <td>1.0x</td><td><span class="badge badge-pass">PRIMARY</span></td>
+        </tr>
+        
+        <tr>
+          <td>hERG</td><td>Q12809</td>
+          <td>1.15</td><td>8.94</td><td>0.865</td>
+          <td>0.07x</td>
+          <td><span class="badge badge-fail">FAIL (&lt;10x)</span></td>
+        </tr>
+        
+        <tr>
+          <td>CYP3A4</td><td>P08684</td>
+          <td>3890.45</td><td>5.41</td><td>0.547</td>
+          <td>229.12x</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+        </tr>
+        
+        <tr>
+          <td>CYP2D6</td><td>P10635</td>
+          <td>239.88</td><td>6.62</td><td>0.656</td>
+          <td>14.13x</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+        </tr>
+        
+        <tr>
+          <td>Nav1.5</td><td>Q14524</td>
+          <td>870.96</td><td>6.06</td><td>0.605</td>
+          <td>51.29x</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+        </tr>
+        
+        <tr>
+          <td>HepG2</td><td>O95342</td>
+          <td>741.31</td><td>6.13</td><td>0.612</td>
+          <td>43.66x</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+        </tr>
+        
+      </tbody>
+    </table>
+
+    <h3 style="margin-top:18px; font-size:14px; color:#93c5fd;">Counterfactual Transcriptome Perturbations</h3>
+    
+    <div style="margin-bottom:10px;">
+      <div style="font-size:13px; margin-bottom:4px;">
+        <strong>HepG2</strong> (1.0 µM, 24h) —
+        <span class="badge badge-fail">CRITICAL</span>
+      </div>
+      <pre><think>
+1. Target Engagement: At 1.0 uM, CP-EGFR-v1 achieves 98.3% occupancy of EGFR_KINASE_DOMAIN (Kd=16.98 nM) and exhibits 80.7% off-target inhibition of CYP2D6 (Kd=239.88 nM).
+2. Causal Cascade: Inhibition of CYP2D6 disrupts Hepatic xenobiotic monooxygenase clearance & ER unfolded protein response (PERK/ATF4), leading to significant upregulation of DDIT3, ATF4, HSPA5, GDF15 and suppression of CYP2D6, HNF4A, ABCB11, PCK1 (KEGG:hsa04141).
+3. Toxicity Mapping: Sustained activation of KEGG:hsa04141 in HepG2 at 24h correlates with Metabolic DDI & ER-stress-mediated hepatocellular injury.
+</think>
+### Counterfactual Perturbation Summary
+- **Top Upregulated Genes (log2FC > 1.5):** DDIT3 (+3.31), ATF4 (+3.04), HSPA5 (+2.78), GDF15 (+2.74), TRIB3 (+2.52), ATF3 (+2.50)
+- **Top Downregulated Genes (log2FC < -1.5):** CYP2D6 (-3.04), HNF4A (-2.80), ABCB11 (-2.74), PCK1 (-2.56), NR1H4 (-2.52), APOB (-2.31)
+- **Disrupted Pathways:** KEGG:hsa04141 Protein processing in endoplasmic reticulum & metabolic clearance stress (NES=2.58, FDR=0.00177); KEGG:hsa04976 Bile secretion disruption, cholestatic stress & mitochondrial apoptosis (NES=2.39, FDR=0.00316); KEGG:hsa04261 Adrenergic signaling & cardiac repolarization (IKr / QT prolongation) (NES=1.71, FDR=0.02601)
+- **Toxicity Risk Assessment:** CRITICAL — CYP2D6 inhibition produces poor-metabolizer phenocopying and intracellular parent-drug accumulation, inducing PERK/ATF4/CHOP (DDIT3) ER stress and mitochondrial integrated stress marker GDF15.</pre>
+    </div>
+    
+    <div style="margin-bottom:10px;">
+      <div style="font-size:13px; margin-bottom:4px;">
+        <strong>iPSC-CM</strong> (1.0 µM, 24h) —
+        <span class="badge badge-fail">CRITICAL</span>
+      </div>
+      <pre><think>
+1. Target Engagement: At 1.0 uM, CP-EGFR-v1 achieves 98.3% occupancy of EGFR_KINASE_DOMAIN (Kd=16.98 nM) and exhibits 99.9% off-target inhibition of hERG (Kd=1.15 nM).
+2. Causal Cascade: Inhibition of hERG disrupts KCNH2 delayed-rectifier IKr potassium current & calcineurin/NFAT calcium cycling, leading to significant upregulation of NPPA, NPPB, ATF3, EGR1 and suppression of KCNH2, KCNQ1, SCN5A, ATP2A2 (KEGG:hsa04261).
+3. Toxicity Mapping: Sustained activation of KEGG:hsa04261 in iPSC-CM at 24h correlates with QT interval prolongation & Torsades de Pointes arrhythmia risk.
+</think>
+### Counterfactual Perturbation Summary
+- **Top Upregulated Genes (log2FC > 1.5):** NPPA (+3.70), NPPB (+3.40), ATF3 (+3.11), EGR1 (+2.85), DDIT3 (+2.81), FOS (+2.63)
+- **Top Downregulated Genes (log2FC < -1.5):** KCNH2 (-3.40), KCNQ1 (-3.13), SCN5A (-2.86), ATP2A2 (-2.59), GJA1 (-2.42), RYR2 (-2.31)
+- **Disrupted Pathways:** KEGG:hsa04261 Adrenergic signaling & cardiac repolarization (IKr / QT prolongation) (NES=2.8, FDR=0.00019); KEGG:hsa05412 Arrhythmogenic cardiac conduction & ion-channel depolarization arrest (NES=2.32, FDR=0.00396); KEGG:hsa04976 Bile secretion disruption, cholestatic stress & mitochondrial apoptosis (NES=1.72, FDR=0.02501)
+- **Toxicity Risk Assessment:** CRITICAL — Direct KCNH2 (hERG) pore block suppresses IKr repolarizing current, prolonging action potential duration (APD90), triggering early afterdepolarizations (EADs) and compensatory natriuretic peptide (NPPA/NPPB) + calcium-handling transcriptional remodeling.</pre>
+    </div>
+    
+
+    
+    <h3 style="margin-top:18px; font-size:14px; color:#93c5fd;">JUMP-CP 5-Channel Cell Painting Visual Critic</h3>
+    <div style="font-size:13px; color:#d1d5db; margin-bottom:8px;">JUMP-CP visual critic FLAG (CRITICAL risk): Detected mitochondrial depolarization (MitoTracker z=-4.73, p=0.92); ER stress dilation (ConA z=4.42, p=0.90); acute apoptotic nuclear condensation (Hoechst z=2.43, p=0.71). Recommends reducing lipophilicity / cationic amphiphilicity or removing electrophilic motifs.</div>
+    <table>
+      <thead><tr><th>Channel</th><th>Stain</th><th>Organelle</th><th>Z-Score</th><th>Magnitude</th><th>Status</th></tr></thead>
+      <tbody>
+        
+        
+        <tr>
+          <td><strong>DNA</strong></td><td>Hoechst 33342</td><td>Nucleus (chromatin condensation / pyknosis)</td>
+          <td>+2.43</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:54%; background:#f59e0b;"></div></div></td>
+          <td><span class="badge badge-warn">ELEVATED</span></td>
+        </tr>
+        
+        
+        <tr>
+          <td><strong>ER</strong></td><td>Concanavalin A</td><td>Endoplasmic Reticulum (dilation / UPR stress)</td>
+          <td>+4.42</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:98%; background:#ef4444;"></div></div></td>
+          <td><span class="badge badge-fail">CRITICAL</span></td>
+        </tr>
+        
+        
+        <tr>
+          <td><strong>RNA</strong></td><td>SYTO 14</td><td>Nucleoli & Cytoplasmic RNA (transcriptional arrest)</td>
+          <td>-1.46</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:32%; background:#10b981;"></div></div></td>
+          <td><span class="badge badge-pass">NORMAL</span></td>
+        </tr>
+        
+        
+        <tr>
+          <td><strong>AGP</strong></td><td>Phalloidin / WGA</td><td>Actin Cytoskeleton, Golgi & Plasma Membrane</td>
+          <td>-1.90</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:42%; background:#f59e0b;"></div></div></td>
+          <td><span class="badge badge-warn">ELEVATED</span></td>
+        </tr>
+        
+        
+        <tr>
+          <td><strong>Mito</strong></td><td>MitoTracker Deep Red</td><td>Mitochondria (membrane potential / fragmentation)</td>
+          <td>-4.73</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:100%; background:#ef4444;"></div></div></td>
+          <td><span class="badge badge-fail">CRITICAL</span></td>
+        </tr>
+        
+      </tbody>
+    </table>
+    
+  </div>
+  
+  <div class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap;">
+      <h2>Iteration 2: CP-EGFR-v2 (Composite Score: 76.42/100)</h2>
+      <span class="badge badge-warn">REDESIGN</span>
+    </div>
+    <div class="grid-2">
+      <div class="mol-box">
+        <?xml version='1.0' encoding='iso-8859-1'?>
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='300px' height='190px' viewBox='0 0 300 190'>
+<!-- END OF HEADER -->
+<rect style='opacity:1.0;fill:#FFFFFF;stroke:none' width='300.0' height='190.0' x='0.0' y='0.0'> </rect>
+<path class='bond-0 atom-0 atom-1' d='M 114.1,69.0 L 110.1,77.4' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 110.1,77.4 L 106.1,85.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 111.1,67.6 L 107.1,76.0' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 107.1,76.0 L 103.1,84.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 105.0,84.3 L 117.6,102.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 117.6,102.5 L 139.6,100.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 139.6,100.7 L 152.2,118.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 151.1,117.3 L 147.1,125.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 147.1,125.7 L 143.1,134.2' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 154.1,118.7 L 150.1,127.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 150.1,127.2 L 146.1,135.6' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-4 atom-6' d='M 152.2,118.8 L 161.6,118.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-4 atom-6' d='M 161.6,118.1 L 171.1,117.3' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 176.9,120.9 L 181.8,128.1' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 181.8,128.1 L 186.8,135.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 186.8,135.2 L 208.8,133.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 208.8,133.4 L 218.3,113.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-9 atom-10' d='M 218.3,113.4 L 225.5,118.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-9 atom-10' d='M 225.5,118.6 L 232.7,123.7' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-9 atom-11' d='M 218.3,113.4 L 234.0,97.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-11 atom-11 atom-12' d='M 234.0,97.9 L 255.3,103.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-12 atom-12 atom-13' d='M 255.3,103.7 L 271.0,88.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-12 atom-12 atom-13' d='M 254.3,100.0 L 267.3,87.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-13 atom-13 atom-14' d='M 271.0,88.2 L 265.4,66.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-14 atom-14 atom-15' d='M 265.4,66.8 L 271.7,60.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-14 atom-14 atom-15' d='M 271.7,60.6 L 278.0,54.4' style='fill:none;fill-rule:evenodd;stroke:#00CC00;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-15 atom-14 atom-16' d='M 265.4,66.8 L 244.1,61.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-15 atom-14 atom-16' d='M 262.7,69.5 L 245.1,64.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-16 atom-16 atom-17' d='M 244.1,61.0 L 228.4,76.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-17 atom-9 atom-18' d='M 218.3,113.4 L 205.7,95.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-18 atom-18 atom-19' d='M 205.7,95.3 L 183.7,97.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-19 atom-1 atom-20' d='M 105.0,84.3 L 83.0,86.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-20 atom-20 atom-21' d='M 83.0,86.1 L 70.4,67.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-21 atom-21 atom-22' d='M 70.4,67.9 L 48.3,69.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-21 atom-21 atom-22' d='M 68.7,71.4 L 50.5,72.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-22 atom-22 atom-23' d='M 48.3,69.7 L 38.9,89.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-23 atom-23 atom-24' d='M 38.9,89.7 L 29.2,90.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-23 atom-23 atom-24' d='M 29.2,90.5 L 19.5,91.3' style='fill:none;fill-rule:evenodd;stroke:#33CCCC;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-24 atom-23 atom-25' d='M 38.9,89.7 L 51.5,107.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-24 atom-23 atom-25' d='M 42.7,89.4 L 53.1,104.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-25 atom-25 atom-26' d='M 51.5,107.9 L 73.5,106.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-26 atom-19 atom-6' d='M 183.7,97.1 L 179.8,105.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-26 atom-19 atom-6' d='M 179.8,105.1 L 176.0,113.2' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-27 atom-26 atom-20' d='M 73.5,106.1 L 83.0,86.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-27 atom-26 atom-20' d='M 71.3,102.9 L 79.1,86.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-28 atom-17 atom-11' d='M 228.4,76.5 L 234.0,97.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-28 atom-17 atom-11' d='M 232.1,77.5 L 236.7,95.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 105.6,85.2 L 105.0,84.3 L 103.9,84.4' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 116.9,101.6 L 117.6,102.5 L 118.7,102.4' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 138.5,100.7 L 139.6,100.7 L 140.2,101.6' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 151.5,117.9 L 152.2,118.8 L 152.6,118.8' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 186.5,134.9 L 186.8,135.2 L 187.9,135.1' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 207.7,133.5 L 208.8,133.4 L 209.3,132.4' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 254.2,103.4 L 255.3,103.7 L 256.1,103.0' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 270.2,89.0 L 271.0,88.2 L 270.7,87.1' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 245.2,61.3 L 244.1,61.0 L 243.3,61.7' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 229.2,75.7 L 228.4,76.5 L 228.7,77.6' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 206.3,96.2 L 205.7,95.3 L 204.6,95.3' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 184.8,97.0 L 183.7,97.1 L 183.5,97.5' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 71.0,68.8 L 70.4,67.9 L 69.3,68.0' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 49.5,69.6 L 48.3,69.7 L 47.9,70.7' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 50.8,107.0 L 51.5,107.9 L 52.6,107.8' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 72.4,106.2 L 73.5,106.1 L 74.0,105.1' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-0' d='M 111.6 64.3
+Q 111.6 62.8, 112.3 62.0
+Q 113.1 61.1, 114.4 61.1
+Q 115.8 61.1, 116.6 62.0
+Q 117.3 62.8, 117.3 64.3
+Q 117.3 65.8, 116.6 66.7
+Q 115.8 67.6, 114.4 67.6
+Q 113.1 67.6, 112.3 66.7
+Q 111.6 65.8, 111.6 64.3
+M 114.4 66.9
+Q 115.4 66.9, 115.9 66.2
+Q 116.4 65.6, 116.4 64.3
+Q 116.4 63.1, 115.9 62.5
+Q 115.4 61.8, 114.4 61.8
+Q 113.5 61.8, 113.0 62.5
+Q 112.5 63.1, 112.5 64.3
+Q 112.5 65.6, 113.0 66.2
+Q 113.5 66.9, 114.4 66.9
+' fill='#FF0000'/>
+<path class='atom-5' d='M 139.8 138.8
+Q 139.8 137.3, 140.6 136.5
+Q 141.3 135.7, 142.7 135.7
+Q 144.1 135.7, 144.8 136.5
+Q 145.6 137.3, 145.6 138.8
+Q 145.6 140.4, 144.8 141.2
+Q 144.1 142.1, 142.7 142.1
+Q 141.3 142.1, 140.6 141.2
+Q 139.8 140.4, 139.8 138.8
+M 142.7 141.4
+Q 143.7 141.4, 144.2 140.7
+Q 144.7 140.1, 144.7 138.8
+Q 144.7 137.6, 144.2 137.0
+Q 143.7 136.4, 142.7 136.4
+Q 141.8 136.4, 141.2 137.0
+Q 140.7 137.6, 140.7 138.8
+Q 140.7 140.1, 141.2 140.7
+Q 141.8 141.4, 142.7 141.4
+' fill='#FF0000'/>
+<path class='atom-6' d='M 172.8 113.9
+L 174.9 117.2
+Q 175.1 117.6, 175.4 118.1
+Q 175.7 118.7, 175.7 118.8
+L 175.7 113.9
+L 176.6 113.9
+L 176.6 120.2
+L 175.7 120.2
+L 173.5 116.5
+Q 173.3 116.1, 173.0 115.6
+Q 172.7 115.1, 172.6 115.0
+L 172.6 120.2
+L 171.8 120.2
+L 171.8 113.9
+L 172.8 113.9
+' fill='#0000FF'/>
+<path class='atom-10' d='M 233.4 126.2
+Q 233.4 124.7, 234.2 123.9
+Q 234.9 123.1, 236.3 123.1
+Q 237.7 123.1, 238.4 123.9
+Q 239.2 124.7, 239.2 126.2
+Q 239.2 127.8, 238.4 128.6
+Q 237.7 129.5, 236.3 129.5
+Q 234.9 129.5, 234.2 128.6
+Q 233.4 127.8, 233.4 126.2
+M 236.3 128.8
+Q 237.2 128.8, 237.8 128.1
+Q 238.3 127.5, 238.3 126.2
+Q 238.3 125.0, 237.8 124.4
+Q 237.2 123.8, 236.3 123.8
+Q 235.3 123.8, 234.8 124.4
+Q 234.3 125.0, 234.3 126.2
+Q 234.3 127.5, 234.8 128.1
+Q 235.3 128.8, 236.3 128.8
+' fill='#FF0000'/>
+<path class='atom-10' d='M 240.1 123.1
+L 241.0 123.1
+L 241.0 125.8
+L 244.2 125.8
+L 244.2 123.1
+L 245.0 123.1
+L 245.0 129.4
+L 244.2 129.4
+L 244.2 126.5
+L 241.0 126.5
+L 241.0 129.4
+L 240.1 129.4
+L 240.1 123.1
+' fill='#FF0000'/>
+<path class='atom-15' d='M 278.7 51.5
+Q 278.7 49.9, 279.4 49.1
+Q 280.2 48.3, 281.6 48.3
+Q 282.9 48.3, 283.6 49.2
+L 283.0 49.7
+Q 282.5 49.0, 281.6 49.0
+Q 280.6 49.0, 280.1 49.7
+Q 279.6 50.3, 279.6 51.5
+Q 279.6 52.7, 280.1 53.4
+Q 280.7 54.0, 281.7 54.0
+Q 282.4 54.0, 283.2 53.6
+L 283.4 54.2
+Q 283.1 54.5, 282.6 54.6
+Q 282.1 54.7, 281.5 54.7
+Q 280.2 54.7, 279.4 53.9
+Q 278.7 53.0, 278.7 51.5
+' fill='#00CC00'/>
+<path class='atom-15' d='M 284.2 47.9
+L 285.0 47.9
+L 285.0 54.6
+L 284.2 54.6
+L 284.2 47.9
+' fill='#00CC00'/>
+<path class='atom-24' d='M 15.0 88.4
+L 18.7 88.4
+L 18.7 89.1
+L 15.8 89.1
+L 15.8 91.0
+L 18.4 91.0
+L 18.4 91.7
+L 15.8 91.7
+L 15.8 94.6
+L 15.0 94.6
+L 15.0 88.4
+' fill='#33CCCC'/>
+</svg>
+
+        <div style="font-size:11px; color:#4b5563; margin-top:4px;">C21H21ClFNO3 &middot; MW 389.85</div>
+      </div>
+      <div>
+        <div style="margin-bottom:8px;"><strong>SMILES:</strong> <code>O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1</code></div>
+        
+        <div style="margin-bottom:10px; padding:10px; background:#0f172a; border-left:3px solid #38bdf8; border-radius:6px; font-size:13px;">
+          <strong>MedChem Redesign Applied:</strong> Aliphatic Basic Amine Linker -> Carboxamide Bioisostere
+          (ΔcLogP -0.48, ΔTPSA +17.1)<br>
+          <span style="color:#9ca3af;">Convert methylene adjacent to basic cyclic amine into a neutral amide carbonyl to abolish hERG/Nav1.5 basic-amine pore block.</span>
+        </div>
+        
+        <div style="font-size:13px; color:#d1d5db; margin-bottom:10px;">
+          <strong>ADMET:</strong> QED 0.788 &middot; SA 2.14 &middot; cLogP 3.95 &middot;
+          TPSA 57.61 Å² &middot; BBB MODERATE (CNS MPO 4.32) &middot;
+          Retrosynthesis 3 steps
+        </div>
+        
+        <div style="font-size:13px; color:#fca5a5;">
+          <strong>Bottlenecks:</strong>
+          <ul style="margin:6px 0 0 18px;">
+            <li>Causal transcriptome toxicity in HepG2 (HIGH): Bile secretion disruption, cholestatic stress & mitochondrial apoptosis</li><li>Causal transcriptome toxicity in iPSC-CM (CRITICAL): Adrenergic signaling & cardiac repolarization (IKr / QT prolongation)</li><li>Cell Painting phenotypic stress (HIGH): Mito=0.63, ER=0.63, Apoptosis=0.43</li>
+          </ul>
+        </div>
+        
+      </div>
+    </div>
+
+    <h3 style="margin-top:18px; font-size:14px; color:#93c5fd;">3D Binding Affinity &amp; Off-Target Selectivity Matrix</h3>
+    <table>
+      <thead><tr><th>Target</th><th>UniProt</th><th>Kd (nM)</th><th>pIC50</th><th>ipTM</th><th>Selectivity</th><th>Gate</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>EGFR_KINASE_DOMAIN (Primary)</strong></td>
+          <td>—</td><td>5.13</td>
+          <td>8.29</td><td>0.86</td>
+          <td>1.0x</td><td><span class="badge badge-pass">PRIMARY</span></td>
+        </tr>
+        
+        <tr>
+          <td>hERG</td><td>Q12809</td>
+          <td>234.42</td><td>6.63</td><td>0.657</td>
+          <td>45.7x</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+        </tr>
+        
+        <tr>
+          <td>CYP3A4</td><td>P08684</td>
+          <td>6760.83</td><td>5.17</td><td>0.525</td>
+          <td>1317.9x</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+        </tr>
+        
+        <tr>
+          <td>CYP2D6</td><td>P10635</td>
+          <td>5248.07</td><td>5.28</td><td>0.535</td>
+          <td>1023.02x</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+        </tr>
+        
+        <tr>
+          <td>Nav1.5</td><td>Q14524</td>
+          <td>22908.68</td><td>4.64</td><td>0.478</td>
+          <td>4465.63x</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+        </tr>
+        
+        <tr>
+          <td>HepG2</td><td>O95342</td>
+          <td>1479.11</td><td>5.83</td><td>0.585</td>
+          <td>288.33x</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+        </tr>
+        
+      </tbody>
+    </table>
+
+    <h3 style="margin-top:18px; font-size:14px; color:#93c5fd;">Counterfactual Transcriptome Perturbations</h3>
+    
+    <div style="margin-bottom:10px;">
+      <div style="font-size:13px; margin-bottom:4px;">
+        <strong>HepG2</strong> (1.0 µM, 24h) —
+        <span class="badge badge-fail">HIGH</span>
+      </div>
+      <pre><think>
+1. Target Engagement: At 1.0 uM, CP-EGFR-v2 achieves 99.5% occupancy of EGFR_KINASE_DOMAIN (Kd=5.13 nM) and exhibits 40.3% off-target inhibition of HepG2 (Kd=1479.11 nM).
+2. Causal Cascade: Inhibition of HepG2 disrupts BSEP (ABCB11) bile-acid efflux & mitochondrial Complex I/III electron transport, leading to significant upregulation of DDIT3, GDF15, ATF3, BAX and suppression of ABCB11, NR1H4, PPARGC1A, CPT1A (KEGG:hsa04976).
+3. Toxicity Mapping: Sustained activation of KEGG:hsa04976 in HepG2 at 24h correlates with Cholestatic liver injury, mitochondrial depolarization & hepatocellular apoptosis.
+</think>
+### Counterfactual Perturbation Summary
+- **Top Upregulated Genes (log2FC > 1.5):** DDIT3 (+2.44), GDF15 (+2.24), ATF3 (+2.05), BAX (+1.85), BBC3 (+1.66)
+- **Top Downregulated Genes (log2FC < -1.5):** ABCB11 (-2.24), NR1H4 (-2.06), PPARGC1A (-1.88), CPT1A (-1.70), ALB (-1.52)
+- **Disrupted Pathways:** KEGG:hsa04976 Bile secretion disruption, cholestatic stress & mitochondrial apoptosis (NES=2.08, FDR=0.00827)
+- **Toxicity Risk Assessment:** HIGH — Dual inhibition of BSEP (ABCB11) and mitochondrial oxidative phosphorylation causes intracellular bile-salt accumulation, collapse of FXR (NR1H4) / PGC-1alpha (PPARGC1A) homeostasis, and pro-apoptotic activation of CHOP (DDIT3), PUMA (BBC3), and BAX.</pre>
+    </div>
+    
+    <div style="margin-bottom:10px;">
+      <div style="font-size:13px; margin-bottom:4px;">
+        <strong>iPSC-CM</strong> (1.0 µM, 24h) —
+        <span class="badge badge-fail">CRITICAL</span>
+      </div>
+      <pre><think>
+1. Target Engagement: At 1.0 uM, CP-EGFR-v2 achieves 99.5% occupancy of EGFR_KINASE_DOMAIN (Kd=5.13 nM) and exhibits 81.0% off-target inhibition of hERG (Kd=234.42 nM).
+2. Causal Cascade: Inhibition of hERG disrupts KCNH2 delayed-rectifier IKr potassium current & calcineurin/NFAT calcium cycling, leading to significant upregulation of NPPA, NPPB, ATF3, DDIT3 and suppression of KCNH2, KCNQ1, SCN5A, ATP2A2 (KEGG:hsa04261).
+3. Toxicity Mapping: Sustained activation of KEGG:hsa04261 in iPSC-CM at 24h correlates with QT interval prolongation & Torsades de Pointes arrhythmia risk.
+</think>
+### Counterfactual Perturbation Summary
+- **Top Upregulated Genes (log2FC > 1.5):** NPPA (+3.70), NPPB (+3.40), ATF3 (+3.11), DDIT3 (+2.81), HMOX1 (+2.52), CACNA1C (+2.22)
+- **Top Downregulated Genes (log2FC < -1.5):** KCNH2 (-3.40), KCNQ1 (-3.13), SCN5A (-2.86), ATP2A2 (-2.59), RYR2 (-2.31)
+- **Disrupted Pathways:** KEGG:hsa04261 Adrenergic signaling & cardiac repolarization (IKr / QT prolongation) (NES=2.8, FDR=0.00058)
+- **Toxicity Risk Assessment:** CRITICAL — Direct KCNH2 (hERG) pore block suppresses IKr repolarizing current, prolonging action potential duration (APD90), triggering early afterdepolarizations (EADs) and compensatory natriuretic peptide (NPPA/NPPB) + calcium-handling transcriptional remodeling.</pre>
+    </div>
+    
+
+    
+    <h3 style="margin-top:18px; font-size:14px; color:#93c5fd;">JUMP-CP 5-Channel Cell Painting Visual Critic</h3>
+    <div style="font-size:13px; color:#d1d5db; margin-bottom:8px;">JUMP-CP visual critic FLAG (HIGH risk): Detected mitochondrial depolarization (MitoTracker z=-2.85, p=0.63); ER stress dilation (ConA z=2.74, p=0.63). Recommends reducing lipophilicity / cationic amphiphilicity or removing electrophilic motifs.</div>
+    <table>
+      <thead><tr><th>Channel</th><th>Stain</th><th>Organelle</th><th>Z-Score</th><th>Magnitude</th><th>Status</th></tr></thead>
+      <tbody>
+        
+        
+        <tr>
+          <td><strong>DNA</strong></td><td>Hoechst 33342</td><td>Nucleus (chromatin condensation / pyknosis)</td>
+          <td>+1.81</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:40%; background:#f59e0b;"></div></div></td>
+          <td><span class="badge badge-warn">ELEVATED</span></td>
+        </tr>
+        
+        
+        <tr>
+          <td><strong>ER</strong></td><td>Concanavalin A</td><td>Endoplasmic Reticulum (dilation / UPR stress)</td>
+          <td>+2.74</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:60%; background:#f59e0b;"></div></div></td>
+          <td><span class="badge badge-warn">ELEVATED</span></td>
+        </tr>
+        
+        
+        <tr>
+          <td><strong>RNA</strong></td><td>SYTO 14</td><td>Nucleoli & Cytoplasmic RNA (transcriptional arrest)</td>
+          <td>-1.22</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:27%; background:#10b981;"></div></div></td>
+          <td><span class="badge badge-pass">NORMAL</span></td>
+        </tr>
+        
+        
+        <tr>
+          <td><strong>AGP</strong></td><td>Phalloidin / WGA</td><td>Actin Cytoskeleton, Golgi & Plasma Membrane</td>
+          <td>-1.22</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:27%; background:#10b981;"></div></div></td>
+          <td><span class="badge badge-pass">NORMAL</span></td>
+        </tr>
+        
+        
+        <tr>
+          <td><strong>Mito</strong></td><td>MitoTracker Deep Red</td><td>Mitochondria (membrane potential / fragmentation)</td>
+          <td>-2.85</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:63%; background:#ef4444;"></div></div></td>
+          <td><span class="badge badge-fail">CRITICAL</span></td>
+        </tr>
+        
+      </tbody>
+    </table>
+    
+  </div>
+  
+  <div class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap;">
+      <h2>Iteration 3: CP-EGFR-v3 (Composite Score: 96.0/100)</h2>
+      <span class="badge badge-pass">APPROVED</span>
+    </div>
+    <div class="grid-2">
+      <div class="mol-box">
+        <?xml version='1.0' encoding='iso-8859-1'?>
+<svg version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='300px' height='190px' viewBox='0 0 300 190'>
+<!-- END OF HEADER -->
+<rect style='opacity:1.0;fill:#FFFFFF;stroke:none' width='300.0' height='190.0' x='0.0' y='0.0'> </rect>
+<path class='bond-0 atom-0 atom-1' d='M 270.1,125.1 L 261.2,123.2' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-0 atom-0 atom-1' d='M 261.2,123.2 L 252.3,121.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 251.8,119.5 L 246.0,125.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 246.0,125.9 L 240.3,132.2' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 254.1,121.7 L 248.4,128.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 248.4,128.0 L 242.6,134.3' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-1 atom-3' d='M 252.3,121.3 L 245.8,101.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 245.8,101.1 L 260.1,85.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 260.1,85.4 L 253.6,65.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 256.5,84.6 L 251.1,67.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 253.6,65.2 L 259.2,59.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 259.2,59.0 L 264.8,52.8' style='fill:none;fill-rule:evenodd;stroke:#00CC00;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-5 atom-7' d='M 253.6,65.2 L 232.9,60.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 232.9,60.7 L 218.6,76.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-7 atom-8' d='M 234.0,64.2 L 222.2,77.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-9' d='M 218.6,76.4 L 225.1,96.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-9 atom-9 atom-10' d='M 225.1,96.6 L 210.9,112.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-10 atom-11' d='M 210.9,112.3 L 218.1,116.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-10 atom-10 atom-11' d='M 218.1,116.9 L 225.3,121.4' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-11 atom-10 atom-12' d='M 210.9,112.3 L 197.9,95.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-12 atom-12 atom-13' d='M 197.9,95.6 L 176.8,98.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-13 atom-13 atom-14' d='M 176.8,98.5 L 173.6,106.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-13 atom-13 atom-14' d='M 173.6,106.4 L 170.4,114.4' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-14 atom-14 atom-15' d='M 165.9,118.5 L 156.8,119.7' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-14 atom-14 atom-15' d='M 156.8,119.7 L 147.8,121.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-15 atom-15 atom-16' d='M 146.7,119.5 L 143.3,127.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-15 atom-15 atom-16' d='M 143.3,127.9 L 139.9,136.3' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-15 atom-15 atom-16' d='M 149.7,120.7 L 146.2,129.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-15 atom-15 atom-16' d='M 146.2,129.1 L 142.8,137.5' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-16 atom-15 atom-17' d='M 147.8,121.0 L 134.8,104.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-17 atom-17 atom-18' d='M 134.8,104.2 L 113.8,107.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-18 atom-18 atom-19' d='M 113.8,107.1 L 100.8,90.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-19 atom-19 atom-20' d='M 101.9,91.8 L 105.3,83.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-19 atom-19 atom-20' d='M 105.3,83.5 L 108.7,75.1' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-19 atom-19 atom-20' d='M 99.0,90.6 L 102.4,82.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-19 atom-19 atom-20' d='M 102.4,82.3 L 105.8,73.9' style='fill:none;fill-rule:evenodd;stroke:#FF0000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-20 atom-19 atom-21' d='M 100.8,90.3 L 79.8,93.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-21 atom-21 atom-22' d='M 79.8,93.2 L 66.8,76.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-22 atom-22 atom-23' d='M 66.8,76.5 L 45.8,79.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-22 atom-22 atom-23' d='M 65.4,79.9 L 48.1,82.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-23 atom-23 atom-24' d='M 45.8,79.4 L 37.8,99.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-24 atom-24 atom-25' d='M 37.8,99.0 L 28.5,100.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-24 atom-24 atom-25' d='M 28.5,100.3 L 19.3,101.5' style='fill:none;fill-rule:evenodd;stroke:#33CCCC;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-25 atom-24 atom-26' d='M 37.8,99.0 L 50.8,115.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-25 atom-24 atom-26' d='M 41.4,98.5 L 52.2,112.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-26 atom-26 atom-27' d='M 50.8,115.7 L 71.8,112.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-27 atom-14 atom-28' d='M 171.7,121.8 L 176.8,128.3' style='fill:none;fill-rule:evenodd;stroke:#0000FF;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-27 atom-14 atom-28' d='M 176.8,128.3 L 181.8,134.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-28 atom-28 atom-29' d='M 181.8,134.8 L 202.8,132.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-29 atom-9 atom-3' d='M 225.1,96.6 L 245.8,101.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-29 atom-9 atom-3' d='M 227.6,93.9 L 244.7,97.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-30 atom-29 atom-10' d='M 202.8,132.0 L 210.9,112.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-31 atom-27 atom-21' d='M 71.8,112.9 L 79.8,93.2' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-31 atom-27 atom-21' d='M 69.6,110.0 L 76.2,93.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 252.8,121.4 L 252.3,121.3 L 252.0,120.3' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 259.4,86.2 L 260.1,85.4 L 259.7,84.4' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 233.9,60.9 L 232.9,60.7 L 232.1,61.5' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 219.3,75.6 L 218.6,76.4 L 218.9,77.4' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 198.5,96.4 L 197.9,95.6 L 196.8,95.7' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 177.9,98.3 L 176.8,98.5 L 176.7,98.9' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 148.3,120.9 L 147.8,121.0 L 147.2,120.1' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 135.5,105.1 L 134.8,104.2 L 133.8,104.4' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 114.9,107.0 L 113.8,107.1 L 113.2,106.3' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 101.5,91.2 L 100.8,90.3 L 99.8,90.5' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 67.5,77.3 L 66.8,76.5 L 65.8,76.6' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 46.9,79.2 L 45.8,79.4 L 45.4,80.3' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 50.1,114.9 L 50.8,115.7 L 51.8,115.6' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 70.8,113.0 L 71.8,112.9 L 72.2,111.9' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 181.6,134.5 L 181.8,134.8 L 182.9,134.7' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 201.8,132.1 L 202.8,132.0 L 203.2,131.0' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-0' d='M 271.7 122.8
+L 273.7 125.9
+Q 273.9 126.3, 274.2 126.8
+Q 274.5 127.4, 274.5 127.4
+L 274.5 122.8
+L 275.3 122.8
+L 275.3 128.8
+L 274.5 128.8
+L 272.4 125.3
+Q 272.1 124.9, 271.9 124.4
+Q 271.6 123.9, 271.5 123.8
+L 271.5 128.8
+L 270.8 128.8
+L 270.8 122.8
+L 271.7 122.8
+' fill='#0000FF'/>
+<path class='atom-0' d='M 276.5 122.8
+L 277.3 122.8
+L 277.3 125.3
+L 280.4 125.3
+L 280.4 122.8
+L 281.2 122.8
+L 281.2 128.8
+L 280.4 128.8
+L 280.4 126.0
+L 277.3 126.0
+L 277.3 128.8
+L 276.5 128.8
+L 276.5 122.8
+' fill='#0000FF'/>
+<path class='atom-0' d='M 282.3 128.6
+Q 282.5 128.2, 282.8 128.0
+Q 283.2 127.8, 283.7 127.8
+Q 284.3 127.8, 284.6 128.1
+Q 284.9 128.4, 284.9 129.0
+Q 284.9 129.6, 284.5 130.1
+Q 284.1 130.7, 283.2 131.3
+L 285.0 131.3
+L 285.0 131.8
+L 282.3 131.8
+L 282.3 131.4
+Q 283.1 130.9, 283.5 130.5
+Q 283.9 130.1, 284.2 129.7
+Q 284.4 129.4, 284.4 129.0
+Q 284.4 128.6, 284.2 128.4
+Q 284.0 128.2, 283.7 128.2
+Q 283.3 128.2, 283.1 128.3
+Q 282.9 128.5, 282.8 128.7
+L 282.3 128.6
+' fill='#0000FF'/>
+<path class='atom-2' d='M 235.3 137.0
+Q 235.3 135.6, 236.0 134.8
+Q 236.7 134.0, 238.1 134.0
+Q 239.4 134.0, 240.1 134.8
+Q 240.8 135.6, 240.8 137.0
+Q 240.8 138.5, 240.1 139.3
+Q 239.4 140.1, 238.1 140.1
+Q 236.7 140.1, 236.0 139.3
+Q 235.3 138.5, 235.3 137.0
+M 238.1 139.4
+Q 239.0 139.4, 239.5 138.8
+Q 240.0 138.2, 240.0 137.0
+Q 240.0 135.8, 239.5 135.2
+Q 239.0 134.6, 238.1 134.6
+Q 237.2 134.6, 236.7 135.2
+Q 236.2 135.8, 236.2 137.0
+Q 236.2 138.2, 236.7 138.8
+Q 237.2 139.4, 238.1 139.4
+' fill='#FF0000'/>
+<path class='atom-6' d='M 265.5 49.7
+Q 265.5 48.2, 266.2 47.4
+Q 266.9 46.6, 268.2 46.6
+Q 269.5 46.6, 270.1 47.5
+L 269.6 48.0
+Q 269.1 47.3, 268.2 47.3
+Q 267.3 47.3, 266.8 47.9
+Q 266.4 48.5, 266.4 49.7
+Q 266.4 50.9, 266.9 51.5
+Q 267.4 52.1, 268.3 52.1
+Q 269.0 52.1, 269.8 51.7
+L 270.0 52.3
+Q 269.7 52.5, 269.2 52.7
+Q 268.7 52.8, 268.2 52.8
+Q 266.9 52.8, 266.2 52.0
+Q 265.5 51.2, 265.5 49.7
+' fill='#00CC00'/>
+<path class='atom-6' d='M 270.8 46.3
+L 271.5 46.3
+L 271.5 52.7
+L 270.8 52.7
+L 270.8 46.3
+' fill='#00CC00'/>
+<path class='atom-11' d='M 226.0 123.6
+Q 226.0 122.2, 226.8 121.4
+Q 227.5 120.6, 228.8 120.6
+Q 230.1 120.6, 230.8 121.4
+Q 231.6 122.2, 231.6 123.6
+Q 231.6 125.1, 230.8 125.9
+Q 230.1 126.8, 228.8 126.8
+Q 227.5 126.8, 226.8 125.9
+Q 226.0 125.1, 226.0 123.6
+M 228.8 126.1
+Q 229.7 126.1, 230.2 125.5
+Q 230.7 124.8, 230.7 123.6
+Q 230.7 122.5, 230.2 121.9
+Q 229.7 121.3, 228.8 121.3
+Q 227.9 121.3, 227.4 121.9
+Q 226.9 122.5, 226.9 123.6
+Q 226.9 124.9, 227.4 125.5
+Q 227.9 126.1, 228.8 126.1
+' fill='#FF0000'/>
+<path class='atom-11' d='M 232.5 120.7
+L 233.3 120.7
+L 233.3 123.2
+L 236.4 123.2
+L 236.4 120.7
+L 237.2 120.7
+L 237.2 126.7
+L 236.4 126.7
+L 236.4 123.9
+L 233.3 123.9
+L 233.3 126.7
+L 232.5 126.7
+L 232.5 120.7
+' fill='#FF0000'/>
+<path class='atom-14' d='M 167.5 115.1
+L 169.5 118.3
+Q 169.7 118.6, 170.0 119.2
+Q 170.3 119.7, 170.3 119.8
+L 170.3 115.1
+L 171.1 115.1
+L 171.1 121.1
+L 170.3 121.1
+L 168.2 117.6
+Q 167.9 117.2, 167.7 116.7
+Q 167.4 116.3, 167.3 116.1
+L 167.3 121.1
+L 166.6 121.1
+L 166.6 115.1
+L 167.5 115.1
+' fill='#0000FF'/>
+<path class='atom-16' d='M 137.1 140.6
+Q 137.1 139.2, 137.8 138.4
+Q 138.5 137.6, 139.8 137.6
+Q 141.2 137.6, 141.9 138.4
+Q 142.6 139.2, 142.6 140.6
+Q 142.6 142.1, 141.9 142.9
+Q 141.1 143.7, 139.8 143.7
+Q 138.5 143.7, 137.8 142.9
+Q 137.1 142.1, 137.1 140.6
+M 139.8 143.1
+Q 140.7 143.1, 141.2 142.4
+Q 141.7 141.8, 141.7 140.6
+Q 141.7 139.4, 141.2 138.9
+Q 140.7 138.2, 139.8 138.2
+Q 138.9 138.2, 138.4 138.8
+Q 137.9 139.4, 137.9 140.6
+Q 137.9 141.8, 138.4 142.4
+Q 138.9 143.1, 139.8 143.1
+' fill='#FF0000'/>
+<path class='atom-20' d='M 106.1 70.7
+Q 106.1 69.3, 106.8 68.5
+Q 107.5 67.7, 108.8 67.7
+Q 110.2 67.7, 110.9 68.5
+Q 111.6 69.3, 111.6 70.7
+Q 111.6 72.2, 110.9 73.0
+Q 110.1 73.8, 108.8 73.8
+Q 107.5 73.8, 106.8 73.0
+Q 106.1 72.2, 106.1 70.7
+M 108.8 73.2
+Q 109.7 73.2, 110.2 72.6
+Q 110.7 71.9, 110.7 70.7
+Q 110.7 69.5, 110.2 69.0
+Q 109.7 68.4, 108.8 68.4
+Q 107.9 68.4, 107.4 68.9
+Q 106.9 69.5, 106.9 70.7
+Q 106.9 71.9, 107.4 72.6
+Q 107.9 73.2, 108.8 73.2
+' fill='#FF0000'/>
+<path class='atom-25' d='M 15.0 98.9
+L 18.6 98.9
+L 18.6 99.6
+L 15.8 99.6
+L 15.8 101.4
+L 18.3 101.4
+L 18.3 102.1
+L 15.8 102.1
+L 15.8 104.9
+L 15.0 104.9
+L 15.0 98.9
+' fill='#33CCCC'/>
+</svg>
+
+        <div style="font-size:11px; color:#4b5563; margin-top:4px;">C22H22ClFN2O4 &middot; MW 432.88</div>
+      </div>
+      <div>
+        <div style="margin-bottom:8px;"><strong>SMILES:</strong> <code>NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1</code></div>
+        
+        <div style="margin-bottom:10px; padding:10px; background:#0f172a; border-left:3px solid #38bdf8; border-radius:6px; font-size:13px;">
+          <strong>MedChem Redesign Applied:</strong> Aryl CH -> Carboxamide Polar Cap (Strong TPSA Boost)
+          (ΔcLogP -0.90, ΔTPSA +43.1)<br>
+          <span style="color:#9ca3af;">Append polar carboxamide at a solvent-exposed aromatic vector (+43.1 A^2 TPSA, -0.7 cLogP) to abolish residual hERG and BSEP/HepG2 binding.</span>
+        </div>
+        
+        <div style="font-size:13px; color:#d1d5db; margin-bottom:10px;">
+          <strong>ADMET:</strong> QED 0.685 &middot; SA 2.43 &middot; cLogP 3.05 &middot;
+          TPSA 100.7 Å² &middot; BBB LOW (CNS MPO 4.22) &middot;
+          Retrosynthesis 4 steps
+        </div>
+        
+        <div style="color:#10b981; font-size:13px; font-weight:600;">✓ All structural, selectivity (&ge;10x), causal transcriptomic, and phenotypic safety gates passed.</div>
+        
+      </div>
+    </div>
+
+    <h3 style="margin-top:18px; font-size:14px; color:#93c5fd;">3D Binding Affinity &amp; Off-Target Selectivity Matrix</h3>
+    <table>
+      <thead><tr><th>Target</th><th>UniProt</th><th>Kd (nM)</th><th>pIC50</th><th>ipTM</th><th>Selectivity</th><th>Gate</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>EGFR_KINASE_DOMAIN (Primary)</strong></td>
+          <td>—</td><td>1.91</td>
+          <td>8.72</td><td>0.896</td>
+          <td>1.0x</td><td><span class="badge badge-pass">PRIMARY</span></td>
+        </tr>
+        
+        <tr>
+          <td>hERG</td><td>Q12809</td>
+          <td>6025.6</td><td>5.22</td><td>0.53</td>
+          <td>3154.76x</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+        </tr>
+        
+        <tr>
+          <td>CYP3A4</td><td>P08684</td>
+          <td>22908.68</td><td>4.64</td><td>0.478</td>
+          <td>11994.07x</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+        </tr>
+        
+        <tr>
+          <td>CYP2D6</td><td>P10635</td>
+          <td>29512.09</td><td>4.53</td><td>0.468</td>
+          <td>15451.36x</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+        </tr>
+        
+        <tr>
+          <td>Nav1.5</td><td>Q14524</td>
+          <td>112201.85</td><td>3.95</td><td>0.415</td>
+          <td>58744.42x</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+        </tr>
+        
+        <tr>
+          <td>HepG2</td><td>O95342</td>
+          <td>144543.98</td><td>3.84</td><td>0.406</td>
+          <td>75677.48x</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+        </tr>
+        
+      </tbody>
+    </table>
+
+    <h3 style="margin-top:18px; font-size:14px; color:#93c5fd;">Counterfactual Transcriptome Perturbations</h3>
+    
+    <div style="margin-bottom:10px;">
+      <div style="font-size:13px; margin-bottom:4px;">
+        <strong>HepG2</strong> (1.0 µM, 24h) —
+        <span class="badge badge-pass">LOW</span>
+      </div>
+      <pre><think>
+1. Target Engagement: At 1.0 uM, CP-EGFR-v3 selectively saturates EGFR_KINASE_DOMAIN (99.8% occupancy) while maintaining minimal off-target engagement across the safety panel (highest CYP3A4 occupancy=4.2%).
+2. Causal Cascade: No off-target reaches the HepG2 perturbation threshold; xenobiotic oxidative stress (Nrf2), ER stress (CHOP/DDIT3), and cardiac repolarization pathways remain homeostatic.
+3. Toxicity Mapping: Absence of causal pathway disruption in HepG2 predicts LOW systemic toxicity risk.
+</think>
+### Counterfactual Perturbation Summary
+- **Top Upregulated Genes (log2FC > 1.5):** None (all below +1.5)
+- **Top Downregulated Genes (log2FC < -1.5):** None (all above -1.5)
+- **Disrupted Pathways:** None (homeostatic transcriptional state)
+- **Toxicity Risk Assessment:** LOW — Clean selectivity profile in HepG2 at 1.0 uM: primary target is engaged without triggering off-target hepatotoxic or cardiotoxic transcriptional cascades.</pre>
+    </div>
+    
+    <div style="margin-bottom:10px;">
+      <div style="font-size:13px; margin-bottom:4px;">
+        <strong>iPSC-CM</strong> (1.0 µM, 24h) —
+        <span class="badge badge-pass">LOW</span>
+      </div>
+      <pre><think>
+1. Target Engagement: At 1.0 uM, CP-EGFR-v3 selectively saturates EGFR_KINASE_DOMAIN (99.8% occupancy) while maintaining minimal off-target engagement across the safety panel (highest hERG occupancy=14.2%).
+2. Causal Cascade: No off-target reaches the iPSC-CM perturbation threshold; xenobiotic oxidative stress (Nrf2), ER stress (CHOP/DDIT3), and cardiac repolarization pathways remain homeostatic.
+3. Toxicity Mapping: Absence of causal pathway disruption in iPSC-CM predicts LOW systemic toxicity risk.
+</think>
+### Counterfactual Perturbation Summary
+- **Top Upregulated Genes (log2FC > 1.5):** None (all below +1.5)
+- **Top Downregulated Genes (log2FC < -1.5):** None (all above -1.5)
+- **Disrupted Pathways:** None (homeostatic transcriptional state)
+- **Toxicity Risk Assessment:** LOW — Clean selectivity profile in iPSC-CM at 1.0 uM: primary target is engaged without triggering off-target hepatotoxic or cardiotoxic transcriptional cascades.</pre>
+    </div>
+    
+
+    
+    <h3 style="margin-top:18px; font-size:14px; color:#93c5fd;">JUMP-CP 5-Channel Cell Painting Visual Critic</h3>
+    <div style="font-size:13px; color:#d1d5db; margin-bottom:8px;">JUMP-CP visual critic PASS (LOW risk): All 5 Cell Painting channels remain within DMSO vehicle tolerance (Mito stress=0.17, ER stress=0.17, Apoptosis=0.12; MW=432.9, cLogP=3.05, TPSA=100.7).</div>
+    <table>
+      <thead><tr><th>Channel</th><th>Stain</th><th>Organelle</th><th>Z-Score</th><th>Magnitude</th><th>Status</th></tr></thead>
+      <tbody>
+        
+        
+        <tr>
+          <td><strong>DNA</strong></td><td>Hoechst 33342</td><td>Nucleus (chromatin condensation / pyknosis)</td>
+          <td>+0.36</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:8%; background:#10b981;"></div></div></td>
+          <td><span class="badge badge-pass">NORMAL</span></td>
+        </tr>
+        
+        
+        <tr>
+          <td><strong>ER</strong></td><td>Concanavalin A</td><td>Endoplasmic Reticulum (dilation / UPR stress)</td>
+          <td>+0.58</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:12%; background:#10b981;"></div></div></td>
+          <td><span class="badge badge-pass">NORMAL</span></td>
+        </tr>
+        
+        
+        <tr>
+          <td><strong>RNA</strong></td><td>SYTO 14</td><td>Nucleoli & Cytoplasmic RNA (transcriptional arrest)</td>
+          <td>-0.39</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:8%; background:#10b981;"></div></div></td>
+          <td><span class="badge badge-pass">NORMAL</span></td>
+        </tr>
+        
+        
+        <tr>
+          <td><strong>AGP</strong></td><td>Phalloidin / WGA</td><td>Actin Cytoskeleton, Golgi & Plasma Membrane</td>
+          <td>-0.46</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:10%; background:#10b981;"></div></div></td>
+          <td><span class="badge badge-pass">NORMAL</span></td>
+        </tr>
+        
+        
+        <tr>
+          <td><strong>Mito</strong></td><td>MitoTracker Deep Red</td><td>Mitochondria (membrane potential / fragmentation)</td>
+          <td>-0.74</td>
+          <td><div class="bar-wrap"><div class="bar-fill" style="width:16%; background:#10b981;"></div></div></td>
+          <td><span class="badge badge-pass">NORMAL</span></td>
+        </tr>
+        
+      </tbody>
+    </table>
+    
+  </div>
+  
+
+  <div class="card">
+    <h2>MCP Tool Execution Audit Log</h2>
+    <table>
+      <thead><tr><th>Iter</th><th>Timestamp</th><th>Tool</th><th>MCP Status</th><th>Safety Gate</th><th>Latency</th><th>Summary</th></tr></thead>
+      <tbody>
+        
+        <tr>
+          <td>1</td>
+          <td><code>2026-12-24T15:19:58Z</code></td>
+          <td><code>fold_and_dock</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-warn">SAFETY_FLAG</span></td>
+          <td>1.88 ms</td>
+          <td>[direct] Primary EGFR_KINASE_DOMAIN Kd=16.98 nM (pIC50=7.77); min off-target selectivity=0.07x (FLAGGED <10x).</td>
+        </tr>
+        
+        <tr>
+          <td>1</td>
+          <td><code>2026-12-24T15:19:58Z</code></td>
+          <td><code>verify_admet_synthesis</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>103.67 ms</td>
+          <td>[direct] QED=0.759, SA=2.12 (PASS), cLogP=4.43, TPSA=40.54, BBB=HIGH, Retrosynthesis=3 steps, Alerts=0.</td>
+        </tr>
+        
+        <tr>
+          <td>1</td>
+          <td><code>2026-12-24T15:19:58Z</code></td>
+          <td><code>simulate_transcriptome</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-warn">SAFETY_FLAG</span></td>
+          <td>0.26 ms</td>
+          <td>[direct] HepG2 @ 1.0 uM -> Risk=CRITICAL, UP(>1.5)=15, DOWN(<-1.5)=11, Pathways=4.</td>
+        </tr>
+        
+        <tr>
+          <td>1</td>
+          <td><code>2026-12-24T15:19:58Z</code></td>
+          <td><code>simulate_transcriptome</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-warn">SAFETY_FLAG</span></td>
+          <td>0.14 ms</td>
+          <td>[direct] iPSC-CM @ 1.0 uM -> Risk=CRITICAL, UP(>1.5)=11, DOWN(<-1.5)=10, Pathways=3.</td>
+        </tr>
+        
+        <tr>
+          <td>1</td>
+          <td><code>2026-12-24T15:19:58Z</code></td>
+          <td><code>screen_cell_painting</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-warn">SAFETY_FLAG</span></td>
+          <td>0.27 ms</td>
+          <td>[direct] Risk=CRITICAL (FLAGGED); Mito=0.92, ER=0.90, Cyto=0.45, Apoptosis=0.71.</td>
+        </tr>
+        
+        <tr>
+          <td>2</td>
+          <td><code>2026-12-24T15:19:59Z</code></td>
+          <td><code>fold_and_dock</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>1.23 ms</td>
+          <td>[direct] Primary EGFR_KINASE_DOMAIN Kd=5.13 nM (pIC50=8.29); min off-target selectivity=45.7x (PASS).</td>
+        </tr>
+        
+        <tr>
+          <td>2</td>
+          <td><code>2026-12-24T15:19:59Z</code></td>
+          <td><code>verify_admet_synthesis</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>10.55 ms</td>
+          <td>[direct] QED=0.788, SA=2.14 (PASS), cLogP=3.95, TPSA=57.61, BBB=MODERATE, Retrosynthesis=3 steps, Alerts=0.</td>
+        </tr>
+        
+        <tr>
+          <td>2</td>
+          <td><code>2026-12-24T15:19:59Z</code></td>
+          <td><code>simulate_transcriptome</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-warn">SAFETY_FLAG</span></td>
+          <td>0.13 ms</td>
+          <td>[direct] HepG2 @ 1.0 uM -> Risk=HIGH, UP(>1.5)=5, DOWN(<-1.5)=5, Pathways=1.</td>
+        </tr>
+        
+        <tr>
+          <td>2</td>
+          <td><code>2026-12-24T15:19:59Z</code></td>
+          <td><code>simulate_transcriptome</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-warn">SAFETY_FLAG</span></td>
+          <td>0.09 ms</td>
+          <td>[direct] iPSC-CM @ 1.0 uM -> Risk=CRITICAL, UP(>1.5)=6, DOWN(<-1.5)=5, Pathways=1.</td>
+        </tr>
+        
+        <tr>
+          <td>2</td>
+          <td><code>2026-12-24T15:19:59Z</code></td>
+          <td><code>screen_cell_painting</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-warn">SAFETY_FLAG</span></td>
+          <td>0.23 ms</td>
+          <td>[direct] Risk=HIGH (FLAGGED); Mito=0.63, ER=0.63, Cyto=0.29, Apoptosis=0.43.</td>
+        </tr>
+        
+        <tr>
+          <td>3</td>
+          <td><code>2026-12-24T15:19:59Z</code></td>
+          <td><code>fold_and_dock</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>1.27 ms</td>
+          <td>[direct] Primary EGFR_KINASE_DOMAIN Kd=1.91 nM (pIC50=8.72); min off-target selectivity=3154.76x (PASS).</td>
+        </tr>
+        
+        <tr>
+          <td>3</td>
+          <td><code>2026-12-24T15:19:59Z</code></td>
+          <td><code>verify_admet_synthesis</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>10.86 ms</td>
+          <td>[direct] QED=0.685, SA=2.43 (PASS), cLogP=3.05, TPSA=100.7, BBB=LOW, Retrosynthesis=4 steps, Alerts=0.</td>
+        </tr>
+        
+        <tr>
+          <td>3</td>
+          <td><code>2026-12-24T15:19:59Z</code></td>
+          <td><code>simulate_transcriptome</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>0.10 ms</td>
+          <td>[direct] HepG2 @ 1.0 uM -> Risk=LOW, UP(>1.5)=0, DOWN(<-1.5)=0, Pathways=0.</td>
+        </tr>
+        
+        <tr>
+          <td>3</td>
+          <td><code>2026-12-24T15:19:59Z</code></td>
+          <td><code>simulate_transcriptome</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>0.08 ms</td>
+          <td>[direct] iPSC-CM @ 1.0 uM -> Risk=LOW, UP(>1.5)=0, DOWN(<-1.5)=0, Pathways=0.</td>
+        </tr>
+        
+        <tr>
+          <td>3</td>
+          <td><code>2026-12-24T15:19:59Z</code></td>
+          <td><code>screen_cell_painting</code></td>
+          <td><span class="badge badge-pass">SUCCESS</span></td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>0.24 ms</td>
+          <td>[direct] Risk=LOW (PASS); Mito=0.17, ER=0.17, Cyto=0.16, Apoptosis=0.12.</td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+</body>
+</html>

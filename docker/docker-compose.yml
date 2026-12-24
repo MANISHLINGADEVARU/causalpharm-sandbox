@@ -1,0 +1,89 @@
+services:
+  # Module 2: Isolated Sandboxed MCP Tool-Execution Server (zero external egress)
+  causalpharm-mcp:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: causalpharm-mcp
+    command: ["mcp-server", "--transport", "streamable-http", "--host", "0.0.0.0", "--port", "8080"]
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      BOLTZ_SERVER_URL: "${BOLTZ_SERVER_URL:-}"
+      AIZYNTH_SERVER_URL: "${AIZYNTH_SERVER_URL:-}"
+      CAUSAL_LLM_BASE_URL: "${CAUSAL_LLM_BASE_URL:-}"
+      CAUSAL_LLM_MODEL: "${CAUSAL_LLM_MODEL:-Qwen/Qwen3-32B}"
+      CELL_PAINTING_VLM_URL: "${CELL_PAINTING_VLM_URL:-}"
+    networks:
+      - causalpharm-isolated
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    tmpfs:
+      - /tmp:size=256M
+    volumes:
+      - ../outputs:/app/outputs:rw
+
+  # Interactive Web Workbench wired to the live MCP Server
+  causalpharm-web:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: causalpharm-web
+    command: ["web", "--host", "0.0.0.0", "--port", "8500"]
+    ports:
+      - "127.0.0.1:8500:8500"
+    environment:
+      CAUSALPHARM_MCP_URL: "http://causalpharm-mcp:8080/mcp"
+    depends_on:
+      - causalpharm-mcp
+    networks:
+      - causalpharm-isolated
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - ../outputs:/app/outputs:rw
+
+  # Closed-Loop Autonomous Agent CLI Runner
+  causalpharm-agent:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: causalpharm-agent
+    command: ["demo", "--out-dir", "/app/outputs/docker_demo_dossier"]
+    environment:
+      CAUSALPHARM_MCP_URL: "http://causalpharm-mcp:8080/mcp"
+    depends_on:
+      - causalpharm-mcp
+    networks:
+      - causalpharm-isolated
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - ../outputs:/app/outputs:rw
+
+  # Optional GPU Profile: Local vLLM server for Qwen-3 / Llama-4 Causal Reasoning Engine
+  vllm-causal-engine:
+    image: vllm/vllm-openai:latest
+    profiles: ["gpu"]
+    command: ["--model", "Qwen/Qwen3-32B", "--max-model-len", "8192", "--port", "8000"]
+    networks:
+      - causalpharm-isolated
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+networks:
+  causalpharm-isolated:
+    driver: bridge
+    internal: true

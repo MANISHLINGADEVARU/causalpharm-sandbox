@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: causalpharm-sandbox
+    runtime: docker
+    dockerfilePath: ./Dockerfile.cloud
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 8080

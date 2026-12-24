@@ -1,0 +1,2112 @@
+{
+  "dossier_id": "CPHARM-98299841",
+  "created_at": "2026-12-24T15:19:59.298972+00:00",
+  "project_name": "CausalPharm-Sandbox",
+  "disease_indication": "Rare Kinase-Driven Oncology Repurposing (hERG/DILI De-Risking Demo)",
+  "primary_target_name": "EGFR_KINASE_DOMAIN",
+  "target_fasta": ">EGFR_KINASE_DOMAIN|P00533\nMRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+  "initial_smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+  "final_recommended_smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+  "final_status": "CONVERGED_SAFE_CANDIDATE",
+  "total_iterations": 3,
+  "iterations": [
+    {
+      "iteration": 1,
+      "candidate_name": "CP-EGFR-v1",
+      "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+      "modification_applied": null,
+      "docking": {
+        "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "canonical_smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "backend": "boltz2-surrogate-qsar",
+        "primary_target_name": "EGFR_KINASE_DOMAIN",
+        "primary_affinity": {
+          "target_name": "EGFR_KINASE_DOMAIN",
+          "uniprot_id": null,
+          "kd_nM": 16.98,
+          "pic50": 7.77,
+          "iptm_confidence": 0.815,
+          "selectivity_ratio": 1.0,
+          "selectivity_flag": false,
+          "binding_mechanism": "Primary orthosteric pocket engagement (H-bond + hydrophobic complementarity)"
+        },
+        "off_target_affinities": [
+          {
+            "target_name": "hERG",
+            "uniprot_id": "Q12809",
+            "kd_nM": 1.15,
+            "pic50": 8.94,
+            "iptm_confidence": 0.865,
+            "selectivity_ratio": 0.07,
+            "selectivity_flag": true,
+            "binding_mechanism": "Central cavity pi-stacking (Tyr652/Phe656) & basic-amine cation-pi pore block"
+          },
+          {
+            "target_name": "CYP3A4",
+            "uniprot_id": "P08684",
+            "kd_nM": 3890.45,
+            "pic50": 5.41,
+            "iptm_confidence": 0.547,
+            "selectivity_ratio": 229.12,
+            "selectivity_flag": false,
+            "binding_mechanism": "Heme iron nitrogen-coordination or lipophilic active-site competitive inhibition"
+          },
+          {
+            "target_name": "CYP2D6",
+            "uniprot_id": "P10635",
+            "kd_nM": 239.88,
+            "pic50": 6.62,
+            "iptm_confidence": 0.656,
+            "selectivity_ratio": 14.13,
+            "selectivity_flag": false,
+            "binding_mechanism": "Asp301 salt-bridge with protonated basic amine + aromatic Phe120 stacking"
+          },
+          {
+            "target_name": "Nav1.5",
+            "uniprot_id": "Q14524",
+            "kd_nM": 870.96,
+            "pic50": 6.06,
+            "iptm_confidence": 0.605,
+            "selectivity_ratio": 51.29,
+            "selectivity_flag": false,
+            "binding_mechanism": "Local-anesthetic pore binding site (Phe1760/Tyr1767) state-dependent block"
+          },
+          {
+            "target_name": "HepG2",
+            "uniprot_id": "O95342",
+            "kd_nM": 741.31,
+            "pic50": 6.13,
+            "iptm_confidence": 0.612,
+            "selectivity_ratio": 43.66,
+            "selectivity_flag": false,
+            "binding_mechanism": "Bile salt export pump (BSEP) inhibition & amphiphilic mitochondrial membrane uncoupling"
+          }
+        ],
+        "min_selectivity_ratio": 0.07,
+        "passes_selectivity_gate": false,
+        "boltz2_input_manifest": {
+          "version": 1,
+          "sequences": [
+            {
+              "protein": {
+                "id": "A",
+                "sequence": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRV"
+              }
+            },
+            {
+              "ligand": {
+                "id": "B",
+                "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1"
+              }
+            }
+          ],
+          "properties": [
+            {
+              "affinity": {
+                "binder": "B"
+              }
+            }
+          ],
+          "metadata": {
+            "primary_target": "EGFR_KINASE_DOMAIN",
+            "off_target_panel": [
+              "hERG",
+              "CYP3A4",
+              "CYP2D6",
+              "Nav1.5",
+              "HepG2"
+            ],
+            "boltz2_command": "boltz predict input.yaml --use_msa_server --recycling_steps 3"
+          }
+        },
+        "execution_ms": 1.88
+      },
+      "admet": {
+        "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "canonical_smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "molecular_formula": "C21H23ClFNO2",
+        "molecular_weight": 375.87,
+        "clogp": 4.43,
+        "tpsa": 40.54,
+        "hbd": 1,
+        "hba": 3,
+        "rotatable_bonds": 6,
+        "aromatic_rings": 2,
+        "fsp3": 0.381,
+        "qed": 0.759,
+        "sa_score": 2.12,
+        "bbb_permeability": "HIGH",
+        "bbb_logbb_est": 0.212,
+        "cns_mpo_score": 4.0,
+        "lipinski_violations": 0,
+        "retrosynthetic_steps": 3,
+        "retrosynthetic_route": [
+          "Target: O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+          "Strategic BRICS disconnections detected: 3",
+          "Key commercial-like building blocks (4): [16*]c1ccc(Cl)cc1 + [16*]c1ccc(F)cc1 + [4*]CCCC([6*])=O + [5*]N1CCC([15*])(O)CC1",
+          "Retrosynthetic Step 1: Disconnect bond (4-5) [BRICS reaction class L4-L5]",
+          "Retrosynthetic Step 2: Disconnect bond (1-19) [BRICS reaction class L6-L16]",
+          "Retrosynthetic Step 3: Disconnect bond (8-10) [BRICS reaction class L15-L16]"
+        ],
+        "retrosynthesis_backend": "rdkit-brics-aizynth-surrogate",
+        "structural_alerts": [],
+        "passes_sa_gate": true,
+        "passes_admet_gate": true,
+        "execution_ms": 103.67
+      },
+      "transcriptomics": [
+        {
+          "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+          "cell_line": "HepG2",
+          "dose_uM": 1.0,
+          "timepoint_hours": 24,
+          "model_backend": "causal-dag-l1000-tahoe-surrogate",
+          "upregulated_genes": [
+            {
+              "gene_symbol": "DDIT3",
+              "log2fc": 3.31,
+              "adj_p_value": 0.00177,
+              "direction": "UP",
+              "causal_driver": "CYP2D6",
+              "pathway_id": "KEGG:hsa04141"
+            },
+            {
+              "gene_symbol": "ATF4",
+              "log2fc": 3.04,
+              "adj_p_value": 0.002124,
+              "direction": "UP",
+              "causal_driver": "CYP2D6",
+              "pathway_id": "KEGG:hsa04141"
+            },
+            {
+              "gene_symbol": "HSPA5",
+              "log2fc": 2.78,
+              "adj_p_value": 0.002478,
+              "direction": "UP",
+              "causal_driver": "CYP2D6",
+              "pathway_id": "KEGG:hsa04141"
+            },
+            {
+              "gene_symbol": "GDF15",
+              "log2fc": 2.74,
+              "adj_p_value": 0.003792,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "TRIB3",
+              "log2fc": 2.52,
+              "adj_p_value": 0.002832,
+              "direction": "UP",
+              "causal_driver": "CYP2D6",
+              "pathway_id": "KEGG:hsa04141"
+            },
+            {
+              "gene_symbol": "ATF3",
+              "log2fc": 2.5,
+              "adj_p_value": 0.004424,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "BAX",
+              "log2fc": 2.27,
+              "adj_p_value": 0.005056,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "ASNS",
+              "log2fc": 2.25,
+              "adj_p_value": 0.003186,
+              "direction": "UP",
+              "causal_driver": "CYP2D6",
+              "pathway_id": "KEGG:hsa04141"
+            },
+            {
+              "gene_symbol": "BBC3",
+              "log2fc": 2.03,
+              "adj_p_value": 0.005688,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "NPPA",
+              "log2fc": 1.79,
+              "adj_p_value": 0.02601,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "CDKN1A",
+              "log2fc": 1.79,
+              "adj_p_value": 0.00632,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "HMOX1",
+              "log2fc": 1.75,
+              "adj_p_value": 0.02777,
+              "direction": "UP",
+              "causal_driver": "CYP3A4",
+              "pathway_id": "KEGG:hsa00982"
+            },
+            {
+              "gene_symbol": "NPPB",
+              "log2fc": 1.64,
+              "adj_p_value": 0.031212,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "NQO1",
+              "log2fc": 1.61,
+              "adj_p_value": 0.033324,
+              "direction": "UP",
+              "causal_driver": "CYP3A4",
+              "pathway_id": "KEGG:hsa00982"
+            },
+            {
+              "gene_symbol": "SESN2",
+              "log2fc": 1.55,
+              "adj_p_value": 0.006952,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "GCLM",
+              "log2fc": 1.47,
+              "adj_p_value": 0.038878,
+              "direction": "UP",
+              "causal_driver": "CYP3A4",
+              "pathway_id": "KEGG:hsa00982"
+            },
+            {
+              "gene_symbol": "TXNRD1",
+              "log2fc": 1.33,
+              "adj_p_value": 0.044432,
+              "direction": "UP",
+              "causal_driver": "CYP3A4",
+              "pathway_id": "KEGG:hsa00982"
+            },
+            {
+              "gene_symbol": "SQSTM1",
+              "log2fc": 1.19,
+              "adj_p_value": 0.049986,
+              "direction": "UP",
+              "causal_driver": "CYP3A4",
+              "pathway_id": "KEGG:hsa00982"
+            },
+            {
+              "gene_symbol": "CACNA1C",
+              "log2fc": 1.07,
+              "adj_p_value": 0.05202,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "CYP3A4",
+              "log2fc": 1.05,
+              "adj_p_value": 0.05554,
+              "direction": "UP",
+              "causal_driver": "CYP3A4",
+              "pathway_id": "KEGG:hsa00982"
+            }
+          ],
+          "downregulated_genes": [
+            {
+              "gene_symbol": "CYP2D6",
+              "log2fc": -3.04,
+              "adj_p_value": 0.00177,
+              "direction": "DOWN",
+              "causal_driver": "CYP2D6",
+              "pathway_id": "KEGG:hsa04141"
+            },
+            {
+              "gene_symbol": "HNF4A",
+              "log2fc": -2.8,
+              "adj_p_value": 0.002124,
+              "direction": "DOWN",
+              "causal_driver": "CYP2D6",
+              "pathway_id": "KEGG:hsa04141"
+            },
+            {
+              "gene_symbol": "ABCB11",
+              "log2fc": -2.74,
+              "adj_p_value": 0.00316,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "PCK1",
+              "log2fc": -2.56,
+              "adj_p_value": 0.002478,
+              "direction": "DOWN",
+              "causal_driver": "CYP2D6",
+              "pathway_id": "KEGG:hsa04141"
+            },
+            {
+              "gene_symbol": "NR1H4",
+              "log2fc": -2.52,
+              "adj_p_value": 0.003792,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "APOB",
+              "log2fc": -2.31,
+              "adj_p_value": 0.002832,
+              "direction": "DOWN",
+              "causal_driver": "CYP2D6",
+              "pathway_id": "KEGG:hsa04141"
+            },
+            {
+              "gene_symbol": "PPARGC1A",
+              "log2fc": -2.3,
+              "adj_p_value": 0.004424,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "CPT1A",
+              "log2fc": -2.08,
+              "adj_p_value": 0.005056,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "ALB",
+              "log2fc": -1.86,
+              "adj_p_value": 0.005688,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "KCNH2",
+              "log2fc": -1.64,
+              "adj_p_value": 0.02601,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "KCNQ1",
+              "log2fc": -1.51,
+              "adj_p_value": 0.031212,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "SCN5A",
+              "log2fc": -1.38,
+              "adj_p_value": 0.036414,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "SLCO1B1",
+              "log2fc": -1.35,
+              "adj_p_value": 0.038878,
+              "direction": "DOWN",
+              "causal_driver": "CYP3A4",
+              "pathway_id": "KEGG:hsa00982"
+            },
+            {
+              "gene_symbol": "ATP2A2",
+              "log2fc": -1.25,
+              "adj_p_value": 0.041616,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "UGT1A1",
+              "log2fc": -1.22,
+              "adj_p_value": 0.044432,
+              "direction": "DOWN",
+              "causal_driver": "CYP3A4",
+              "pathway_id": "KEGG:hsa00982"
+            },
+            {
+              "gene_symbol": "RYR2",
+              "log2fc": -1.12,
+              "adj_p_value": 0.046818,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "CYP2C9",
+              "log2fc": -1.09,
+              "adj_p_value": 0.049986,
+              "direction": "DOWN",
+              "causal_driver": "CYP3A4",
+              "pathway_id": "KEGG:hsa00982"
+            }
+          ],
+          "disrupted_pathways": [
+            {
+              "pathway_id": "KEGG:hsa04141",
+              "pathway_name": "Protein processing in endoplasmic reticulum & metabolic clearance stress",
+              "nes": 2.58,
+              "fdr": 0.00177,
+              "leading_edge_genes": [
+                "DDIT3",
+                "ATF4",
+                "HSPA5",
+                "CYP2D6",
+                "HNF4A"
+              ],
+              "associated_toxicity": "Metabolic DDI & ER-stress-mediated hepatocellular injury"
+            },
+            {
+              "pathway_id": "KEGG:hsa04976",
+              "pathway_name": "Bile secretion disruption, cholestatic stress & mitochondrial apoptosis",
+              "nes": 2.39,
+              "fdr": 0.00316,
+              "leading_edge_genes": [
+                "DDIT3",
+                "GDF15",
+                "ATF3",
+                "ABCB11",
+                "NR1H4"
+              ],
+              "associated_toxicity": "Cholestatic liver injury, mitochondrial depolarization & hepatocellular apoptosis"
+            },
+            {
+              "pathway_id": "KEGG:hsa04261",
+              "pathway_name": "Adrenergic signaling & cardiac repolarization (IKr / QT prolongation)",
+              "nes": 1.71,
+              "fdr": 0.02601,
+              "leading_edge_genes": [
+                "NPPA",
+                "NPPB",
+                "ATF3",
+                "KCNH2",
+                "KCNQ1"
+              ],
+              "associated_toxicity": "QT interval prolongation & Torsades de Pointes arrhythmia risk"
+            },
+            {
+              "pathway_id": "KEGG:hsa00982",
+              "pathway_name": "Drug metabolism - cytochrome P450 & xenobiotic oxidative stress",
+              "nes": 1.69,
+              "fdr": 0.02777,
+              "leading_edge_genes": [
+                "HMOX1",
+                "NQO1",
+                "GCLM",
+                "ALB",
+                "HNF4A"
+              ],
+              "associated_toxicity": "Drug-drug interaction (DDI) & reactive-metabolite hepatotoxicity (DILI)"
+            }
+          ],
+          "causal_chain": [
+            {
+              "step_index": 1,
+              "source_node": "CP-EGFR-v1 (1.0 uM)",
+              "relation": "INHIBITS_OFF_TARGET",
+              "target_node": "CYP2D6",
+              "quantitative_evidence": "Kd = 239.88 nM -> 80.7% occupancy (vs primary EGFR_KINASE_DOMAIN Kd = 16.98 nM, 98.3% occupancy)",
+              "mechanism": "Off-target engagement in HepG2 context (tissue sensitivity=1.05)."
+            },
+            {
+              "step_index": 2,
+              "source_node": "CYP2D6",
+              "relation": "DISRUPTS_REGULATOR",
+              "target_node": "Hepatic xenobiotic monooxygenase clearance & ER unfolded protein response (PERK/ATF4)",
+              "quantitative_evidence": "Pathway KEGG:hsa04141 NES=2.58, FDR=0.00177",
+              "mechanism": "CYP2D6 inhibition produces poor-metabolizer phenocopying and intracellular parent-drug accumulation, inducing PERK/ATF4/CHOP (DDIT3) ER stress and mitochondrial integrated stress marker GDF15."
+            },
+            {
+              "step_index": 3,
+              "source_node": "KEGG:hsa04141",
+              "relation": "TRIGGERS_PHENOTYPE",
+              "target_node": "Metabolic DDI & ER-stress-mediated hepatocellular injury",
+              "quantitative_evidence": "Top UP: DDIT3(+3.31), ATF4(+3.04), HSPA5(+2.78); Top DOWN: CYP2D6(-3.04), HNF4A(-2.8), ABCB11(-2.74)",
+              "mechanism": "Sustained 24h transcriptional stress in HepG2 predicts CRITICAL clinical toxicity risk."
+            }
+          ],
+          "counterfactual_reasoning_trace": "1. Target Engagement: At 1.0 uM, CP-EGFR-v1 achieves 98.3% occupancy of EGFR_KINASE_DOMAIN (Kd=16.98 nM) and exhibits 80.7% off-target inhibition of CYP2D6 (Kd=239.88 nM).\n2. Causal Cascade: Inhibition of CYP2D6 disrupts Hepatic xenobiotic monooxygenase clearance & ER unfolded protein response (PERK/ATF4), leading to significant upregulation of DDIT3, ATF4, HSPA5, GDF15 and suppression of CYP2D6, HNF4A, ABCB11, PCK1 (KEGG:hsa04141).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04141 in HepG2 at 24h correlates with Metabolic DDI & ER-stress-mediated hepatocellular injury.",
+          "formatted_sft_response": "<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v1 achieves 98.3% occupancy of EGFR_KINASE_DOMAIN (Kd=16.98 nM) and exhibits 80.7% off-target inhibition of CYP2D6 (Kd=239.88 nM).\n2. Causal Cascade: Inhibition of CYP2D6 disrupts Hepatic xenobiotic monooxygenase clearance & ER unfolded protein response (PERK/ATF4), leading to significant upregulation of DDIT3, ATF4, HSPA5, GDF15 and suppression of CYP2D6, HNF4A, ABCB11, PCK1 (KEGG:hsa04141).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04141 in HepG2 at 24h correlates with Metabolic DDI & ER-stress-mediated hepatocellular injury.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** DDIT3 (+3.31), ATF4 (+3.04), HSPA5 (+2.78), GDF15 (+2.74), TRIB3 (+2.52), ATF3 (+2.50)\n- **Top Downregulated Genes (log2FC < -1.5):** CYP2D6 (-3.04), HNF4A (-2.80), ABCB11 (-2.74), PCK1 (-2.56), NR1H4 (-2.52), APOB (-2.31)\n- **Disrupted Pathways:** KEGG:hsa04141 Protein processing in endoplasmic reticulum & metabolic clearance stress (NES=2.58, FDR=0.00177); KEGG:hsa04976 Bile secretion disruption, cholestatic stress & mitochondrial apoptosis (NES=2.39, FDR=0.00316); KEGG:hsa04261 Adrenergic signaling & cardiac repolarization (IKr / QT prolongation) (NES=1.71, FDR=0.02601)\n- **Toxicity Risk Assessment:** CRITICAL — CYP2D6 inhibition produces poor-metabolizer phenocopying and intracellular parent-drug accumulation, inducing PERK/ATF4/CHOP (DDIT3) ER stress and mitochondrial integrated stress marker GDF15.",
+          "toxicity_risk_level": "CRITICAL",
+          "mechanistic_rationale": "CYP2D6 inhibition produces poor-metabolizer phenocopying and intracellular parent-drug accumulation, inducing PERK/ATF4/CHOP (DDIT3) ER stress and mitochondrial integrated stress marker GDF15.",
+          "execution_ms": 0.26
+        },
+        {
+          "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+          "cell_line": "iPSC-CM",
+          "dose_uM": 1.0,
+          "timepoint_hours": 24,
+          "model_backend": "causal-dag-l1000-tahoe-surrogate",
+          "upregulated_genes": [
+            {
+              "gene_symbol": "NPPA",
+              "log2fc": 3.7,
+              "adj_p_value": 0.00019,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "NPPB",
+              "log2fc": 3.4,
+              "adj_p_value": 0.000228,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "ATF3",
+              "log2fc": 3.11,
+              "adj_p_value": 0.000266,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "EGR1",
+              "log2fc": 2.85,
+              "adj_p_value": 0.00396,
+              "direction": "UP",
+              "causal_driver": "Nav1.5",
+              "pathway_id": "KEGG:hsa05412"
+            },
+            {
+              "gene_symbol": "DDIT3",
+              "log2fc": 2.81,
+              "adj_p_value": 0.000304,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "FOS",
+              "log2fc": 2.63,
+              "adj_p_value": 0.004752,
+              "direction": "UP",
+              "causal_driver": "Nav1.5",
+              "pathway_id": "KEGG:hsa05412"
+            },
+            {
+              "gene_symbol": "HMOX1",
+              "log2fc": 2.52,
+              "adj_p_value": 0.000342,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "MYH7",
+              "log2fc": 2.4,
+              "adj_p_value": 0.005544,
+              "direction": "UP",
+              "causal_driver": "Nav1.5",
+              "pathway_id": "KEGG:hsa05412"
+            },
+            {
+              "gene_symbol": "CACNA1C",
+              "log2fc": 2.22,
+              "adj_p_value": 0.00038,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "GDF15",
+              "log2fc": 2.17,
+              "adj_p_value": 0.006336,
+              "direction": "UP",
+              "causal_driver": "Nav1.5",
+              "pathway_id": "KEGG:hsa05412"
+            },
+            {
+              "gene_symbol": "CDKN1A",
+              "log2fc": 1.94,
+              "adj_p_value": 0.007128,
+              "direction": "UP",
+              "causal_driver": "Nav1.5",
+              "pathway_id": "KEGG:hsa05412"
+            },
+            {
+              "gene_symbol": "BAX",
+              "log2fc": 1.37,
+              "adj_p_value": 0.040016,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "BBC3",
+              "log2fc": 1.23,
+              "adj_p_value": 0.045018,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "SESN2",
+              "log2fc": 0.94,
+              "adj_p_value": 0.055022,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            }
+          ],
+          "downregulated_genes": [
+            {
+              "gene_symbol": "KCNH2",
+              "log2fc": -3.4,
+              "adj_p_value": 0.00019,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "KCNQ1",
+              "log2fc": -3.13,
+              "adj_p_value": 0.000228,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "SCN5A",
+              "log2fc": -2.86,
+              "adj_p_value": 0.000266,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "ATP2A2",
+              "log2fc": -2.59,
+              "adj_p_value": 0.000304,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "GJA1",
+              "log2fc": -2.42,
+              "adj_p_value": 0.004752,
+              "direction": "DOWN",
+              "causal_driver": "Nav1.5",
+              "pathway_id": "KEGG:hsa05412"
+            },
+            {
+              "gene_symbol": "RYR2",
+              "log2fc": -2.31,
+              "adj_p_value": 0.000342,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "KCNJ2",
+              "log2fc": -2.21,
+              "adj_p_value": 0.005544,
+              "direction": "DOWN",
+              "causal_driver": "Nav1.5",
+              "pathway_id": "KEGG:hsa05412"
+            },
+            {
+              "gene_symbol": "MYH6",
+              "log2fc": -2.0,
+              "adj_p_value": 0.006336,
+              "direction": "DOWN",
+              "causal_driver": "Nav1.5",
+              "pathway_id": "KEGG:hsa05412"
+            },
+            {
+              "gene_symbol": "ABCB11",
+              "log2fc": -1.66,
+              "adj_p_value": 0.02501,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "NR1H4",
+              "log2fc": -1.53,
+              "adj_p_value": 0.030012,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "PPARGC1A",
+              "log2fc": -1.4,
+              "adj_p_value": 0.035014,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "CPT1A",
+              "log2fc": -1.26,
+              "adj_p_value": 0.040016,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "ALB",
+              "log2fc": -1.13,
+              "adj_p_value": 0.045018,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            }
+          ],
+          "disrupted_pathways": [
+            {
+              "pathway_id": "KEGG:hsa04261",
+              "pathway_name": "Adrenergic signaling & cardiac repolarization (IKr / QT prolongation)",
+              "nes": 2.8,
+              "fdr": 0.00019,
+              "leading_edge_genes": [
+                "NPPA",
+                "NPPB",
+                "ATF3",
+                "KCNH2",
+                "KCNQ1"
+              ],
+              "associated_toxicity": "QT interval prolongation & Torsades de Pointes arrhythmia risk"
+            },
+            {
+              "pathway_id": "KEGG:hsa05412",
+              "pathway_name": "Arrhythmogenic cardiac conduction & ion-channel depolarization arrest",
+              "nes": 2.32,
+              "fdr": 0.00396,
+              "leading_edge_genes": [
+                "EGR1",
+                "FOS",
+                "MYH7",
+                "SCN5A",
+                "GJA1"
+              ],
+              "associated_toxicity": "QRS widening, conduction block & ventricular arrhythmia"
+            },
+            {
+              "pathway_id": "KEGG:hsa04976",
+              "pathway_name": "Bile secretion disruption, cholestatic stress & mitochondrial apoptosis",
+              "nes": 1.72,
+              "fdr": 0.02501,
+              "leading_edge_genes": [
+                "DDIT3",
+                "GDF15",
+                "ATF3",
+                "ABCB11",
+                "NR1H4"
+              ],
+              "associated_toxicity": "Cholestatic liver injury, mitochondrial depolarization & hepatocellular apoptosis"
+            }
+          ],
+          "causal_chain": [
+            {
+              "step_index": 1,
+              "source_node": "CP-EGFR-v1 (1.0 uM)",
+              "relation": "INHIBITS_OFF_TARGET",
+              "target_node": "hERG",
+              "quantitative_evidence": "Kd = 1.15 nM -> 99.9% occupancy (vs primary EGFR_KINASE_DOMAIN Kd = 16.98 nM, 98.3% occupancy)",
+              "mechanism": "Off-target engagement in iPSC-CM context (tissue sensitivity=1.35)."
+            },
+            {
+              "step_index": 2,
+              "source_node": "hERG",
+              "relation": "DISRUPTS_REGULATOR",
+              "target_node": "KCNH2 delayed-rectifier IKr potassium current & calcineurin/NFAT calcium cycling",
+              "quantitative_evidence": "Pathway KEGG:hsa04261 NES=2.8, FDR=0.00019",
+              "mechanism": "Direct KCNH2 (hERG) pore block suppresses IKr repolarizing current, prolonging action potential duration (APD90), triggering early afterdepolarizations (EADs) and compensatory natriuretic peptide (NPPA/NPPB) + calcium-handling transcriptional remodeling."
+            },
+            {
+              "step_index": 3,
+              "source_node": "KEGG:hsa04261",
+              "relation": "TRIGGERS_PHENOTYPE",
+              "target_node": "QT interval prolongation & Torsades de Pointes arrhythmia risk",
+              "quantitative_evidence": "Top UP: NPPA(+3.7), NPPB(+3.4), ATF3(+3.11); Top DOWN: KCNH2(-3.4), KCNQ1(-3.13), SCN5A(-2.86)",
+              "mechanism": "Sustained 24h transcriptional stress in iPSC-CM predicts CRITICAL clinical toxicity risk."
+            }
+          ],
+          "counterfactual_reasoning_trace": "1. Target Engagement: At 1.0 uM, CP-EGFR-v1 achieves 98.3% occupancy of EGFR_KINASE_DOMAIN (Kd=16.98 nM) and exhibits 99.9% off-target inhibition of hERG (Kd=1.15 nM).\n2. Causal Cascade: Inhibition of hERG disrupts KCNH2 delayed-rectifier IKr potassium current & calcineurin/NFAT calcium cycling, leading to significant upregulation of NPPA, NPPB, ATF3, EGR1 and suppression of KCNH2, KCNQ1, SCN5A, ATP2A2 (KEGG:hsa04261).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04261 in iPSC-CM at 24h correlates with QT interval prolongation & Torsades de Pointes arrhythmia risk.",
+          "formatted_sft_response": "<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v1 achieves 98.3% occupancy of EGFR_KINASE_DOMAIN (Kd=16.98 nM) and exhibits 99.9% off-target inhibition of hERG (Kd=1.15 nM).\n2. Causal Cascade: Inhibition of hERG disrupts KCNH2 delayed-rectifier IKr potassium current & calcineurin/NFAT calcium cycling, leading to significant upregulation of NPPA, NPPB, ATF3, EGR1 and suppression of KCNH2, KCNQ1, SCN5A, ATP2A2 (KEGG:hsa04261).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04261 in iPSC-CM at 24h correlates with QT interval prolongation & Torsades de Pointes arrhythmia risk.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** NPPA (+3.70), NPPB (+3.40), ATF3 (+3.11), EGR1 (+2.85), DDIT3 (+2.81), FOS (+2.63)\n- **Top Downregulated Genes (log2FC < -1.5):** KCNH2 (-3.40), KCNQ1 (-3.13), SCN5A (-2.86), ATP2A2 (-2.59), GJA1 (-2.42), RYR2 (-2.31)\n- **Disrupted Pathways:** KEGG:hsa04261 Adrenergic signaling & cardiac repolarization (IKr / QT prolongation) (NES=2.8, FDR=0.00019); KEGG:hsa05412 Arrhythmogenic cardiac conduction & ion-channel depolarization arrest (NES=2.32, FDR=0.00396); KEGG:hsa04976 Bile secretion disruption, cholestatic stress & mitochondrial apoptosis (NES=1.72, FDR=0.02501)\n- **Toxicity Risk Assessment:** CRITICAL — Direct KCNH2 (hERG) pore block suppresses IKr repolarizing current, prolonging action potential duration (APD90), triggering early afterdepolarizations (EADs) and compensatory natriuretic peptide (NPPA/NPPB) + calcium-handling transcriptional remodeling.",
+          "toxicity_risk_level": "CRITICAL",
+          "mechanistic_rationale": "Direct KCNH2 (hERG) pore block suppresses IKr repolarizing current, prolonging action potential duration (APD90), triggering early afterdepolarizations (EADs) and compensatory natriuretic peptide (NPPA/NPPB) + calcium-handling transcriptional remodeling.",
+          "execution_ms": 0.14
+        }
+      ],
+      "cell_painting": {
+        "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "backend": "jump-cp-vlm-critic-surrogate",
+        "channels": [
+          {
+            "channel": "DNA",
+            "stain": "Hoechst 33342",
+            "organelle": "Nucleus (chromatin condensation / pyknosis)",
+            "z_score": 2.43,
+            "status": "ELEVATED"
+          },
+          {
+            "channel": "ER",
+            "stain": "Concanavalin A",
+            "organelle": "Endoplasmic Reticulum (dilation / UPR stress)",
+            "z_score": 4.42,
+            "status": "CRITICAL"
+          },
+          {
+            "channel": "RNA",
+            "stain": "SYTO 14",
+            "organelle": "Nucleoli & Cytoplasmic RNA (transcriptional arrest)",
+            "z_score": -1.46,
+            "status": "NORMAL"
+          },
+          {
+            "channel": "AGP",
+            "stain": "Phalloidin / WGA",
+            "organelle": "Actin Cytoskeleton, Golgi & Plasma Membrane",
+            "z_score": -1.9,
+            "status": "ELEVATED"
+          },
+          {
+            "channel": "Mito",
+            "stain": "MitoTracker Deep Red",
+            "organelle": "Mitochondria (membrane potential / fragmentation)",
+            "z_score": -4.73,
+            "status": "CRITICAL"
+          }
+        ],
+        "mitochondrial_stress_prob": 0.919,
+        "er_stress_prob": 0.902,
+        "cytoskeletal_disruption_prob": 0.45,
+        "apoptosis_prob": 0.714,
+        "overall_phenotypic_risk": "CRITICAL",
+        "passes_phenotypic_gate": false,
+        "visual_critic_summary": "JUMP-CP visual critic FLAG (CRITICAL risk): Detected mitochondrial depolarization (MitoTracker z=-4.73, p=0.92); ER stress dilation (ConA z=4.42, p=0.90); acute apoptotic nuclear condensation (Hoechst z=2.43, p=0.71). Recommends reducing lipophilicity / cationic amphiphilicity or removing electrophilic motifs.",
+        "execution_ms": 0.27
+      },
+      "bottlenecks": [
+        "Off-target selectivity failure (hERG): Kd=1.15 nM (0.07x vs primary 16.98 nM; requires >=10x)",
+        "Causal transcriptome toxicity in HepG2 (CRITICAL): Protein processing in endoplasmic reticulum & metabolic clearance stress",
+        "Causal transcriptome toxicity in iPSC-CM (CRITICAL): Adrenergic signaling & cardiac repolarization (IKr / QT prolongation)",
+        "Cell Painting phenotypic stress (CRITICAL): Mito=0.92, ER=0.90, Apoptosis=0.71"
+      ],
+      "decision": "REDESIGN",
+      "composite_safety_efficacy_score": 40.17
+    },
+    {
+      "iteration": 2,
+      "candidate_name": "CP-EGFR-v2",
+      "smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+      "modification_applied": {
+        "rule_name": "Aliphatic Basic Amine Linker -> Carboxamide Bioisostere",
+        "rationale": "Convert methylene adjacent to basic cyclic amine into a neutral amide carbonyl to abolish hERG/Nav1.5 basic-amine pore block.",
+        "target_bottleneck": "CellPainting, hERG",
+        "parent_smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "proposed_smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "delta_clogp": -0.48,
+        "delta_tpsa": 17.07,
+        "delta_sa_score": 0.02
+      },
+      "docking": {
+        "smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "canonical_smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "backend": "boltz2-surrogate-qsar",
+        "primary_target_name": "EGFR_KINASE_DOMAIN",
+        "primary_affinity": {
+          "target_name": "EGFR_KINASE_DOMAIN",
+          "uniprot_id": null,
+          "kd_nM": 5.13,
+          "pic50": 8.29,
+          "iptm_confidence": 0.86,
+          "selectivity_ratio": 1.0,
+          "selectivity_flag": false,
+          "binding_mechanism": "Primary orthosteric pocket engagement (H-bond + hydrophobic complementarity)"
+        },
+        "off_target_affinities": [
+          {
+            "target_name": "hERG",
+            "uniprot_id": "Q12809",
+            "kd_nM": 234.42,
+            "pic50": 6.63,
+            "iptm_confidence": 0.657,
+            "selectivity_ratio": 45.7,
+            "selectivity_flag": false,
+            "binding_mechanism": "Central cavity pi-stacking (Tyr652/Phe656) & basic-amine cation-pi pore block"
+          },
+          {
+            "target_name": "CYP3A4",
+            "uniprot_id": "P08684",
+            "kd_nM": 6760.83,
+            "pic50": 5.17,
+            "iptm_confidence": 0.525,
+            "selectivity_ratio": 1317.9,
+            "selectivity_flag": false,
+            "binding_mechanism": "Heme iron nitrogen-coordination or lipophilic active-site competitive inhibition"
+          },
+          {
+            "target_name": "CYP2D6",
+            "uniprot_id": "P10635",
+            "kd_nM": 5248.07,
+            "pic50": 5.28,
+            "iptm_confidence": 0.535,
+            "selectivity_ratio": 1023.02,
+            "selectivity_flag": false,
+            "binding_mechanism": "Asp301 salt-bridge with protonated basic amine + aromatic Phe120 stacking"
+          },
+          {
+            "target_name": "Nav1.5",
+            "uniprot_id": "Q14524",
+            "kd_nM": 22908.68,
+            "pic50": 4.64,
+            "iptm_confidence": 0.478,
+            "selectivity_ratio": 4465.63,
+            "selectivity_flag": false,
+            "binding_mechanism": "Local-anesthetic pore binding site (Phe1760/Tyr1767) state-dependent block"
+          },
+          {
+            "target_name": "HepG2",
+            "uniprot_id": "O95342",
+            "kd_nM": 1479.11,
+            "pic50": 5.83,
+            "iptm_confidence": 0.585,
+            "selectivity_ratio": 288.33,
+            "selectivity_flag": false,
+            "binding_mechanism": "Bile salt export pump (BSEP) inhibition & amphiphilic mitochondrial membrane uncoupling"
+          }
+        ],
+        "min_selectivity_ratio": 45.7,
+        "passes_selectivity_gate": true,
+        "boltz2_input_manifest": {
+          "version": 1,
+          "sequences": [
+            {
+              "protein": {
+                "id": "A",
+                "sequence": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRV"
+              }
+            },
+            {
+              "ligand": {
+                "id": "B",
+                "smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1"
+              }
+            }
+          ],
+          "properties": [
+            {
+              "affinity": {
+                "binder": "B"
+              }
+            }
+          ],
+          "metadata": {
+            "primary_target": "EGFR_KINASE_DOMAIN",
+            "off_target_panel": [
+              "hERG",
+              "CYP3A4",
+              "CYP2D6",
+              "Nav1.5",
+              "HepG2"
+            ],
+            "boltz2_command": "boltz predict input.yaml --use_msa_server --recycling_steps 3"
+          }
+        },
+        "execution_ms": 1.23
+      },
+      "admet": {
+        "smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "canonical_smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "molecular_formula": "C21H21ClFNO3",
+        "molecular_weight": 389.85,
+        "clogp": 3.95,
+        "tpsa": 57.61,
+        "hbd": 1,
+        "hba": 3,
+        "rotatable_bonds": 5,
+        "aromatic_rings": 2,
+        "fsp3": 0.333,
+        "qed": 0.788,
+        "sa_score": 2.14,
+        "bbb_permeability": "MODERATE",
+        "bbb_logbb_est": -0.113,
+        "cns_mpo_score": 4.32,
+        "lipinski_violations": 0,
+        "retrosynthetic_steps": 3,
+        "retrosynthetic_route": [
+          "Target: O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+          "Strategic BRICS disconnections detected: 3",
+          "Key commercial-like building blocks (4): [1*]C(=O)CCC([6*])=O + [16*]c1ccc(Cl)cc1 + [16*]c1ccc(F)cc1 + [5*]N1CCC([15*])(O)CC1",
+          "Retrosynthetic Step 1: Disconnect bond (4-6) [BRICS reaction class L1-L5]",
+          "Retrosynthetic Step 2: Disconnect bond (1-20) [BRICS reaction class L6-L16]",
+          "Retrosynthetic Step 3: Disconnect bond (9-11) [BRICS reaction class L15-L16]"
+        ],
+        "retrosynthesis_backend": "rdkit-brics-aizynth-surrogate",
+        "structural_alerts": [],
+        "passes_sa_gate": true,
+        "passes_admet_gate": true,
+        "execution_ms": 10.55
+      },
+      "transcriptomics": [
+        {
+          "smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+          "cell_line": "HepG2",
+          "dose_uM": 1.0,
+          "timepoint_hours": 24,
+          "model_backend": "causal-dag-l1000-tahoe-surrogate",
+          "upregulated_genes": [
+            {
+              "gene_symbol": "DDIT3",
+              "log2fc": 2.44,
+              "adj_p_value": 0.00827,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "GDF15",
+              "log2fc": 2.24,
+              "adj_p_value": 0.009924,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "ATF3",
+              "log2fc": 2.05,
+              "adj_p_value": 0.011578,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "BAX",
+              "log2fc": 1.85,
+              "adj_p_value": 0.013232,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "BBC3",
+              "log2fc": 1.66,
+              "adj_p_value": 0.014886,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "CDKN1A",
+              "log2fc": 1.46,
+              "adj_p_value": 0.01654,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "SESN2",
+              "log2fc": 1.27,
+              "adj_p_value": 0.018194,
+              "direction": "UP",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            }
+          ],
+          "downregulated_genes": [
+            {
+              "gene_symbol": "ABCB11",
+              "log2fc": -2.24,
+              "adj_p_value": 0.00827,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "NR1H4",
+              "log2fc": -2.06,
+              "adj_p_value": 0.009924,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "PPARGC1A",
+              "log2fc": -1.88,
+              "adj_p_value": 0.011578,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "CPT1A",
+              "log2fc": -1.7,
+              "adj_p_value": 0.013232,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            },
+            {
+              "gene_symbol": "ALB",
+              "log2fc": -1.52,
+              "adj_p_value": 0.014886,
+              "direction": "DOWN",
+              "causal_driver": "HepG2",
+              "pathway_id": "KEGG:hsa04976"
+            }
+          ],
+          "disrupted_pathways": [
+            {
+              "pathway_id": "KEGG:hsa04976",
+              "pathway_name": "Bile secretion disruption, cholestatic stress & mitochondrial apoptosis",
+              "nes": 2.08,
+              "fdr": 0.00827,
+              "leading_edge_genes": [
+                "DDIT3",
+                "GDF15",
+                "ATF3",
+                "ABCB11",
+                "NR1H4"
+              ],
+              "associated_toxicity": "Cholestatic liver injury, mitochondrial depolarization & hepatocellular apoptosis"
+            }
+          ],
+          "causal_chain": [
+            {
+              "step_index": 1,
+              "source_node": "CP-EGFR-v2 (1.0 uM)",
+              "relation": "INHIBITS_OFF_TARGET",
+              "target_node": "HepG2",
+              "quantitative_evidence": "Kd = 1479.11 nM -> 40.3% occupancy (vs primary EGFR_KINASE_DOMAIN Kd = 5.13 nM, 99.5% occupancy)",
+              "mechanism": "Off-target engagement in HepG2 context (tissue sensitivity=1.25)."
+            },
+            {
+              "step_index": 2,
+              "source_node": "HepG2",
+              "relation": "DISRUPTS_REGULATOR",
+              "target_node": "BSEP (ABCB11) bile-acid efflux & mitochondrial Complex I/III electron transport",
+              "quantitative_evidence": "Pathway KEGG:hsa04976 NES=2.08, FDR=0.00827",
+              "mechanism": "Dual inhibition of BSEP (ABCB11) and mitochondrial oxidative phosphorylation causes intracellular bile-salt accumulation, collapse of FXR (NR1H4) / PGC-1alpha (PPARGC1A) homeostasis, and pro-apoptotic activation of CHOP (DDIT3), PUMA (BBC3), and BAX."
+            },
+            {
+              "step_index": 3,
+              "source_node": "KEGG:hsa04976",
+              "relation": "TRIGGERS_PHENOTYPE",
+              "target_node": "Cholestatic liver injury, mitochondrial depolarization & hepatocellular apoptosis",
+              "quantitative_evidence": "Top UP: DDIT3(+2.44), GDF15(+2.24), ATF3(+2.05); Top DOWN: ABCB11(-2.24), NR1H4(-2.06), PPARGC1A(-1.88)",
+              "mechanism": "Sustained 24h transcriptional stress in HepG2 predicts HIGH clinical toxicity risk."
+            }
+          ],
+          "counterfactual_reasoning_trace": "1. Target Engagement: At 1.0 uM, CP-EGFR-v2 achieves 99.5% occupancy of EGFR_KINASE_DOMAIN (Kd=5.13 nM) and exhibits 40.3% off-target inhibition of HepG2 (Kd=1479.11 nM).\n2. Causal Cascade: Inhibition of HepG2 disrupts BSEP (ABCB11) bile-acid efflux & mitochondrial Complex I/III electron transport, leading to significant upregulation of DDIT3, GDF15, ATF3, BAX and suppression of ABCB11, NR1H4, PPARGC1A, CPT1A (KEGG:hsa04976).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04976 in HepG2 at 24h correlates with Cholestatic liver injury, mitochondrial depolarization & hepatocellular apoptosis.",
+          "formatted_sft_response": "<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v2 achieves 99.5% occupancy of EGFR_KINASE_DOMAIN (Kd=5.13 nM) and exhibits 40.3% off-target inhibition of HepG2 (Kd=1479.11 nM).\n2. Causal Cascade: Inhibition of HepG2 disrupts BSEP (ABCB11) bile-acid efflux & mitochondrial Complex I/III electron transport, leading to significant upregulation of DDIT3, GDF15, ATF3, BAX and suppression of ABCB11, NR1H4, PPARGC1A, CPT1A (KEGG:hsa04976).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04976 in HepG2 at 24h correlates with Cholestatic liver injury, mitochondrial depolarization & hepatocellular apoptosis.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** DDIT3 (+2.44), GDF15 (+2.24), ATF3 (+2.05), BAX (+1.85), BBC3 (+1.66)\n- **Top Downregulated Genes (log2FC < -1.5):** ABCB11 (-2.24), NR1H4 (-2.06), PPARGC1A (-1.88), CPT1A (-1.70), ALB (-1.52)\n- **Disrupted Pathways:** KEGG:hsa04976 Bile secretion disruption, cholestatic stress & mitochondrial apoptosis (NES=2.08, FDR=0.00827)\n- **Toxicity Risk Assessment:** HIGH — Dual inhibition of BSEP (ABCB11) and mitochondrial oxidative phosphorylation causes intracellular bile-salt accumulation, collapse of FXR (NR1H4) / PGC-1alpha (PPARGC1A) homeostasis, and pro-apoptotic activation of CHOP (DDIT3), PUMA (BBC3), and BAX.",
+          "toxicity_risk_level": "HIGH",
+          "mechanistic_rationale": "Dual inhibition of BSEP (ABCB11) and mitochondrial oxidative phosphorylation causes intracellular bile-salt accumulation, collapse of FXR (NR1H4) / PGC-1alpha (PPARGC1A) homeostasis, and pro-apoptotic activation of CHOP (DDIT3), PUMA (BBC3), and BAX.",
+          "execution_ms": 0.13
+        },
+        {
+          "smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+          "cell_line": "iPSC-CM",
+          "dose_uM": 1.0,
+          "timepoint_hours": 24,
+          "model_backend": "causal-dag-l1000-tahoe-surrogate",
+          "upregulated_genes": [
+            {
+              "gene_symbol": "NPPA",
+              "log2fc": 3.7,
+              "adj_p_value": 0.00058,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "NPPB",
+              "log2fc": 3.4,
+              "adj_p_value": 0.000696,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "ATF3",
+              "log2fc": 3.11,
+              "adj_p_value": 0.000812,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "DDIT3",
+              "log2fc": 2.81,
+              "adj_p_value": 0.000928,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "HMOX1",
+              "log2fc": 2.52,
+              "adj_p_value": 0.001044,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "CACNA1C",
+              "log2fc": 2.22,
+              "adj_p_value": 0.00116,
+              "direction": "UP",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            }
+          ],
+          "downregulated_genes": [
+            {
+              "gene_symbol": "KCNH2",
+              "log2fc": -3.4,
+              "adj_p_value": 0.00058,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "KCNQ1",
+              "log2fc": -3.13,
+              "adj_p_value": 0.000696,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "SCN5A",
+              "log2fc": -2.86,
+              "adj_p_value": 0.000812,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "ATP2A2",
+              "log2fc": -2.59,
+              "adj_p_value": 0.000928,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            },
+            {
+              "gene_symbol": "RYR2",
+              "log2fc": -2.31,
+              "adj_p_value": 0.001044,
+              "direction": "DOWN",
+              "causal_driver": "hERG",
+              "pathway_id": "KEGG:hsa04261"
+            }
+          ],
+          "disrupted_pathways": [
+            {
+              "pathway_id": "KEGG:hsa04261",
+              "pathway_name": "Adrenergic signaling & cardiac repolarization (IKr / QT prolongation)",
+              "nes": 2.8,
+              "fdr": 0.00058,
+              "leading_edge_genes": [
+                "NPPA",
+                "NPPB",
+                "ATF3",
+                "KCNH2",
+                "KCNQ1"
+              ],
+              "associated_toxicity": "QT interval prolongation & Torsades de Pointes arrhythmia risk"
+            }
+          ],
+          "causal_chain": [
+            {
+              "step_index": 1,
+              "source_node": "CP-EGFR-v2 (1.0 uM)",
+              "relation": "INHIBITS_OFF_TARGET",
+              "target_node": "hERG",
+              "quantitative_evidence": "Kd = 234.42 nM -> 81.0% occupancy (vs primary EGFR_KINASE_DOMAIN Kd = 5.13 nM, 99.5% occupancy)",
+              "mechanism": "Off-target engagement in iPSC-CM context (tissue sensitivity=1.35)."
+            },
+            {
+              "step_index": 2,
+              "source_node": "hERG",
+              "relation": "DISRUPTS_REGULATOR",
+              "target_node": "KCNH2 delayed-rectifier IKr potassium current & calcineurin/NFAT calcium cycling",
+              "quantitative_evidence": "Pathway KEGG:hsa04261 NES=2.8, FDR=0.00058",
+              "mechanism": "Direct KCNH2 (hERG) pore block suppresses IKr repolarizing current, prolonging action potential duration (APD90), triggering early afterdepolarizations (EADs) and compensatory natriuretic peptide (NPPA/NPPB) + calcium-handling transcriptional remodeling."
+            },
+            {
+              "step_index": 3,
+              "source_node": "KEGG:hsa04261",
+              "relation": "TRIGGERS_PHENOTYPE",
+              "target_node": "QT interval prolongation & Torsades de Pointes arrhythmia risk",
+              "quantitative_evidence": "Top UP: NPPA(+3.7), NPPB(+3.4), ATF3(+3.11); Top DOWN: KCNH2(-3.4), KCNQ1(-3.13), SCN5A(-2.86)",
+              "mechanism": "Sustained 24h transcriptional stress in iPSC-CM predicts CRITICAL clinical toxicity risk."
+            }
+          ],
+          "counterfactual_reasoning_trace": "1. Target Engagement: At 1.0 uM, CP-EGFR-v2 achieves 99.5% occupancy of EGFR_KINASE_DOMAIN (Kd=5.13 nM) and exhibits 81.0% off-target inhibition of hERG (Kd=234.42 nM).\n2. Causal Cascade: Inhibition of hERG disrupts KCNH2 delayed-rectifier IKr potassium current & calcineurin/NFAT calcium cycling, leading to significant upregulation of NPPA, NPPB, ATF3, DDIT3 and suppression of KCNH2, KCNQ1, SCN5A, ATP2A2 (KEGG:hsa04261).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04261 in iPSC-CM at 24h correlates with QT interval prolongation & Torsades de Pointes arrhythmia risk.",
+          "formatted_sft_response": "<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v2 achieves 99.5% occupancy of EGFR_KINASE_DOMAIN (Kd=5.13 nM) and exhibits 81.0% off-target inhibition of hERG (Kd=234.42 nM).\n2. Causal Cascade: Inhibition of hERG disrupts KCNH2 delayed-rectifier IKr potassium current & calcineurin/NFAT calcium cycling, leading to significant upregulation of NPPA, NPPB, ATF3, DDIT3 and suppression of KCNH2, KCNQ1, SCN5A, ATP2A2 (KEGG:hsa04261).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04261 in iPSC-CM at 24h correlates with QT interval prolongation & Torsades de Pointes arrhythmia risk.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** NPPA (+3.70), NPPB (+3.40), ATF3 (+3.11), DDIT3 (+2.81), HMOX1 (+2.52), CACNA1C (+2.22)\n- **Top Downregulated Genes (log2FC < -1.5):** KCNH2 (-3.40), KCNQ1 (-3.13), SCN5A (-2.86), ATP2A2 (-2.59), RYR2 (-2.31)\n- **Disrupted Pathways:** KEGG:hsa04261 Adrenergic signaling & cardiac repolarization (IKr / QT prolongation) (NES=2.8, FDR=0.00058)\n- **Toxicity Risk Assessment:** CRITICAL — Direct KCNH2 (hERG) pore block suppresses IKr repolarizing current, prolonging action potential duration (APD90), triggering early afterdepolarizations (EADs) and compensatory natriuretic peptide (NPPA/NPPB) + calcium-handling transcriptional remodeling.",
+          "toxicity_risk_level": "CRITICAL",
+          "mechanistic_rationale": "Direct KCNH2 (hERG) pore block suppresses IKr repolarizing current, prolonging action potential duration (APD90), triggering early afterdepolarizations (EADs) and compensatory natriuretic peptide (NPPA/NPPB) + calcium-handling transcriptional remodeling.",
+          "execution_ms": 0.09
+        }
+      ],
+      "cell_painting": {
+        "smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "backend": "jump-cp-vlm-critic-surrogate",
+        "channels": [
+          {
+            "channel": "DNA",
+            "stain": "Hoechst 33342",
+            "organelle": "Nucleus (chromatin condensation / pyknosis)",
+            "z_score": 1.81,
+            "status": "ELEVATED"
+          },
+          {
+            "channel": "ER",
+            "stain": "Concanavalin A",
+            "organelle": "Endoplasmic Reticulum (dilation / UPR stress)",
+            "z_score": 2.74,
+            "status": "ELEVATED"
+          },
+          {
+            "channel": "RNA",
+            "stain": "SYTO 14",
+            "organelle": "Nucleoli & Cytoplasmic RNA (transcriptional arrest)",
+            "z_score": -1.22,
+            "status": "NORMAL"
+          },
+          {
+            "channel": "AGP",
+            "stain": "Phalloidin / WGA",
+            "organelle": "Actin Cytoskeleton, Golgi & Plasma Membrane",
+            "z_score": -1.22,
+            "status": "NORMAL"
+          },
+          {
+            "channel": "Mito",
+            "stain": "MitoTracker Deep Red",
+            "organelle": "Mitochondria (membrane potential / fragmentation)",
+            "z_score": -2.85,
+            "status": "CRITICAL"
+          }
+        ],
+        "mitochondrial_stress_prob": 0.634,
+        "er_stress_prob": 0.632,
+        "cytoskeletal_disruption_prob": 0.293,
+        "apoptosis_prob": 0.432,
+        "overall_phenotypic_risk": "HIGH",
+        "passes_phenotypic_gate": false,
+        "visual_critic_summary": "JUMP-CP visual critic FLAG (HIGH risk): Detected mitochondrial depolarization (MitoTracker z=-2.85, p=0.63); ER stress dilation (ConA z=2.74, p=0.63). Recommends reducing lipophilicity / cationic amphiphilicity or removing electrophilic motifs.",
+        "execution_ms": 0.23
+      },
+      "bottlenecks": [
+        "Causal transcriptome toxicity in HepG2 (HIGH): Bile secretion disruption, cholestatic stress & mitochondrial apoptosis",
+        "Causal transcriptome toxicity in iPSC-CM (CRITICAL): Adrenergic signaling & cardiac repolarization (IKr / QT prolongation)",
+        "Cell Painting phenotypic stress (HIGH): Mito=0.63, ER=0.63, Apoptosis=0.43"
+      ],
+      "decision": "REDESIGN",
+      "composite_safety_efficacy_score": 76.42
+    },
+    {
+      "iteration": 3,
+      "candidate_name": "CP-EGFR-v3",
+      "smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+      "modification_applied": {
+        "rule_name": "Aryl CH -> Carboxamide Polar Cap (Strong TPSA Boost)",
+        "rationale": "Append polar carboxamide at a solvent-exposed aromatic vector (+43.1 A^2 TPSA, -0.7 cLogP) to abolish residual hERG and BSEP/HepG2 binding.",
+        "target_bottleneck": "CellPainting, HepG2, hERG",
+        "parent_smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "proposed_smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+        "delta_clogp": -0.9,
+        "delta_tpsa": 43.09,
+        "delta_sa_score": 0.29
+      },
+      "docking": {
+        "smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+        "canonical_smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+        "backend": "boltz2-surrogate-qsar",
+        "primary_target_name": "EGFR_KINASE_DOMAIN",
+        "primary_affinity": {
+          "target_name": "EGFR_KINASE_DOMAIN",
+          "uniprot_id": null,
+          "kd_nM": 1.91,
+          "pic50": 8.72,
+          "iptm_confidence": 0.896,
+          "selectivity_ratio": 1.0,
+          "selectivity_flag": false,
+          "binding_mechanism": "Primary orthosteric pocket engagement (H-bond + hydrophobic complementarity)"
+        },
+        "off_target_affinities": [
+          {
+            "target_name": "hERG",
+            "uniprot_id": "Q12809",
+            "kd_nM": 6025.6,
+            "pic50": 5.22,
+            "iptm_confidence": 0.53,
+            "selectivity_ratio": 3154.76,
+            "selectivity_flag": false,
+            "binding_mechanism": "Central cavity pi-stacking (Tyr652/Phe656) & basic-amine cation-pi pore block"
+          },
+          {
+            "target_name": "CYP3A4",
+            "uniprot_id": "P08684",
+            "kd_nM": 22908.68,
+            "pic50": 4.64,
+            "iptm_confidence": 0.478,
+            "selectivity_ratio": 11994.07,
+            "selectivity_flag": false,
+            "binding_mechanism": "Heme iron nitrogen-coordination or lipophilic active-site competitive inhibition"
+          },
+          {
+            "target_name": "CYP2D6",
+            "uniprot_id": "P10635",
+            "kd_nM": 29512.09,
+            "pic50": 4.53,
+            "iptm_confidence": 0.468,
+            "selectivity_ratio": 15451.36,
+            "selectivity_flag": false,
+            "binding_mechanism": "Asp301 salt-bridge with protonated basic amine + aromatic Phe120 stacking"
+          },
+          {
+            "target_name": "Nav1.5",
+            "uniprot_id": "Q14524",
+            "kd_nM": 112201.85,
+            "pic50": 3.95,
+            "iptm_confidence": 0.415,
+            "selectivity_ratio": 58744.42,
+            "selectivity_flag": false,
+            "binding_mechanism": "Local-anesthetic pore binding site (Phe1760/Tyr1767) state-dependent block"
+          },
+          {
+            "target_name": "HepG2",
+            "uniprot_id": "O95342",
+            "kd_nM": 144543.98,
+            "pic50": 3.84,
+            "iptm_confidence": 0.406,
+            "selectivity_ratio": 75677.48,
+            "selectivity_flag": false,
+            "binding_mechanism": "Bile salt export pump (BSEP) inhibition & amphiphilic mitochondrial membrane uncoupling"
+          }
+        ],
+        "min_selectivity_ratio": 3154.76,
+        "passes_selectivity_gate": true,
+        "boltz2_input_manifest": {
+          "version": 1,
+          "sequences": [
+            {
+              "protein": {
+                "id": "A",
+                "sequence": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRV"
+              }
+            },
+            {
+              "ligand": {
+                "id": "B",
+                "smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1"
+              }
+            }
+          ],
+          "properties": [
+            {
+              "affinity": {
+                "binder": "B"
+              }
+            }
+          ],
+          "metadata": {
+            "primary_target": "EGFR_KINASE_DOMAIN",
+            "off_target_panel": [
+              "hERG",
+              "CYP3A4",
+              "CYP2D6",
+              "Nav1.5",
+              "HepG2"
+            ],
+            "boltz2_command": "boltz predict input.yaml --use_msa_server --recycling_steps 3"
+          }
+        },
+        "execution_ms": 1.27
+      },
+      "admet": {
+        "smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+        "canonical_smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+        "molecular_formula": "C22H22ClFN2O4",
+        "molecular_weight": 432.88,
+        "clogp": 3.05,
+        "tpsa": 100.7,
+        "hbd": 2,
+        "hba": 4,
+        "rotatable_bonds": 6,
+        "aromatic_rings": 2,
+        "fsp3": 0.318,
+        "qed": 0.685,
+        "sa_score": 2.43,
+        "bbb_permeability": "LOW",
+        "bbb_logbb_est": -0.888,
+        "cns_mpo_score": 4.22,
+        "lipinski_violations": 0,
+        "retrosynthetic_steps": 4,
+        "retrosynthetic_route": [
+          "Target: NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+          "Strategic BRICS disconnections detected: 4",
+          "Key commercial-like building blocks (5): [1*]C(=O)CCC([6*])=O + [16*]c1ccc(Cl)cc1[16*] + [16*]c1ccc(F)cc1 + [5*]N1CCC([15*])(O)CC1 + [6*]C(N)=O",
+          "Retrosynthetic Step 1: Disconnect bond (15-14) [BRICS reaction class L1-L5]",
+          "Retrosynthetic Step 2: Disconnect bond (1-3) [BRICS reaction class L6-L16]",
+          "Retrosynthetic Step 3: Disconnect bond (19-21) [BRICS reaction class L6-L16]",
+          "Retrosynthetic Step 4: Disconnect bond (10-9) [BRICS reaction class L15-L16]"
+        ],
+        "retrosynthesis_backend": "rdkit-brics-aizynth-surrogate",
+        "structural_alerts": [],
+        "passes_sa_gate": true,
+        "passes_admet_gate": true,
+        "execution_ms": 10.86
+      },
+      "transcriptomics": [
+        {
+          "smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+          "cell_line": "HepG2",
+          "dose_uM": 1.0,
+          "timepoint_hours": 24,
+          "model_backend": "causal-dag-l1000-tahoe-surrogate",
+          "upregulated_genes": [],
+          "downregulated_genes": [],
+          "disrupted_pathways": [],
+          "causal_chain": [
+            {
+              "step_index": 1,
+              "source_node": "CP-EGFR-v3 (1.0 uM)",
+              "relation": "SELECTIVELY_ENGAGES",
+              "target_node": "EGFR_KINASE_DOMAIN",
+              "quantitative_evidence": "Primary Kd = 1.91 nM (99.8% occupancy); max off-target tissue-weighted signal = 0.05",
+              "mechanism": "All cardiac and hepatic off-targets remain below perturbation threshold in HepG2."
+            },
+            {
+              "step_index": 2,
+              "source_node": "Homeostatic Transcriptome",
+              "relation": "PRESERVES",
+              "target_node": "HepG2 Cellular Viability",
+              "quantitative_evidence": "Zero stress pathways above |log2FC| > 1.5 threshold",
+              "mechanism": "No causal activation of DILI, ER stress, mitochondrial apoptosis, or ion-channel remodeling cascades."
+            }
+          ],
+          "counterfactual_reasoning_trace": "1. Target Engagement: At 1.0 uM, CP-EGFR-v3 selectively saturates EGFR_KINASE_DOMAIN (99.8% occupancy) while maintaining minimal off-target engagement across the safety panel (highest CYP3A4 occupancy=4.2%).\n2. Causal Cascade: No off-target reaches the HepG2 perturbation threshold; xenobiotic oxidative stress (Nrf2), ER stress (CHOP/DDIT3), and cardiac repolarization pathways remain homeostatic.\n3. Toxicity Mapping: Absence of causal pathway disruption in HepG2 predicts LOW systemic toxicity risk.",
+          "formatted_sft_response": "<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v3 selectively saturates EGFR_KINASE_DOMAIN (99.8% occupancy) while maintaining minimal off-target engagement across the safety panel (highest CYP3A4 occupancy=4.2%).\n2. Causal Cascade: No off-target reaches the HepG2 perturbation threshold; xenobiotic oxidative stress (Nrf2), ER stress (CHOP/DDIT3), and cardiac repolarization pathways remain homeostatic.\n3. Toxicity Mapping: Absence of causal pathway disruption in HepG2 predicts LOW systemic toxicity risk.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** None (all below +1.5)\n- **Top Downregulated Genes (log2FC < -1.5):** None (all above -1.5)\n- **Disrupted Pathways:** None (homeostatic transcriptional state)\n- **Toxicity Risk Assessment:** LOW — Clean selectivity profile in HepG2 at 1.0 uM: primary target is engaged without triggering off-target hepatotoxic or cardiotoxic transcriptional cascades.",
+          "toxicity_risk_level": "LOW",
+          "mechanistic_rationale": "Clean selectivity profile in HepG2 at 1.0 uM: primary target is engaged without triggering off-target hepatotoxic or cardiotoxic transcriptional cascades.",
+          "execution_ms": 0.1
+        },
+        {
+          "smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+          "cell_line": "iPSC-CM",
+          "dose_uM": 1.0,
+          "timepoint_hours": 24,
+          "model_backend": "causal-dag-l1000-tahoe-surrogate",
+          "upregulated_genes": [],
+          "downregulated_genes": [],
+          "disrupted_pathways": [],
+          "causal_chain": [
+            {
+              "step_index": 1,
+              "source_node": "CP-EGFR-v3 (1.0 uM)",
+              "relation": "SELECTIVELY_ENGAGES",
+              "target_node": "EGFR_KINASE_DOMAIN",
+              "quantitative_evidence": "Primary Kd = 1.91 nM (99.8% occupancy); max off-target tissue-weighted signal = 0.19",
+              "mechanism": "All cardiac and hepatic off-targets remain below perturbation threshold in iPSC-CM."
+            },
+            {
+              "step_index": 2,
+              "source_node": "Homeostatic Transcriptome",
+              "relation": "PRESERVES",
+              "target_node": "iPSC-CM Cellular Viability",
+              "quantitative_evidence": "Zero stress pathways above |log2FC| > 1.5 threshold",
+              "mechanism": "No causal activation of DILI, ER stress, mitochondrial apoptosis, or ion-channel remodeling cascades."
+            }
+          ],
+          "counterfactual_reasoning_trace": "1. Target Engagement: At 1.0 uM, CP-EGFR-v3 selectively saturates EGFR_KINASE_DOMAIN (99.8% occupancy) while maintaining minimal off-target engagement across the safety panel (highest hERG occupancy=14.2%).\n2. Causal Cascade: No off-target reaches the iPSC-CM perturbation threshold; xenobiotic oxidative stress (Nrf2), ER stress (CHOP/DDIT3), and cardiac repolarization pathways remain homeostatic.\n3. Toxicity Mapping: Absence of causal pathway disruption in iPSC-CM predicts LOW systemic toxicity risk.",
+          "formatted_sft_response": "<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v3 selectively saturates EGFR_KINASE_DOMAIN (99.8% occupancy) while maintaining minimal off-target engagement across the safety panel (highest hERG occupancy=14.2%).\n2. Causal Cascade: No off-target reaches the iPSC-CM perturbation threshold; xenobiotic oxidative stress (Nrf2), ER stress (CHOP/DDIT3), and cardiac repolarization pathways remain homeostatic.\n3. Toxicity Mapping: Absence of causal pathway disruption in iPSC-CM predicts LOW systemic toxicity risk.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** None (all below +1.5)\n- **Top Downregulated Genes (log2FC < -1.5):** None (all above -1.5)\n- **Disrupted Pathways:** None (homeostatic transcriptional state)\n- **Toxicity Risk Assessment:** LOW — Clean selectivity profile in iPSC-CM at 1.0 uM: primary target is engaged without triggering off-target hepatotoxic or cardiotoxic transcriptional cascades.",
+          "toxicity_risk_level": "LOW",
+          "mechanistic_rationale": "Clean selectivity profile in iPSC-CM at 1.0 uM: primary target is engaged without triggering off-target hepatotoxic or cardiotoxic transcriptional cascades.",
+          "execution_ms": 0.08
+        }
+      ],
+      "cell_painting": {
+        "smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+        "backend": "jump-cp-vlm-critic-surrogate",
+        "channels": [
+          {
+            "channel": "DNA",
+            "stain": "Hoechst 33342",
+            "organelle": "Nucleus (chromatin condensation / pyknosis)",
+            "z_score": 0.36,
+            "status": "NORMAL"
+          },
+          {
+            "channel": "ER",
+            "stain": "Concanavalin A",
+            "organelle": "Endoplasmic Reticulum (dilation / UPR stress)",
+            "z_score": 0.58,
+            "status": "NORMAL"
+          },
+          {
+            "channel": "RNA",
+            "stain": "SYTO 14",
+            "organelle": "Nucleoli & Cytoplasmic RNA (transcriptional arrest)",
+            "z_score": -0.39,
+            "status": "NORMAL"
+          },
+          {
+            "channel": "AGP",
+            "stain": "Phalloidin / WGA",
+            "organelle": "Actin Cytoskeleton, Golgi & Plasma Membrane",
+            "z_score": -0.46,
+            "status": "NORMAL"
+          },
+          {
+            "channel": "Mito",
+            "stain": "MitoTracker Deep Red",
+            "organelle": "Mitochondria (membrane potential / fragmentation)",
+            "z_score": -0.74,
+            "status": "NORMAL"
+          }
+        ],
+        "mitochondrial_stress_prob": 0.174,
+        "er_stress_prob": 0.165,
+        "cytoskeletal_disruption_prob": 0.162,
+        "apoptosis_prob": 0.117,
+        "overall_phenotypic_risk": "LOW",
+        "passes_phenotypic_gate": true,
+        "visual_critic_summary": "JUMP-CP visual critic PASS (LOW risk): All 5 Cell Painting channels remain within DMSO vehicle tolerance (Mito stress=0.17, ER stress=0.17, Apoptosis=0.12; MW=432.9, cLogP=3.05, TPSA=100.7).",
+        "execution_ms": 0.24
+      },
+      "bottlenecks": [],
+      "decision": "APPROVED",
+      "composite_safety_efficacy_score": 96.0
+    }
+  ],
+  "ranked_candidates": [
+    {
+      "rank": 1,
+      "candidate_name": "CP-EGFR-v3",
+      "iteration": 3,
+      "smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+      "composite_score": 96.0,
+      "decision": "APPROVED",
+      "primary_kd_nM": 1.91,
+      "min_selectivity_x": 3154.76,
+      "qed": 0.685,
+      "sa_score": 2.43,
+      "clogp": 3.05,
+      "tpsa": 100.7,
+      "retrosynthetic_steps": 4,
+      "phenotypic_risk": "LOW",
+      "bottleneck_count": 0
+    },
+    {
+      "rank": 2,
+      "candidate_name": "CP-EGFR-v2",
+      "iteration": 2,
+      "smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+      "composite_score": 76.42,
+      "decision": "REDESIGN",
+      "primary_kd_nM": 5.13,
+      "min_selectivity_x": 45.7,
+      "qed": 0.788,
+      "sa_score": 2.14,
+      "clogp": 3.95,
+      "tpsa": 57.61,
+      "retrosynthetic_steps": 3,
+      "phenotypic_risk": "HIGH",
+      "bottleneck_count": 3
+    },
+    {
+      "rank": 3,
+      "candidate_name": "CP-EGFR-v1",
+      "iteration": 1,
+      "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+      "composite_score": 40.17,
+      "decision": "REDESIGN",
+      "primary_kd_nM": 16.98,
+      "min_selectivity_x": 0.07,
+      "qed": 0.759,
+      "sa_score": 2.12,
+      "clogp": 4.43,
+      "tpsa": 40.54,
+      "retrosynthetic_steps": 3,
+      "phenotypic_risk": "CRITICAL",
+      "bottleneck_count": 4
+    }
+  ],
+  "tool_execution_logs": [
+    {
+      "timestamp": "2026-12-24T15:19:58.799887+00:00",
+      "iteration": 1,
+      "tool_name": "fold_and_dock",
+      "arguments": {
+        "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "primary_target": "EGFR_KINASE_DOMAIN",
+        "off_target_panel": [
+          "hERG",
+          "CYP3A4",
+          "CYP2D6",
+          "Nav1.5",
+          "HepG2"
+        ],
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "SAFETY_FLAG",
+      "duration_ms": 1.88,
+      "summary": "[direct] Primary EGFR_KINASE_DOMAIN Kd=16.98 nM (pIC50=7.77); min off-target selectivity=0.07x (FLAGGED <10x)."
+    },
+    {
+      "timestamp": "2026-12-24T15:19:58.903740+00:00",
+      "iteration": 1,
+      "tool_name": "verify_admet_synthesis",
+      "arguments": {
+        "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "PASS",
+      "duration_ms": 103.67,
+      "summary": "[direct] QED=0.759, SA=2.12 (PASS), cLogP=4.43, TPSA=40.54, BBB=HIGH, Retrosynthesis=3 steps, Alerts=0."
+    },
+    {
+      "timestamp": "2026-12-24T15:19:58.904031+00:00",
+      "iteration": 1,
+      "tool_name": "simulate_transcriptome",
+      "arguments": {
+        "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "cell_line": "HepG2",
+        "dose_uM": 1.0,
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "SAFETY_FLAG",
+      "duration_ms": 0.26,
+      "summary": "[direct] HepG2 @ 1.0 uM -> Risk=CRITICAL, UP(>1.5)=15, DOWN(<-1.5)=11, Pathways=4."
+    },
+    {
+      "timestamp": "2026-12-24T15:19:58.904196+00:00",
+      "iteration": 1,
+      "tool_name": "simulate_transcriptome",
+      "arguments": {
+        "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "cell_line": "iPSC-CM",
+        "dose_uM": 1.0,
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "SAFETY_FLAG",
+      "duration_ms": 0.14,
+      "summary": "[direct] iPSC-CM @ 1.0 uM -> Risk=CRITICAL, UP(>1.5)=11, DOWN(<-1.5)=10, Pathways=3."
+    },
+    {
+      "timestamp": "2026-12-24T15:19:58.904485+00:00",
+      "iteration": 1,
+      "tool_name": "screen_cell_painting",
+      "arguments": {
+        "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "SAFETY_FLAG",
+      "duration_ms": 0.27,
+      "summary": "[direct] Risk=CRITICAL (FLAGGED); Mito=0.92, ER=0.90, Cyto=0.45, Apoptosis=0.71."
+    },
+    {
+      "timestamp": "2026-12-24T15:19:59.104116+00:00",
+      "iteration": 2,
+      "tool_name": "fold_and_dock",
+      "arguments": {
+        "smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "primary_target": "EGFR_KINASE_DOMAIN",
+        "off_target_panel": [
+          "hERG",
+          "CYP3A4",
+          "CYP2D6",
+          "Nav1.5",
+          "HepG2"
+        ],
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "PASS",
+      "duration_ms": 1.23,
+      "summary": "[direct] Primary EGFR_KINASE_DOMAIN Kd=5.13 nM (pIC50=8.29); min off-target selectivity=45.7x (PASS)."
+    },
+    {
+      "timestamp": "2026-12-24T15:19:59.114697+00:00",
+      "iteration": 2,
+      "tool_name": "verify_admet_synthesis",
+      "arguments": {
+        "smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "PASS",
+      "duration_ms": 10.55,
+      "summary": "[direct] QED=0.788, SA=2.14 (PASS), cLogP=3.95, TPSA=57.61, BBB=MODERATE, Retrosynthesis=3 steps, Alerts=0."
+    },
+    {
+      "timestamp": "2026-12-24T15:19:59.114852+00:00",
+      "iteration": 2,
+      "tool_name": "simulate_transcriptome",
+      "arguments": {
+        "smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "cell_line": "HepG2",
+        "dose_uM": 1.0,
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "SAFETY_FLAG",
+      "duration_ms": 0.13,
+      "summary": "[direct] HepG2 @ 1.0 uM -> Risk=HIGH, UP(>1.5)=5, DOWN(<-1.5)=5, Pathways=1."
+    },
+    {
+      "timestamp": "2026-12-24T15:19:59.114969+00:00",
+      "iteration": 2,
+      "tool_name": "simulate_transcriptome",
+      "arguments": {
+        "smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "cell_line": "iPSC-CM",
+        "dose_uM": 1.0,
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "SAFETY_FLAG",
+      "duration_ms": 0.09,
+      "summary": "[direct] iPSC-CM @ 1.0 uM -> Risk=CRITICAL, UP(>1.5)=6, DOWN(<-1.5)=5, Pathways=1."
+    },
+    {
+      "timestamp": "2026-12-24T15:19:59.115218+00:00",
+      "iteration": 2,
+      "tool_name": "screen_cell_painting",
+      "arguments": {
+        "smiles": "O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "SAFETY_FLAG",
+      "duration_ms": 0.23,
+      "summary": "[direct] Risk=HIGH (FLAGGED); Mito=0.63, ER=0.63, Cyto=0.29, Apoptosis=0.43."
+    },
+    {
+      "timestamp": "2026-12-24T15:19:59.287568+00:00",
+      "iteration": 3,
+      "tool_name": "fold_and_dock",
+      "arguments": {
+        "smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+        "primary_target": "EGFR_KINASE_DOMAIN",
+        "off_target_panel": [
+          "hERG",
+          "CYP3A4",
+          "CYP2D6",
+          "Nav1.5",
+          "HepG2"
+        ],
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "PASS",
+      "duration_ms": 1.27,
+      "summary": "[direct] Primary EGFR_KINASE_DOMAIN Kd=1.91 nM (pIC50=8.72); min off-target selectivity=3154.76x (PASS)."
+    },
+    {
+      "timestamp": "2026-12-24T15:19:59.298466+00:00",
+      "iteration": 3,
+      "tool_name": "verify_admet_synthesis",
+      "arguments": {
+        "smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "PASS",
+      "duration_ms": 10.86,
+      "summary": "[direct] QED=0.685, SA=2.43 (PASS), cLogP=3.05, TPSA=100.7, BBB=LOW, Retrosynthesis=4 steps, Alerts=0."
+    },
+    {
+      "timestamp": "2026-12-24T15:19:59.298591+00:00",
+      "iteration": 3,
+      "tool_name": "simulate_transcriptome",
+      "arguments": {
+        "smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+        "cell_line": "HepG2",
+        "dose_uM": 1.0,
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "PASS",
+      "duration_ms": 0.1,
+      "summary": "[direct] HepG2 @ 1.0 uM -> Risk=LOW, UP(>1.5)=0, DOWN(<-1.5)=0, Pathways=0."
+    },
+    {
+      "timestamp": "2026-12-24T15:19:59.298693+00:00",
+      "iteration": 3,
+      "tool_name": "simulate_transcriptome",
+      "arguments": {
+        "smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+        "cell_line": "iPSC-CM",
+        "dose_uM": 1.0,
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "PASS",
+      "duration_ms": 0.08,
+      "summary": "[direct] iPSC-CM @ 1.0 uM -> Risk=LOW, UP(>1.5)=0, DOWN(<-1.5)=0, Pathways=0."
+    },
+    {
+      "timestamp": "2026-12-24T15:19:59.298947+00:00",
+      "iteration": 3,
+      "tool_name": "screen_cell_painting",
+      "arguments": {
+        "smiles": "NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1",
+        "transport": "direct"
+      },
+      "status": "SUCCESS",
+      "safety_gate": "PASS",
+      "duration_ms": 0.24,
+      "summary": "[direct] Risk=LOW (PASS); Mito=0.17, ER=0.17, Cyto=0.16, Apoptosis=0.12."
+    }
+  ],
+  "sft_training_examples": [
+    {
+      "candidate": "CP-EGFR-v1",
+      "cell_line": "HepG2",
+      "risk_level": "CRITICAL",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a computational systems biologist specializing in causal drug perturbation modeling. Given a small molecule's structural profile, primary/off-target binding affinities, and cellular context, deduce the step-by-step causal gene-regulatory cascade and assess systemic toxicity risk."
+        },
+        {
+          "role": "user",
+          "content": "Compound SMILES: O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1\nPrimary Target: EGFR_KINASE_DOMAIN (Predicted Affinity: 16.98 nM)\nOff-Target Hits: [{\"target\":\"hERG\",\"kd_nM\":1.15,\"selectivity_x\":0.07},{\"target\":\"CYP3A4\",\"kd_nM\":3890.45,\"selectivity_x\":229.12},{\"target\":\"CYP2D6\",\"kd_nM\":239.88,\"selectivity_x\":14.13},{\"target\":\"Nav1.5\",\"kd_nM\":870.96,\"selectivity_x\":51.29},{\"target\":\"HepG2\",\"kd_nM\":741.31,\"selectivity_x\":43.66}]\nCell Context: HepG2 | Dose: 1.0 uM | Timepoint: 24h\n\nPredict the counterfactual downstream pathway perturbations and classify clinical toxicity risk."
+        },
+        {
+          "role": "assistant",
+          "content": "<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v1 achieves 98.3% occupancy of EGFR_KINASE_DOMAIN (Kd=16.98 nM) and exhibits 80.7% off-target inhibition of CYP2D6 (Kd=239.88 nM).\n2. Causal Cascade: Inhibition of CYP2D6 disrupts Hepatic xenobiotic monooxygenase clearance & ER unfolded protein response (PERK/ATF4), leading to significant upregulation of DDIT3, ATF4, HSPA5, GDF15 and suppression of CYP2D6, HNF4A, ABCB11, PCK1 (KEGG:hsa04141).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04141 in HepG2 at 24h correlates with Metabolic DDI & ER-stress-mediated hepatocellular injury.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** DDIT3 (+3.31), ATF4 (+3.04), HSPA5 (+2.78), GDF15 (+2.74), TRIB3 (+2.52), ATF3 (+2.50)\n- **Top Downregulated Genes (log2FC < -1.5):** CYP2D6 (-3.04), HNF4A (-2.80), ABCB11 (-2.74), PCK1 (-2.56), NR1H4 (-2.52), APOB (-2.31)\n- **Disrupted Pathways:** KEGG:hsa04141 Protein processing in endoplasmic reticulum & metabolic clearance stress (NES=2.58, FDR=0.00177); KEGG:hsa04976 Bile secretion disruption, cholestatic stress & mitochondrial apoptosis (NES=2.39, FDR=0.00316); KEGG:hsa04261 Adrenergic signaling & cardiac repolarization (IKr / QT prolongation) (NES=1.71, FDR=0.02601)\n- **Toxicity Risk Assessment:** CRITICAL — CYP2D6 inhibition produces poor-metabolizer phenocopying and intracellular parent-drug accumulation, inducing PERK/ATF4/CHOP (DDIT3) ER stress and mitochondrial integrated stress marker GDF15."
+        }
+      ],
+      "chatml": "<|system|>\nYou are a computational systems biologist specializing in causal drug perturbation modeling. Given a small molecule's structural profile, primary/off-target binding affinities, and cellular context, deduce the step-by-step causal gene-regulatory cascade and assess systemic toxicity risk.\n<|user|>\nCompound SMILES: O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1\nPrimary Target: EGFR_KINASE_DOMAIN (Predicted Affinity: 16.98 nM)\nOff-Target Hits: [{\"target\":\"hERG\",\"kd_nM\":1.15,\"selectivity_x\":0.07},{\"target\":\"CYP3A4\",\"kd_nM\":3890.45,\"selectivity_x\":229.12},{\"target\":\"CYP2D6\",\"kd_nM\":239.88,\"selectivity_x\":14.13},{\"target\":\"Nav1.5\",\"kd_nM\":870.96,\"selectivity_x\":51.29},{\"target\":\"HepG2\",\"kd_nM\":741.31,\"selectivity_x\":43.66}]\nCell Context: HepG2 | Dose: 1.0 uM | Timepoint: 24h\n\nPredict the counterfactual downstream pathway perturbations and classify clinical toxicity risk.\n<|assistant|>\n<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v1 achieves 98.3% occupancy of EGFR_KINASE_DOMAIN (Kd=16.98 nM) and exhibits 80.7% off-target inhibition of CYP2D6 (Kd=239.88 nM).\n2. Causal Cascade: Inhibition of CYP2D6 disrupts Hepatic xenobiotic monooxygenase clearance & ER unfolded protein response (PERK/ATF4), leading to significant upregulation of DDIT3, ATF4, HSPA5, GDF15 and suppression of CYP2D6, HNF4A, ABCB11, PCK1 (KEGG:hsa04141).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04141 in HepG2 at 24h correlates with Metabolic DDI & ER-stress-mediated hepatocellular injury.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** DDIT3 (+3.31), ATF4 (+3.04), HSPA5 (+2.78), GDF15 (+2.74), TRIB3 (+2.52), ATF3 (+2.50)\n- **Top Downregulated Genes (log2FC < -1.5):** CYP2D6 (-3.04), HNF4A (-2.80), ABCB11 (-2.74), PCK1 (-2.56), NR1H4 (-2.52), APOB (-2.31)\n- **Disrupted Pathways:** KEGG:hsa04141 Protein processing in endoplasmic reticulum & metabolic clearance stress (NES=2.58, FDR=0.00177); KEGG:hsa04976 Bile secretion disruption, cholestatic stress & mitochondrial apoptosis (NES=2.39, FDR=0.00316); KEGG:hsa04261 Adrenergic signaling & cardiac repolarization (IKr / QT prolongation) (NES=1.71, FDR=0.02601)\n- **Toxicity Risk Assessment:** CRITICAL — CYP2D6 inhibition produces poor-metabolizer phenocopying and intracellular parent-drug accumulation, inducing PERK/ATF4/CHOP (DDIT3) ER stress and mitochondrial integrated stress marker GDF15."
+    },
+    {
+      "candidate": "CP-EGFR-v1",
+      "cell_line": "iPSC-CM",
+      "risk_level": "CRITICAL",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a computational systems biologist specializing in causal drug perturbation modeling. Given a small molecule's structural profile, primary/off-target binding affinities, and cellular context, deduce the step-by-step causal gene-regulatory cascade and assess systemic toxicity risk."
+        },
+        {
+          "role": "user",
+          "content": "Compound SMILES: O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1\nPrimary Target: EGFR_KINASE_DOMAIN (Predicted Affinity: 16.98 nM)\nOff-Target Hits: [{\"target\":\"hERG\",\"kd_nM\":1.15,\"selectivity_x\":0.07},{\"target\":\"CYP3A4\",\"kd_nM\":3890.45,\"selectivity_x\":229.12},{\"target\":\"CYP2D6\",\"kd_nM\":239.88,\"selectivity_x\":14.13},{\"target\":\"Nav1.5\",\"kd_nM\":870.96,\"selectivity_x\":51.29},{\"target\":\"HepG2\",\"kd_nM\":741.31,\"selectivity_x\":43.66}]\nCell Context: iPSC-CM | Dose: 1.0 uM | Timepoint: 24h\n\nPredict the counterfactual downstream pathway perturbations and classify clinical toxicity risk."
+        },
+        {
+          "role": "assistant",
+          "content": "<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v1 achieves 98.3% occupancy of EGFR_KINASE_DOMAIN (Kd=16.98 nM) and exhibits 99.9% off-target inhibition of hERG (Kd=1.15 nM).\n2. Causal Cascade: Inhibition of hERG disrupts KCNH2 delayed-rectifier IKr potassium current & calcineurin/NFAT calcium cycling, leading to significant upregulation of NPPA, NPPB, ATF3, EGR1 and suppression of KCNH2, KCNQ1, SCN5A, ATP2A2 (KEGG:hsa04261).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04261 in iPSC-CM at 24h correlates with QT interval prolongation & Torsades de Pointes arrhythmia risk.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** NPPA (+3.70), NPPB (+3.40), ATF3 (+3.11), EGR1 (+2.85), DDIT3 (+2.81), FOS (+2.63)\n- **Top Downregulated Genes (log2FC < -1.5):** KCNH2 (-3.40), KCNQ1 (-3.13), SCN5A (-2.86), ATP2A2 (-2.59), GJA1 (-2.42), RYR2 (-2.31)\n- **Disrupted Pathways:** KEGG:hsa04261 Adrenergic signaling & cardiac repolarization (IKr / QT prolongation) (NES=2.8, FDR=0.00019); KEGG:hsa05412 Arrhythmogenic cardiac conduction & ion-channel depolarization arrest (NES=2.32, FDR=0.00396); KEGG:hsa04976 Bile secretion disruption, cholestatic stress & mitochondrial apoptosis (NES=1.72, FDR=0.02501)\n- **Toxicity Risk Assessment:** CRITICAL — Direct KCNH2 (hERG) pore block suppresses IKr repolarizing current, prolonging action potential duration (APD90), triggering early afterdepolarizations (EADs) and compensatory natriuretic peptide (NPPA/NPPB) + calcium-handling transcriptional remodeling."
+        }
+      ],
+      "chatml": "<|system|>\nYou are a computational systems biologist specializing in causal drug perturbation modeling. Given a small molecule's structural profile, primary/off-target binding affinities, and cellular context, deduce the step-by-step causal gene-regulatory cascade and assess systemic toxicity risk.\n<|user|>\nCompound SMILES: O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1\nPrimary Target: EGFR_KINASE_DOMAIN (Predicted Affinity: 16.98 nM)\nOff-Target Hits: [{\"target\":\"hERG\",\"kd_nM\":1.15,\"selectivity_x\":0.07},{\"target\":\"CYP3A4\",\"kd_nM\":3890.45,\"selectivity_x\":229.12},{\"target\":\"CYP2D6\",\"kd_nM\":239.88,\"selectivity_x\":14.13},{\"target\":\"Nav1.5\",\"kd_nM\":870.96,\"selectivity_x\":51.29},{\"target\":\"HepG2\",\"kd_nM\":741.31,\"selectivity_x\":43.66}]\nCell Context: iPSC-CM | Dose: 1.0 uM | Timepoint: 24h\n\nPredict the counterfactual downstream pathway perturbations and classify clinical toxicity risk.\n<|assistant|>\n<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v1 achieves 98.3% occupancy of EGFR_KINASE_DOMAIN (Kd=16.98 nM) and exhibits 99.9% off-target inhibition of hERG (Kd=1.15 nM).\n2. Causal Cascade: Inhibition of hERG disrupts KCNH2 delayed-rectifier IKr potassium current & calcineurin/NFAT calcium cycling, leading to significant upregulation of NPPA, NPPB, ATF3, EGR1 and suppression of KCNH2, KCNQ1, SCN5A, ATP2A2 (KEGG:hsa04261).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04261 in iPSC-CM at 24h correlates with QT interval prolongation & Torsades de Pointes arrhythmia risk.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** NPPA (+3.70), NPPB (+3.40), ATF3 (+3.11), EGR1 (+2.85), DDIT3 (+2.81), FOS (+2.63)\n- **Top Downregulated Genes (log2FC < -1.5):** KCNH2 (-3.40), KCNQ1 (-3.13), SCN5A (-2.86), ATP2A2 (-2.59), GJA1 (-2.42), RYR2 (-2.31)\n- **Disrupted Pathways:** KEGG:hsa04261 Adrenergic signaling & cardiac repolarization (IKr / QT prolongation) (NES=2.8, FDR=0.00019); KEGG:hsa05412 Arrhythmogenic cardiac conduction & ion-channel depolarization arrest (NES=2.32, FDR=0.00396); KEGG:hsa04976 Bile secretion disruption, cholestatic stress & mitochondrial apoptosis (NES=1.72, FDR=0.02501)\n- **Toxicity Risk Assessment:** CRITICAL — Direct KCNH2 (hERG) pore block suppresses IKr repolarizing current, prolonging action potential duration (APD90), triggering early afterdepolarizations (EADs) and compensatory natriuretic peptide (NPPA/NPPB) + calcium-handling transcriptional remodeling."
+    },
+    {
+      "candidate": "CP-EGFR-v2",
+      "cell_line": "HepG2",
+      "risk_level": "HIGH",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a computational systems biologist specializing in causal drug perturbation modeling. Given a small molecule's structural profile, primary/off-target binding affinities, and cellular context, deduce the step-by-step causal gene-regulatory cascade and assess systemic toxicity risk."
+        },
+        {
+          "role": "user",
+          "content": "Compound SMILES: O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1\nPrimary Target: EGFR_KINASE_DOMAIN (Predicted Affinity: 5.13 nM)\nOff-Target Hits: [{\"target\":\"hERG\",\"kd_nM\":234.42,\"selectivity_x\":45.7},{\"target\":\"CYP3A4\",\"kd_nM\":6760.83,\"selectivity_x\":1317.9},{\"target\":\"CYP2D6\",\"kd_nM\":5248.07,\"selectivity_x\":1023.02},{\"target\":\"Nav1.5\",\"kd_nM\":22908.68,\"selectivity_x\":4465.63},{\"target\":\"HepG2\",\"kd_nM\":1479.11,\"selectivity_x\":288.33}]\nCell Context: HepG2 | Dose: 1.0 uM | Timepoint: 24h\n\nPredict the counterfactual downstream pathway perturbations and classify clinical toxicity risk."
+        },
+        {
+          "role": "assistant",
+          "content": "<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v2 achieves 99.5% occupancy of EGFR_KINASE_DOMAIN (Kd=5.13 nM) and exhibits 40.3% off-target inhibition of HepG2 (Kd=1479.11 nM).\n2. Causal Cascade: Inhibition of HepG2 disrupts BSEP (ABCB11) bile-acid efflux & mitochondrial Complex I/III electron transport, leading to significant upregulation of DDIT3, GDF15, ATF3, BAX and suppression of ABCB11, NR1H4, PPARGC1A, CPT1A (KEGG:hsa04976).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04976 in HepG2 at 24h correlates with Cholestatic liver injury, mitochondrial depolarization & hepatocellular apoptosis.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** DDIT3 (+2.44), GDF15 (+2.24), ATF3 (+2.05), BAX (+1.85), BBC3 (+1.66)\n- **Top Downregulated Genes (log2FC < -1.5):** ABCB11 (-2.24), NR1H4 (-2.06), PPARGC1A (-1.88), CPT1A (-1.70), ALB (-1.52)\n- **Disrupted Pathways:** KEGG:hsa04976 Bile secretion disruption, cholestatic stress & mitochondrial apoptosis (NES=2.08, FDR=0.00827)\n- **Toxicity Risk Assessment:** HIGH — Dual inhibition of BSEP (ABCB11) and mitochondrial oxidative phosphorylation causes intracellular bile-salt accumulation, collapse of FXR (NR1H4) / PGC-1alpha (PPARGC1A) homeostasis, and pro-apoptotic activation of CHOP (DDIT3), PUMA (BBC3), and BAX."
+        }
+      ],
+      "chatml": "<|system|>\nYou are a computational systems biologist specializing in causal drug perturbation modeling. Given a small molecule's structural profile, primary/off-target binding affinities, and cellular context, deduce the step-by-step causal gene-regulatory cascade and assess systemic toxicity risk.\n<|user|>\nCompound SMILES: O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1\nPrimary Target: EGFR_KINASE_DOMAIN (Predicted Affinity: 5.13 nM)\nOff-Target Hits: [{\"target\":\"hERG\",\"kd_nM\":234.42,\"selectivity_x\":45.7},{\"target\":\"CYP3A4\",\"kd_nM\":6760.83,\"selectivity_x\":1317.9},{\"target\":\"CYP2D6\",\"kd_nM\":5248.07,\"selectivity_x\":1023.02},{\"target\":\"Nav1.5\",\"kd_nM\":22908.68,\"selectivity_x\":4465.63},{\"target\":\"HepG2\",\"kd_nM\":1479.11,\"selectivity_x\":288.33}]\nCell Context: HepG2 | Dose: 1.0 uM | Timepoint: 24h\n\nPredict the counterfactual downstream pathway perturbations and classify clinical toxicity risk.\n<|assistant|>\n<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v2 achieves 99.5% occupancy of EGFR_KINASE_DOMAIN (Kd=5.13 nM) and exhibits 40.3% off-target inhibition of HepG2 (Kd=1479.11 nM).\n2. Causal Cascade: Inhibition of HepG2 disrupts BSEP (ABCB11) bile-acid efflux & mitochondrial Complex I/III electron transport, leading to significant upregulation of DDIT3, GDF15, ATF3, BAX and suppression of ABCB11, NR1H4, PPARGC1A, CPT1A (KEGG:hsa04976).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04976 in HepG2 at 24h correlates with Cholestatic liver injury, mitochondrial depolarization & hepatocellular apoptosis.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** DDIT3 (+2.44), GDF15 (+2.24), ATF3 (+2.05), BAX (+1.85), BBC3 (+1.66)\n- **Top Downregulated Genes (log2FC < -1.5):** ABCB11 (-2.24), NR1H4 (-2.06), PPARGC1A (-1.88), CPT1A (-1.70), ALB (-1.52)\n- **Disrupted Pathways:** KEGG:hsa04976 Bile secretion disruption, cholestatic stress & mitochondrial apoptosis (NES=2.08, FDR=0.00827)\n- **Toxicity Risk Assessment:** HIGH — Dual inhibition of BSEP (ABCB11) and mitochondrial oxidative phosphorylation causes intracellular bile-salt accumulation, collapse of FXR (NR1H4) / PGC-1alpha (PPARGC1A) homeostasis, and pro-apoptotic activation of CHOP (DDIT3), PUMA (BBC3), and BAX."
+    },
+    {
+      "candidate": "CP-EGFR-v2",
+      "cell_line": "iPSC-CM",
+      "risk_level": "CRITICAL",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a computational systems biologist specializing in causal drug perturbation modeling. Given a small molecule's structural profile, primary/off-target binding affinities, and cellular context, deduce the step-by-step causal gene-regulatory cascade and assess systemic toxicity risk."
+        },
+        {
+          "role": "user",
+          "content": "Compound SMILES: O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1\nPrimary Target: EGFR_KINASE_DOMAIN (Predicted Affinity: 5.13 nM)\nOff-Target Hits: [{\"target\":\"hERG\",\"kd_nM\":234.42,\"selectivity_x\":45.7},{\"target\":\"CYP3A4\",\"kd_nM\":6760.83,\"selectivity_x\":1317.9},{\"target\":\"CYP2D6\",\"kd_nM\":5248.07,\"selectivity_x\":1023.02},{\"target\":\"Nav1.5\",\"kd_nM\":22908.68,\"selectivity_x\":4465.63},{\"target\":\"HepG2\",\"kd_nM\":1479.11,\"selectivity_x\":288.33}]\nCell Context: iPSC-CM | Dose: 1.0 uM | Timepoint: 24h\n\nPredict the counterfactual downstream pathway perturbations and classify clinical toxicity risk."
+        },
+        {
+          "role": "assistant",
+          "content": "<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v2 achieves 99.5% occupancy of EGFR_KINASE_DOMAIN (Kd=5.13 nM) and exhibits 81.0% off-target inhibition of hERG (Kd=234.42 nM).\n2. Causal Cascade: Inhibition of hERG disrupts KCNH2 delayed-rectifier IKr potassium current & calcineurin/NFAT calcium cycling, leading to significant upregulation of NPPA, NPPB, ATF3, DDIT3 and suppression of KCNH2, KCNQ1, SCN5A, ATP2A2 (KEGG:hsa04261).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04261 in iPSC-CM at 24h correlates with QT interval prolongation & Torsades de Pointes arrhythmia risk.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** NPPA (+3.70), NPPB (+3.40), ATF3 (+3.11), DDIT3 (+2.81), HMOX1 (+2.52), CACNA1C (+2.22)\n- **Top Downregulated Genes (log2FC < -1.5):** KCNH2 (-3.40), KCNQ1 (-3.13), SCN5A (-2.86), ATP2A2 (-2.59), RYR2 (-2.31)\n- **Disrupted Pathways:** KEGG:hsa04261 Adrenergic signaling & cardiac repolarization (IKr / QT prolongation) (NES=2.8, FDR=0.00058)\n- **Toxicity Risk Assessment:** CRITICAL — Direct KCNH2 (hERG) pore block suppresses IKr repolarizing current, prolonging action potential duration (APD90), triggering early afterdepolarizations (EADs) and compensatory natriuretic peptide (NPPA/NPPB) + calcium-handling transcriptional remodeling."
+        }
+      ],
+      "chatml": "<|system|>\nYou are a computational systems biologist specializing in causal drug perturbation modeling. Given a small molecule's structural profile, primary/off-target binding affinities, and cellular context, deduce the step-by-step causal gene-regulatory cascade and assess systemic toxicity risk.\n<|user|>\nCompound SMILES: O=C(CCC(=O)N1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1\nPrimary Target: EGFR_KINASE_DOMAIN (Predicted Affinity: 5.13 nM)\nOff-Target Hits: [{\"target\":\"hERG\",\"kd_nM\":234.42,\"selectivity_x\":45.7},{\"target\":\"CYP3A4\",\"kd_nM\":6760.83,\"selectivity_x\":1317.9},{\"target\":\"CYP2D6\",\"kd_nM\":5248.07,\"selectivity_x\":1023.02},{\"target\":\"Nav1.5\",\"kd_nM\":22908.68,\"selectivity_x\":4465.63},{\"target\":\"HepG2\",\"kd_nM\":1479.11,\"selectivity_x\":288.33}]\nCell Context: iPSC-CM | Dose: 1.0 uM | Timepoint: 24h\n\nPredict the counterfactual downstream pathway perturbations and classify clinical toxicity risk.\n<|assistant|>\n<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v2 achieves 99.5% occupancy of EGFR_KINASE_DOMAIN (Kd=5.13 nM) and exhibits 81.0% off-target inhibition of hERG (Kd=234.42 nM).\n2. Causal Cascade: Inhibition of hERG disrupts KCNH2 delayed-rectifier IKr potassium current & calcineurin/NFAT calcium cycling, leading to significant upregulation of NPPA, NPPB, ATF3, DDIT3 and suppression of KCNH2, KCNQ1, SCN5A, ATP2A2 (KEGG:hsa04261).\n3. Toxicity Mapping: Sustained activation of KEGG:hsa04261 in iPSC-CM at 24h correlates with QT interval prolongation & Torsades de Pointes arrhythmia risk.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** NPPA (+3.70), NPPB (+3.40), ATF3 (+3.11), DDIT3 (+2.81), HMOX1 (+2.52), CACNA1C (+2.22)\n- **Top Downregulated Genes (log2FC < -1.5):** KCNH2 (-3.40), KCNQ1 (-3.13), SCN5A (-2.86), ATP2A2 (-2.59), RYR2 (-2.31)\n- **Disrupted Pathways:** KEGG:hsa04261 Adrenergic signaling & cardiac repolarization (IKr / QT prolongation) (NES=2.8, FDR=0.00058)\n- **Toxicity Risk Assessment:** CRITICAL — Direct KCNH2 (hERG) pore block suppresses IKr repolarizing current, prolonging action potential duration (APD90), triggering early afterdepolarizations (EADs) and compensatory natriuretic peptide (NPPA/NPPB) + calcium-handling transcriptional remodeling."
+    },
+    {
+      "candidate": "CP-EGFR-v3",
+      "cell_line": "HepG2",
+      "risk_level": "LOW",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a computational systems biologist specializing in causal drug perturbation modeling. Given a small molecule's structural profile, primary/off-target binding affinities, and cellular context, deduce the step-by-step causal gene-regulatory cascade and assess systemic toxicity risk."
+        },
+        {
+          "role": "user",
+          "content": "Compound SMILES: NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1\nPrimary Target: EGFR_KINASE_DOMAIN (Predicted Affinity: 1.91 nM)\nOff-Target Hits: [{\"target\":\"hERG\",\"kd_nM\":6025.6,\"selectivity_x\":3154.76},{\"target\":\"CYP3A4\",\"kd_nM\":22908.68,\"selectivity_x\":11994.07},{\"target\":\"CYP2D6\",\"kd_nM\":29512.09,\"selectivity_x\":15451.36},{\"target\":\"Nav1.5\",\"kd_nM\":112201.85,\"selectivity_x\":58744.42},{\"target\":\"HepG2\",\"kd_nM\":144543.98,\"selectivity_x\":75677.48}]\nCell Context: HepG2 | Dose: 1.0 uM | Timepoint: 24h\n\nPredict the counterfactual downstream pathway perturbations and classify clinical toxicity risk."
+        },
+        {
+          "role": "assistant",
+          "content": "<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v3 selectively saturates EGFR_KINASE_DOMAIN (99.8% occupancy) while maintaining minimal off-target engagement across the safety panel (highest CYP3A4 occupancy=4.2%).\n2. Causal Cascade: No off-target reaches the HepG2 perturbation threshold; xenobiotic oxidative stress (Nrf2), ER stress (CHOP/DDIT3), and cardiac repolarization pathways remain homeostatic.\n3. Toxicity Mapping: Absence of causal pathway disruption in HepG2 predicts LOW systemic toxicity risk.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** None (all below +1.5)\n- **Top Downregulated Genes (log2FC < -1.5):** None (all above -1.5)\n- **Disrupted Pathways:** None (homeostatic transcriptional state)\n- **Toxicity Risk Assessment:** LOW — Clean selectivity profile in HepG2 at 1.0 uM: primary target is engaged without triggering off-target hepatotoxic or cardiotoxic transcriptional cascades."
+        }
+      ],
+      "chatml": "<|system|>\nYou are a computational systems biologist specializing in causal drug perturbation modeling. Given a small molecule's structural profile, primary/off-target binding affinities, and cellular context, deduce the step-by-step causal gene-regulatory cascade and assess systemic toxicity risk.\n<|user|>\nCompound SMILES: NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1\nPrimary Target: EGFR_KINASE_DOMAIN (Predicted Affinity: 1.91 nM)\nOff-Target Hits: [{\"target\":\"hERG\",\"kd_nM\":6025.6,\"selectivity_x\":3154.76},{\"target\":\"CYP3A4\",\"kd_nM\":22908.68,\"selectivity_x\":11994.07},{\"target\":\"CYP2D6\",\"kd_nM\":29512.09,\"selectivity_x\":15451.36},{\"target\":\"Nav1.5\",\"kd_nM\":112201.85,\"selectivity_x\":58744.42},{\"target\":\"HepG2\",\"kd_nM\":144543.98,\"selectivity_x\":75677.48}]\nCell Context: HepG2 | Dose: 1.0 uM | Timepoint: 24h\n\nPredict the counterfactual downstream pathway perturbations and classify clinical toxicity risk.\n<|assistant|>\n<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v3 selectively saturates EGFR_KINASE_DOMAIN (99.8% occupancy) while maintaining minimal off-target engagement across the safety panel (highest CYP3A4 occupancy=4.2%).\n2. Causal Cascade: No off-target reaches the HepG2 perturbation threshold; xenobiotic oxidative stress (Nrf2), ER stress (CHOP/DDIT3), and cardiac repolarization pathways remain homeostatic.\n3. Toxicity Mapping: Absence of causal pathway disruption in HepG2 predicts LOW systemic toxicity risk.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** None (all below +1.5)\n- **Top Downregulated Genes (log2FC < -1.5):** None (all above -1.5)\n- **Disrupted Pathways:** None (homeostatic transcriptional state)\n- **Toxicity Risk Assessment:** LOW — Clean selectivity profile in HepG2 at 1.0 uM: primary target is engaged without triggering off-target hepatotoxic or cardiotoxic transcriptional cascades."
+    },
+    {
+      "candidate": "CP-EGFR-v3",
+      "cell_line": "iPSC-CM",
+      "risk_level": "LOW",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a computational systems biologist specializing in causal drug perturbation modeling. Given a small molecule's structural profile, primary/off-target binding affinities, and cellular context, deduce the step-by-step causal gene-regulatory cascade and assess systemic toxicity risk."
+        },
+        {
+          "role": "user",
+          "content": "Compound SMILES: NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1\nPrimary Target: EGFR_KINASE_DOMAIN (Predicted Affinity: 1.91 nM)\nOff-Target Hits: [{\"target\":\"hERG\",\"kd_nM\":6025.6,\"selectivity_x\":3154.76},{\"target\":\"CYP3A4\",\"kd_nM\":22908.68,\"selectivity_x\":11994.07},{\"target\":\"CYP2D6\",\"kd_nM\":29512.09,\"selectivity_x\":15451.36},{\"target\":\"Nav1.5\",\"kd_nM\":112201.85,\"selectivity_x\":58744.42},{\"target\":\"HepG2\",\"kd_nM\":144543.98,\"selectivity_x\":75677.48}]\nCell Context: iPSC-CM | Dose: 1.0 uM | Timepoint: 24h\n\nPredict the counterfactual downstream pathway perturbations and classify clinical toxicity risk."
+        },
+        {
+          "role": "assistant",
+          "content": "<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v3 selectively saturates EGFR_KINASE_DOMAIN (99.8% occupancy) while maintaining minimal off-target engagement across the safety panel (highest hERG occupancy=14.2%).\n2. Causal Cascade: No off-target reaches the iPSC-CM perturbation threshold; xenobiotic oxidative stress (Nrf2), ER stress (CHOP/DDIT3), and cardiac repolarization pathways remain homeostatic.\n3. Toxicity Mapping: Absence of causal pathway disruption in iPSC-CM predicts LOW systemic toxicity risk.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** None (all below +1.5)\n- **Top Downregulated Genes (log2FC < -1.5):** None (all above -1.5)\n- **Disrupted Pathways:** None (homeostatic transcriptional state)\n- **Toxicity Risk Assessment:** LOW — Clean selectivity profile in iPSC-CM at 1.0 uM: primary target is engaged without triggering off-target hepatotoxic or cardiotoxic transcriptional cascades."
+        }
+      ],
+      "chatml": "<|system|>\nYou are a computational systems biologist specializing in causal drug perturbation modeling. Given a small molecule's structural profile, primary/off-target binding affinities, and cellular context, deduce the step-by-step causal gene-regulatory cascade and assess systemic toxicity risk.\n<|user|>\nCompound SMILES: NC(=O)c1cc(Cl)ccc1C1(O)CCN(C(=O)CCC(=O)c2ccc(F)cc2)CC1\nPrimary Target: EGFR_KINASE_DOMAIN (Predicted Affinity: 1.91 nM)\nOff-Target Hits: [{\"target\":\"hERG\",\"kd_nM\":6025.6,\"selectivity_x\":3154.76},{\"target\":\"CYP3A4\",\"kd_nM\":22908.68,\"selectivity_x\":11994.07},{\"target\":\"CYP2D6\",\"kd_nM\":29512.09,\"selectivity_x\":15451.36},{\"target\":\"Nav1.5\",\"kd_nM\":112201.85,\"selectivity_x\":58744.42},{\"target\":\"HepG2\",\"kd_nM\":144543.98,\"selectivity_x\":75677.48}]\nCell Context: iPSC-CM | Dose: 1.0 uM | Timepoint: 24h\n\nPredict the counterfactual downstream pathway perturbations and classify clinical toxicity risk.\n<|assistant|>\n<think>\n1. Target Engagement: At 1.0 uM, CP-EGFR-v3 selectively saturates EGFR_KINASE_DOMAIN (99.8% occupancy) while maintaining minimal off-target engagement across the safety panel (highest hERG occupancy=14.2%).\n2. Causal Cascade: No off-target reaches the iPSC-CM perturbation threshold; xenobiotic oxidative stress (Nrf2), ER stress (CHOP/DDIT3), and cardiac repolarization pathways remain homeostatic.\n3. Toxicity Mapping: Absence of causal pathway disruption in iPSC-CM predicts LOW systemic toxicity risk.\n</think>\n### Counterfactual Perturbation Summary\n- **Top Upregulated Genes (log2FC > 1.5):** None (all below +1.5)\n- **Top Downregulated Genes (log2FC < -1.5):** None (all above -1.5)\n- **Disrupted Pathways:** None (homeostatic transcriptional state)\n- **Toxicity Risk Assessment:** LOW — Clean selectivity profile in iPSC-CM at 1.0 uM: primary target is engaged without triggering off-target hepatotoxic or cardiotoxic transcriptional cascades."
+    }
+  ],
+  "executive_summary": "Evaluated initial scaffold `O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1` against primary target `EGFR_KINASE_DOMAIN` for Rare Kinase-Driven Oncology Repurposing (hERG/DILI De-Risking Demo) across 3 closed-loop iteration(s). Initial candidate scored 40.17/100 (primary Kd=16.98 nM, min off-target selectivity=0.07x, SA=2.12, 4 bottleneck(s)). Final status: CONVERGED_SAFE_CANDIDATE. Top candidate `CP-EGFR-v3` achieved 96.0/100 (primary Kd=1.91 nM, min selectivity=3154.76x, SA=2.43, QED=0.685, Cell Painting=LOW)."
+}
