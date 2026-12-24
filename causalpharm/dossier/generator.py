@@ -146,30 +146,32 @@ _HTML_TEMPLATE = Template(
 <title>CausalPharm Dossier — {{ dossier.dossier_id }}</title>
 <style>
   :root {
-    --bg: #0b1120; --card: #111827; --border: #1f2937;
-    --text: #e5e7eb; --muted: #9ca3af; --accent: #38bdf8;
-    --pass: #10b981; --warn: #f59e0b; --fail: #ef4444;
+    --bg: #FAF9F6; --card: #FFFFFF; --border: #E2DFD7;
+    --text: #0F2744; --muted: #526071; --accent: #1E3A5F;
+    --pass: #15803D; --warn: #B45309; --fail: #B91C1C;
   }
   body { font-family: -apple-system, BlinkMacSystemFont, 'Inter', sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 32px; line-height: 1.55; }
   .container { max-width: 1200px; margin: 0 auto; }
-  .header { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border: 1px solid var(--border); border-radius: 14px; padding: 28px; margin-bottom: 24px; }
+  .header { background: linear-gradient(135deg, #1E3A5F 0%, #142842 100%); color: #FFFFFF; border: 1px solid #142842; border-radius: 14px; padding: 28px; margin-bottom: 24px; }
   .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
-  .badge-pass { background: rgba(16,185,129,0.16); color: var(--pass); border: 1px solid rgba(16,185,129,0.4); }
-  .badge-warn { background: rgba(245,158,11,0.16); color: var(--warn); border: 1px solid rgba(245,158,11,0.4); }
-  .badge-fail { background: rgba(239,68,68,0.16); color: var(--fail); border: 1px solid rgba(239,68,68,0.4); }
+  .badge-pass { background: #DCFCE7; color: #166534; border: 1px solid #86EFAC; }
+  .badge-warn { background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; }
+  .badge-fail { background: #FEE2E2; color: #991B1B; border: 1px solid #FCA5A5; }
   .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px; margin-bottom: 20px; }
   h1, h2, h3 { margin-top: 0; }
-  h1 { color: #f8fafc; font-size: 26px; }
+  h1 { color: #FFFFFF; font-size: 26px; }
   h2 { color: var(--accent); font-size: 18px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
   table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13px; }
   th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
-  th { color: var(--muted); font-weight: 600; text-transform: uppercase; font-size: 11px; }
+  th { color: #1E3A5F; background: #F4F2EC; font-weight: 700; text-transform: uppercase; font-size: 11px; }
   .grid-2 { display: grid; grid-template-columns: 320px 1fr; gap: 20px; align-items: start; }
-  .mol-box { background: #ffffff; border-radius: 10px; padding: 10px; text-align: center; color: #111827; }
-  code { background: #1e293b; color: #7dd3fc; padding: 2px 6px; border-radius: 4px; font-size: 12px; word-break: break-all; }
-  pre { background: #0f172a; border: 1px solid var(--border); border-radius: 8px; padding: 14px; overflow-x: auto; font-size: 12px; color: #cbd5e1; white-space: pre-wrap; }
-  .bar-wrap { background: #1f2937; height: 10px; border-radius: 99px; overflow: hidden; width: 140px; }
+  .mol-box { background: #FFFFFF; border: 1px solid var(--border); border-radius: 10px; padding: 10px; text-align: center; color: #0F2744; }
+  code { background: #F4F2EC; color: #1E3A5F; padding: 2px 6px; border-radius: 4px; font-size: 12px; word-break: break-all; }
+  pre { background: #FAF9F6; border: 1px solid var(--border); border-radius: 8px; padding: 14px; overflow-x: auto; font-size: 12px; color: #334155; white-space: pre-wrap; }
+  .bar-wrap { background: #E2E8F0; height: 10px; border-radius: 99px; overflow: hidden; width: 140px; }
   .bar-fill { height: 100%; border-radius: 99px; }
+  .footer { background: #1E3A5F; color: #E2E8F0; border-radius: 12px; padding: 16px 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 13px; }
+  .footer a { color: #FDE68A; font-weight: 700; text-decoration: none; }
   @media (max-width: 820px) { .grid-2 { grid-template-columns: 1fr; } }
 </style>
 </head>
@@ -178,7 +180,7 @@ _HTML_TEMPLATE = Template(
   <div class="header">
     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
       <div>
-        <div style="color:#38bdf8; font-size:12px; font-weight:700; letter-spacing:0.12em;">CAUSALPHARM-SANDBOX // COUNTERFACTUAL SAFETY &amp; EFFICACY DOSSIER</div>
+        <div style="color:#FDE68A; font-size:12px; font-weight:700; letter-spacing:0.12em;">CAUSALPHARM-SANDBOX BY AETHERMED // COUNTERFACTUAL SAFETY &amp; EFFICACY DOSSIER</div>
         <h1 style="margin:6px 0 4px;">{{ dossier.dossier_id }} — {{ dossier.primary_target_name }}</h1>
         <div style="color:#9ca3af; font-size:14px;">{{ dossier.disease_indication }} &middot; {{ dossier.total_iterations }} Closed-Loop Iteration(s) &middot; {{ dossier.created_at[:19] }} UTC</div>
       </div>
@@ -234,31 +236,31 @@ _HTML_TEMPLATE = Template(
       <div>
         <div style="margin-bottom:8px;"><strong>SMILES:</strong> <code>{{ rec.smiles }}</code></div>
         {% if rec.modification_applied %}
-        <div style="margin-bottom:10px; padding:10px; background:#0f172a; border-left:3px solid #38bdf8; border-radius:6px; font-size:13px;">
+        <div style="margin-bottom:10px; padding:10px; background:#FFFBEB; border:1px solid #FDE68A; border-left:3px solid #B45309; border-radius:6px; font-size:13px; color:#451A03;">
           <strong>MedChem Redesign Applied:</strong> {{ rec.modification_applied.rule_name }}
           (ΔcLogP {{ "%+.2f"|format(rec.modification_applied.delta_clogp) }}, ΔTPSA {{ "%+.1f"|format(rec.modification_applied.delta_tpsa) }})<br>
-          <span style="color:#9ca3af;">{{ rec.modification_applied.rationale }}</span>
+          <span style="color:#78350F;">{{ rec.modification_applied.rationale }}</span>
         </div>
         {% endif %}
-        <div style="font-size:13px; color:#d1d5db; margin-bottom:10px;">
+        <div style="font-size:13px; color:#334155; margin-bottom:10px;">
           <strong>ADMET:</strong> QED {{ rec.admet.qed }} &middot; SA {{ rec.admet.sa_score }} &middot; cLogP {{ rec.admet.clogp }} &middot;
           TPSA {{ rec.admet.tpsa }} Å² &middot; BBB {{ rec.admet.bbb_permeability }} (CNS MPO {{ rec.admet.cns_mpo_score }}) &middot;
           Retrosynthesis {{ rec.admet.retrosynthetic_steps }} steps
         </div>
         {% if rec.bottlenecks %}
-        <div style="font-size:13px; color:#fca5a5;">
+        <div style="font-size:13px; color:#991B1B;">
           <strong>Bottlenecks:</strong>
           <ul style="margin:6px 0 0 18px;">
             {% for b in rec.bottlenecks %}<li>{{ b }}</li>{% endfor %}
           </ul>
         </div>
         {% else %}
-        <div style="color:#10b981; font-size:13px; font-weight:600;">✓ All structural, selectivity (&ge;10x), causal transcriptomic, and phenotypic safety gates passed.</div>
+        <div style="color:#15803D; font-size:13px; font-weight:600;">✓ All structural, selectivity (&ge;10x), causal transcriptomic, and phenotypic safety gates passed.</div>
         {% endif %}
       </div>
     </div>
 
-    <h3 style="margin-top:18px; font-size:14px; color:#93c5fd;">3D Binding Affinity &amp; Off-Target Selectivity Matrix</h3>
+    <h3 style="margin-top:18px; font-size:14px; color:#B45309;">3D Binding Affinity &amp; Off-Target Selectivity Matrix</h3>
     <table>
       <thead><tr><th>Target</th><th>UniProt</th><th>Kd (nM)</th><th>pIC50</th><th>ipTM</th><th>Selectivity</th><th>Gate</th></tr></thead>
       <tbody>
@@ -279,7 +281,7 @@ _HTML_TEMPLATE = Template(
       </tbody>
     </table>
 
-    <h3 style="margin-top:18px; font-size:14px; color:#93c5fd;">Counterfactual Transcriptome Perturbations</h3>
+    <h3 style="margin-top:18px; font-size:14px; color:#B45309;">Counterfactual Transcriptome Perturbations</h3>
     {% for tx in rec.transcriptomics %}
     <div style="margin-bottom:10px;">
       <div style="font-size:13px; margin-bottom:4px;">
@@ -291,8 +293,8 @@ _HTML_TEMPLATE = Template(
     {% endfor %}
 
     {% if rec.cell_painting %}
-    <h3 style="margin-top:18px; font-size:14px; color:#93c5fd;">JUMP-CP 5-Channel Cell Painting Visual Critic</h3>
-    <div style="font-size:13px; color:#d1d5db; margin-bottom:8px;">{{ rec.cell_painting.visual_critic_summary }}</div>
+    <h3 style="margin-top:18px; font-size:14px; color:#B45309;">JUMP-CP 5-Channel Cell Painting Visual Critic</h3>
+    <div style="font-size:13px; color:#334155; margin-bottom:8px;">{{ rec.cell_painting.visual_critic_summary }}</div>
     <table>
       <thead><tr><th>Channel</th><th>Stain</th><th>Organelle</th><th>Z-Score</th><th>Magnitude</th><th>Status</th></tr></thead>
       <tbody>
@@ -329,6 +331,10 @@ _HTML_TEMPLATE = Template(
         {% endfor %}
       </tbody>
     </table>
+  </div>
+  <div class="footer">
+    <div><strong>Developed by AetherMed</strong> &middot; CausalPharm-Sandbox Preclinical Safety Intelligence</div>
+    <div><a href="https://www.linkedin.com/company/aethermedai/" target="_blank" rel="noopener noreferrer">LinkedIn: linkedin.com/company/aethermedai &nearr;</a></div>
   </div>
 </div>
 </body>
