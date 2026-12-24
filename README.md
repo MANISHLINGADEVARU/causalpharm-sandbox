@@ -1,14 +1,22 @@
 # CausalPharm-Sandbox
 
-**An Autonomous Closed-Loop Causal Drug Repurposing & Counterfactual Toxicity Agent**
+**An Autonomous Closed-Loop Causal Drug Repurposing & Counterfactual Toxicity Agent — Developed by [AetherMed](https://www.linkedin.com/company/aethermedai/)**
 
 > Replacing static 3D protein–ligand binding scores with multi-step causal transcriptomic, phenotypic, and medicinal chemistry simulation to catch Phase II clinical toxicity attrition before wet-lab synthesis.
 
+### Live Platform, Research Blog & Workshop Presentation
+- **Live Cloud Web Workbench:** https://causalpharm-web-production.up.railway.app
+- **AetherMed Research Blog Post:** https://causalpharm-web-production.up.railway.app/blog ([Markdown copy](docs/blog/causalpharm-sandbox-blog.md))
+- **Interactive Workshop Slide Deck (12 Slides):** https://causalpharm-web-production.up.railway.app/slides ([PowerPoint `.pptx`](presentation/CausalPharm_AetherMed_Workshop.pptx))
+- **Narrated 1080p Workshop Videos:** [Full Workshop Presentation (`.mp4`)](presentation/CausalPharm_AetherMed_Workshop.mp4) · [LinkedIn Teaser Cut (`.mp4`)](presentation/CausalPharm_AetherMed_Teaser.mp4)
+- **AetherMed LinkedIn:** https://www.linkedin.com/company/aethermedai/
+
+[![Live Cloud App](https://img.shields.io/badge/Live%20App-Railway%20Cloud-1E3A5F.svg)](https://causalpharm-web-production.up.railway.app)
+[![Research Blog](https://img.shields.io/badge/Blog-AetherMed%20Research-B45309.svg)](https://causalpharm-web-production.up.railway.app/blog)
+[![Workshop Slides](https://img.shields.io/badge/Slides-12--Slide%20Workshop-0284c7.svg)](https://causalpharm-web-production.up.railway.app/slides)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776ab.svg)](https://www.python.org/)
 [![MCP v2](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%26%20stdio-10b981.svg)](https://modelcontextprotocol.io/)
-[![RDKit](https://img.shields.io/badge/Chemistry-RDKit%20%2B%20BRICS-0284c7.svg)](https://www.rdkit.org/)
-[![Docker Sandbox](https://img.shields.io/badge/Sandbox-Isolated%20Docker-2496ed.svg)](https://www.docker.com/)
-[![Tests](https://img.shields.io/badge/Tests-10%2F10%20Passing-059669.svg)](#verification--testing)
+[![Tests](https://img.shields.io/badge/Tests-10%2F10%20Passing-15803D.svg)](#12-verification--testing)
 
 ---
 
